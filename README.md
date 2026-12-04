@@ -9,7 +9,7 @@ A quick word lookup for reading novels in **French** or **Spanish**, with transl
   - Spanish: *estaba* → estar, *dijeron* → decir, *pidió* → pedir, *llegué* → llegar, *mirándola* → mirar, *felices* → feliz
 - Accent-insensitive; searching an English or Czech word finds the source-language entry.
 - French: about 10,000 entries, including Harry Potter vocabulary with official French and Czech names, and common expressions.
-- Spanish: about 4,700 entries, including common expressions.
+- Spanish: about 7,400 entries, including common expressions.
 
 ## Files
 
