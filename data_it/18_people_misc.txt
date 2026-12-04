@@ -1,0 +1,267 @@
+abate|m|abbot|opat
+accompagnatore|m|companion, guide|průvodce
+acquirente|mf|buyer|kupec
+adepto|m|follower|stoupenec
+alleato|m|ally|spojenec
+allenatrice|f|coach (f.)|trenérka
+amante|m|lover|milenec
+ammiratore|m|admirer|obdivovatel
+anziano|m|elderly man|stařec
+apprendista|m|apprentice|učedník
+arbitro|m|judge|rozhodčí
+arciere|m|archer|lučištník
+aristocratico|m|aristocrat|aristokrat
+artigiano|m|craftsman|řemeslník
+assassina|f|murderess|vražedkyně
+assistente sociale|mf|social worker|sociální pracovník
+avventuriero|m|adventurer|dobrodruh
+balia|f|nanny|chůva
+ballerina|f|dancer; ballet flat|tanečnice; baleríny
+bambinaia|f|nanny|chůva
+banchiere|m|banker|bankéř
+barbone|m|tramp|bezdomovec
+bastardo|m|bastard|parchant
+benefattore|m|benefactor|dobrodinec
+bigotto|m|bigot|pobožnůstkář
+birbante|m|rascal|ničema
+bisnonna|f|great-grandmother|prababička
+borghese|mf|bourgeois|měšťan
+boscaiolo|m|lumberjack|dřevař
+bracconiere|m|poacher|pytlák
+buffone|m|buffoon|šašek
+burattinaio|m|puppeteer|loutkář
+calzolaio|m|shoemaker|švec
+camionista|mf|lorry driver|řidič kamionu
+campagnolo|m|countryman|venkovan
+canaglia|f|scoundrel|darebák
+capobanda|m|gang leader|vůdce bandy
+caporale|m|corporal|desátník
+cardinale|m|cardinal|kardinál
+carnefice|m|executioner|kat
+carceriere|m|jailer|žalářník
+cassiere|m|teller|pokladní
+cavaliere|m|gentleman|kavalír
+celibe|m|bachelor|svobodný muž
+cieco|m|blind man|slepec
+ciclista|mf|cyclist|cyklista
+cittadina|f|citizen (f.)|občanka
+codardo|m|coward|zbabělec
+colonnello|m|colonel|plukovník
+combattente|mf|fighter|bojovník
+commerciante|m|trader|kupec
+compaesano|m|fellow villager|krajan
+complice|mf|accomplice|komplic
+concorrente|mf|competitor|soutěžící
+condannato|m|convict|odsouzenec
+conquistatore|m|conqueror|dobyvatel
+consigliere|m|adviser|rádce
+contabile|mf|accountant|účetní
+conte|m|count|hrabě
+contessa|f|countess|hraběnka
+corsaro|m|corsair|korzár
+cortigiano|m|courtier|dvořan
+creditore|m|creditor|věřitel
+cuoca|f|cook (f.)|kuchařka
+custode|m|keeper|strážce
+debitore|m|debtor|dlužník
+defunto|m|deceased|zesnulý
+detective|m|detective|detektiv
+detenuto|m|prisoner|vězeň
+dittatore|m|dictator|diktátor
+domestica|f|maid|služebná
+donnola|f|weasel|lasička
+ebreo|m|Jew|Žid
+eccellenza|f|excellency|excelence
+emigrante|mf|emigrant|emigrant
+erede|mf|heir|dědic
+esploratore|m|explorer|badatel
+esule|mf|exile|exulant
+fabbricante|mf|maker|výrobce
+fanciullo|m|young boy|chlapec
+fanciulla|f|maiden|dívka
+fattore|m|farm manager; factor|šafář; činitel
+fedele|mf|believer|věřící
+figliastro|m|stepson|nevlastní syn
+fornaio|m|baker|pekař
+forestiero|m|stranger|cizinec
+fratellastro|m|stepbrother|nevlastní bratr
+frate|m|friar|mnich
+fuggiasco|m|fugitive|uprchlík
+furfante|m|scoundrel|lotr
+gemella|f|twin sister|sestra dvojče
+generale|m|general|generál
+gentiluomo|m|gentleman|gentleman
+giardiniere|m|gardener|zahradník
+gigante|m|giant|obr
+giocoliere|m|juggler|žonglér
+giovanotto|m|young man|mladík
+giudice|mf|judge|soudce
+guardiano|m|guard, keeper|hlídač
+guaritore|m|healer|léčitel
+idiota|mf|idiot|idiot
+imbroglione|m|cheat|podvodník
+imperatore|m|emperor|císař
+imperatrice|f|empress|císařovna
+impiegata|f|clerk (f.)|úřednice
+infermiere|m|male nurse|ošetřovatel
+inquilina|f|tenant (f.)|nájemnice
+insegnante|f|teacher (f.)|učitelka
+intruso|m|intruder|vetřelec
+invitato|m|guest|host
+istruttore|m|instructor|instruktor
+ladra|f|thief (f.)|zlodějka
+lattaio|m|milkman|mlékař
+lettrice|f|reader (f.)|čtenářka
+locandiera|f|innkeeper (f.)|hostinská
+lord|m|lord|lord
+maestra|f|primary teacher (f.)|učitelka
+maggiordomo|m|butler|majordomus
+malato|m|patient|pacient
+malfattore|m|criminal|zločinec
+marchese|m|marquis|markýz
+marinaio|m|seaman|námořník
+massaia|f|housewife|hospodyně
+matrigna|f|stepmother|macecha
+mendicante|mf|beggar|žebrák
+mercante|m|merchant|kupec
+messia|m|messiah|mesiáš
+miliardario|m|billionaire|miliardář
+milionario|m|millionaire|milionář
+minatore|m|miner|horník
+missionario|m|missionary|misionář
+monaca|f|nun|jeptiška
+mugnaio|m|miller|mlynář
+navigatore|m|navigator|mořeplavec
+neonato|m|newborn|novorozenec
+nobile|m|nobleman|šlechtic
+nomade|mf|nomad|kočovník
+nonnina|f|granny|babička
+novizio|m|novice|nováček
+nuora|f|daughter-in-law|snacha
+oste|m|innkeeper|hostinský
+padrino|m|godfather|kmotr
+padrona|f|mistress, landlady|paní, majitelka
+padrone di casa|m|landlord|domácí
+papa|m|pope|papež
+paesano|m|villager|vesničan
+parente|mf|relative|příbuzný
+parroco|m|parish priest|farář
+passante|mf|passer-by|kolemjdoucí
+pastore|m|shepherd; pastor|pastýř; pastor
+patrigno|m|stepfather|otčím
+pellegrina|f|pilgrim (f.)|poutnice
+pensatore|m|thinker|myslitel
+pescivendolo|m|fishmonger|obchodník s rybami
+piccino|m|little one|maličký
+pirata|m|pirate|pirát
+podestà|m|mayor (historical)|purkmistr
+poveraccio|m|poor man|chudák
+predicatore|m|preacher|kazatel
+prigioniera|f|prisoner (f.)|vězeňkyně
+primogenito|m|firstborn|prvorozený
+professoressa|f|teacher (f.)|profesorka
+profeta|m|prophet|prorok
+profugo|m|refugee|uprchlík
+protagonista|mf|protagonist|hrdina
+rapinatore|m|robber|lupič
+regnante|mf|ruler|vládce
+ribelle|mf|rebel|rebel
+rivale|mf|rival|rival
+sacrestano|m|sexton|kostelník
+salvatore|m|saviour|spasitel
+santo|m|saint|svatý
+sarto|m|tailor|krejčí
+sarta|f|dressmaker|švadlena
+schiava|f|slave (f.)|otrokyně
+scolaro|m|schoolboy|školák
+scudiero|m|squire|panoš
+segretaria|f|secretary (f.)|sekretářka
+sergente|m|sergeant|seržant
+servitore|m|servant|sluha
+serva|f|maid|služka
+sicario|m|hitman|nájemný vrah
+sindaca|f|mayor (f.)|starostka
+soccorritore|m|rescuer|záchranář
+sognatore|m|dreamer|snílek
+sopravvissuto|m|survivor|přeživší
+sorellastra|f|stepsister|nevlastní sestra
+sospettato|m|suspect|podezřelý
+sovrano|m|sovereign|panovník
+spettatrice|f|spectator (f.)|divačka
+sposa|f|bride|nevěsta
+sposo|m|groom|ženich
+straniera|f|foreigner (f.)|cizinka
+studentessa|f|student (f.)|studentka
+succube|mf|slave (to someone)|poddaný
+suocero|m|father-in-law|tchán
+suocera|f|mother-in-law|tchyně
+superstite|mf|survivor|pozůstalý
+tiranno|m|tyrant|tyran
+traditore|m|traitor|zrádce
+tutore|m|guardian|poručník
+uccellatore|m|bird-catcher|ptáčník
+ufficiale|m|officer|důstojník
+vagabondo|m|vagabond|tulák
+vedova|f|widow|vdova
+vedovo|m|widower|vdovec
+vegliardo|m|old man|stařec
+viaggiatore|m|traveller|cestovatel
+vicina|f|neighbour (f.)|sousedka
+vigliacco|m|coward|zbabělec
+villano|m|boor|hulvát
+vincitore|m|winner|vítěz
+vittima|f|victim|oběť
+zingaro|m|gypsy|cikán
+zitella|f|spinster|stará panna
+abbastanza bene|adv|quite well|docela dobře
+alquanto|adv|somewhat|poněkud
+altrove|adv|elsewhere|jinde
+anzitutto|adv|first of all|především
+assieme|adv|together|spolu
+benissimo|adv|very well|velmi dobře
+bensì|conj|but rather|nýbrž
+casomai|adv|if anything|případně
+certo|adv|certainly|jistě
+ciascuno|pron|each one|každý
+codesto|det|that (near you)|tento (u tebe)
+colui|pron|he who|ten, kdo
+colei|pron|she who|ta, která
+coloro|pron|those who|ti, kdo
+costui|pron|this man|tenhle
+costei|pron|this woman|tahle
+dappertutto|adv|all over|všude
+dapprima|adv|at first|zpočátku
+difatti|adv|in fact|totiž
+dinanzi|adv|in front|vpředu
+dintorni|mpl|surroundings|okolí
+entrambi|pron|both|oba
+frattanto|adv|meanwhile|mezitím
+giacché|conj|since|jelikož
+gratis|adv|free|zadarmo
+inoltre|adv|furthermore|kromě toho
+insomma|adv|in short|zkrátka
+laddove|conj|whereas|kdežto
+malgrado|prep|despite|navzdory
+mediante|prep|by means of|pomocí
+nondimeno|adv|nevertheless|nicméně
+nonostante|prep|despite|navzdory
+nulladimeno|adv|nonetheless|nicméně
+ovvero|conj|or rather|neboli
+perciò|conj|therefore|proto
+peraltro|adv|moreover|ostatně
+perlomeno|adv|at least|alespoň
+pertanto|conj|therefore|proto
+poscia|adv|then (literary)|poté
+pressappoco|adv|approximately|přibližně
+purché|conj|provided that|pokud
+qualora|conj|if, in case|kdyby
+qualsiasi|adj|any|jakýkoli
+qualunque|adj|any|jakýkoli
+quindi|adv|then|potom
+sennò|adv|otherwise|jinak
+siccome|conj|since|protože
+stamane|adv|this morning|dnes ráno
+sottosopra|adv|upside down|vzhůru nohama
+tuttavia|conj|however|nicméně
+tuttora|adv|still|dosud
+viceversa|adv|vice versa|naopak

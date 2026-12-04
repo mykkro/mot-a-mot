@@ -1,0 +1,223 @@
+acquitrino|m|marsh|močál
+affluente|m|tributary|přítok
+altopiano|m|plateau|náhorní plošina
+alveo|m|riverbed|koryto
+anfratto|m|crevice|skalní rozsedlina
+arbusti|mpl|shrubs|křoví
+argilla|f|loam|jíl
+atollo|m|atoll|atol
+aurora|f|dawn|jitro
+bacino|m|basin|pánev, nádrž
+banchisa|f|pack ice|ledová kra
+bassopiano|m|lowland|nížina
+boscaglia|f|scrub|křoviny
+brina|f|frost|jinovatka
+brughiera|f|moorland|vřesoviště
+burrasca|f|gale|vichřice
+canalone|m|gully|žleb
+canneto|m|reed bed|rákosí
+canyon|m|canyon|kaňon
+capo|m|cape|mys
+catena montuosa|f|mountain range|pohoří
+cielo stellato|m|starry sky|hvězdné nebe
+ciottoli|mpl|pebbles|oblázky
+clima|m|climate|podnebí
+colata|f|flow (lava)|výron
+continente|m|continent|kontinent
+cratere|m|crater|kráter
+crinale|m|ridge|hřeben
+cristallo di neve|m|snow crystal|sněhový krystal
+cumulo|m|heap; cumulus|hromada; kupa
+declivio|m|slope|svah
+delta|m|river delta|delta
+dirupo|m|crag|útes
+dolina|f|sinkhole|závrt
+duna|f|sand dune|písečná duna
+eclissi|f|eclipse|zatmění
+emisfero|m|hemisphere|polokoule
+erosione|f|erosion|eroze
+estuario|m|estuary|ústí
+falda|f|slope; water table|úpatí; hladina
+fiordo|m|fjord|fjord
+foce|f|mouth (river)|ústí
+fogliame|m|foliage|listí
+fonte|f|spring; source|pramen; zdroj
+foresta pluviale|f|rainforest|deštný prales
+frana|f|landslide|sesuv půdy
+gelo|m|frost|mráz
+geyser|m|geyser|gejzír
+ghiaia|f|gravel|štěrk
+ghiacciaio|m|glacier|ledovec
+giungla|f|jungle|džungle
+gola|f|gorge|soutěska
+golfo|m|gulf|záliv
+grotta|f|grotto|jeskyně
+insenatura|f|inlet|zátoka
+istmo|m|isthmus|šíje
+laguna|f|lagoon|laguna
+landa|f|heath|pustina
+lava|f|lava|láva
+litorale|m|coastline|pobřeží
+macchia|f|scrubland|křoviny
+maremma|f|marshland|bažinatá krajina
+massiccio|m|massif|masiv
+meridiano|m|meridian|poledník
+meteorite|m|meteorite|meteorit
+mulinello|m|eddy|vír
+nebulosa|f|nebula|mlhovina
+nevaio|m|snowfield|sněžné pole
+nevicata|f|snowfall|sněžení
+nuvolaglia|f|clouds|mračna
+oceano|m|ocean|oceán
+orbita|f|orbit|oběžná dráha
+orizzonte|m|skyline|obzor
+paesaggio|m|landscape|krajina
+palude|f|bog|bažina
+parallelo|m|parallel|rovnoběžka
+pascolo|m|pasture|pastvina
+pendice|f|slope|svah
+penisola|f|peninsula|poloostrov
+pianeta|m|planet|planeta
+picco|m|peak|štít
+pietraia|f|scree|kamenité pole
+pineta|f|pine wood|borový les
+pioggerella|f|drizzle|mrholení
+polo|m|pole|pól
+precipitazioni|fpl|rainfall|srážky
+promontorio|m|headland|výběžek
+pruneto|m|thorny thicket|trnité houští
+quercia|f|oak tree|dub
+raffica|f|gust|poryv
+rapida|f|rapids|peřej
+ruscello|m|brook|potůček
+sabbie mobili|fpl|quicksand|tekutý písek
+savana|f|savannah|savana
+scirocco|m|sirocco|scirocco
+scroscio|m|downpour|liják
+sentiero|m|trail|stezka
+siccità|f|drought|sucho
+sorgente|f|spring|pramen
+sottobosco|m|undergrowth|podrost
+spiaggia|f|shore|pláž
+stagno|m|pond; tin|rybník; cín
+steppa|f|steppe|step
+stretto|m|strait|úžina
+temporale|m|storm|bouře
+terraferma|f|mainland|pevnina
+tramonto|m|sunset|západ slunce
+tropico|m|tropic|obratník
+tundra|f|tundra|tundra
+uliveto|m|olive grove|olivový háj
+universo|m|universe|vesmír
+vallata|f|valley|údolí
+vetta|f|summit|vrchol
+via lattea|f|Milky Way|Mléčná dráha
+vulcano|m|volcano|vulkán
+zolla|f|clod|hrouda
+airone|m|heron|volavka
+allodola|f|lark|skřivan
+anguilla|f|eel|úhoř
+antilope|f|antelope|antilopa
+asinello|m|little donkey|oslík
+avvoltoio|m|vulture|sup
+bertuccia|f|ape|opice
+bisonte|m|bison|bizon
+bruco|m|caterpillar|housenka
+bue|m|ox|vůl
+cammello|m|camel|velbloud
+canguro|m|kangaroo|klokan
+capriolo|m|roe deer|srnec
+carpa|f|carp|kapr
+cavalletta|f|locust|saranče
+cerbiatto|m|fawn|kolouch
+cervo volante|m|stag beetle|roháč
+cicogna|f|stork|čáp
+cimice|f|bedbug|štěnice
+cinciallegra|f|great tit|sýkora koňadra
+civetta|f|little owl|sýček
+cobra|m|cobra|kobra
+condor|m|condor|kondor
+coniglio selvatico|m|wild rabbit|divoký králík
+corvo imperiale|m|raven|krkavec
+cuculo|m|cuckoo|kukačka
+daino|m|fallow deer|daněk
+dromedario|m|dromedary|dromedár
+ermellino|m|stoat, ermine|hranostaj
+fagiano|m|pheasant|bažant
+falena|f|moth|můra
+fenicottero|m|flamingo|plameňák
+formichiere|m|anteater|mravenečník
+fringuello|m|chaffinch|pěnkava
+gallinaccio|m|turkey|krocan
+gambero|m|crayfish|rak
+gattopardo|m|serval|serval
+gazza ladra|f|magpie|straka
+geco|m|gecko|gekon
+ghepardo|m|cheetah|gepard
+gorilla|m|gorilla|gorila
+grifone|m|griffin|gryf
+gru|f|crane (bird)|jeřáb
+iena|f|hyena|hyena
+koala|m|koala|koala
+lama|m|llama|lama
+leprotto|m|leveret|zajíček
+libellula|f|dragonfly|vážka
+lontra|f|otter|vydra
+lucciola|f|glow-worm|světluška
+lupacchiotto|m|wolf cub|vlče
+maggiolino|m|cockchafer|chroust
+mammut|m|mammoth|mamut
+mantide|f|mantis|kudlanka
+merlo|m|blackbird|kos
+moffetta|f|skunk|skunk
+montone|m|ram|beran
+mosca|f|housefly|moucha
+mulo|m|mule|mula
+narvalo|m|narwhal|narval
+nibbio|m|kite (bird)|luňák
+orango|m|orangutan|orangutan
+orca|f|killer whale|kosatka
+orso bruno|m|brown bear|medvěd hnědý
+ostrica|f|oyster|ústřice
+pantera nera|f|black panther|černý panter
+passerotto|m|little sparrow|vrabčák
+pecorella|f|lamb|ovečka
+pellicano|m|pelican|pelikán
+pesce rosso|m|goldfish|zlatá rybka
+picchio|m|woodpecker|strakapoud
+pidocchio|m|louse|veš
+pipistrello|m|bat|netopýr
+pitone|m|python|krajta
+piviere|m|plover|kulík
+porcellino|m|piglet|selátko
+procione|m|raccoon|mýval
+puma|m|puma|puma
+pulce|f|flea|blecha
+rapace|m|bird of prey|dravec
+riccio|m|hedgehog|ježek
+rondone|m|swift|rorýs
+salmone|m|salmon|losos
+sardina|f|pilchard|sardinka
+scarabeo|m|scarab|skarabeus
+scricciolo|m|wren|střízlík
+serpente a sonagli|m|rattlesnake|chřestýš
+sogliola|f|sole|jazyk mořský
+sparviero|m|sparrowhawk|krahujec
+stambecco|m|ibex|kozorožec
+stella marina|f|starfish|hvězdice
+storione|m|sturgeon|jeseter
+stormo|m|flock|hejno
+tafano|m|horsefly|ovád
+tarantola|f|tarantula|tarantule
+tarlo|m|woodworm|červotoč
+tartaruga marina|f|sea turtle|mořská želva
+tasso|m|badger|jezevec
+tonno|m|tuna|tuňák
+topolino|m|little mouse|myška
+tordo|m|thrush|drozd
+tortora|f|turtle dove|hrdlička
+trota|f|trout|pstruh
+upupa|f|hoopoe|dudek
+vitello|m|calf|tele
+zanzara|f|mosquito|komár
+zecca|f|tick; mint|klíště; mincovna

@@ -11,7 +11,7 @@ A quick word lookup for reading novels in **French**, **Spanish** or **Italian**
 - Accent-insensitive; searching an English or Czech word finds the source-language entry.
 - French: about 10,000 entries, including Harry Potter vocabulary with official French and Czech names, and common expressions.
 - Spanish: about 7,400 entries, including common expressions.
-- Italian: growing; includes Harry Potter vocabulary with the Italian and Czech names.
+- Italian: about 8,000 entries, including Harry Potter vocabulary with the Italian and Czech names, and common expressions.
 
 ## Files
 

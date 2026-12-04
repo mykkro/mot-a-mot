@@ -1,0 +1,298 @@
+abbaglio|m|blunder|omyl
+abitato|m|built-up area|obydlená oblast
+accenno|m|hint|náznak
+acciacco|m|ailment|neduh
+accoglienza|f|reception|přijetí
+accordo|m|chord|akord
+addio|m|farewell|sbohem
+affanno|m|breathlessness; worry|dušnost; starost
+affronto|m|affront|urážka
+agguato|m|ambush|léčka
+allegoria|f|allegory|alegorie
+allusione|f|allusion|narážka
+alterco|m|altercation|hádka
+ammonimento|m|warning|napomenutí
+andatura|f|gait|chůze
+anelito|m|longing|touha
+angheria|f|abuse|útisk
+annuncio|m|notice|oznámení
+ansimare|m|panting|funění
+apparato|m|apparatus|aparát
+applauso|m|applause|potlesk
+appunto|m|note|poznámka
+arbitrio|m|will|vůle
+ardore|m|ardour|zápal
+arrivederci|m|goodbye|na shledanou
+ascesa|f|ascent|vzestup
+assalto|m|assault|útok
+assedio|m|siege|obležení
+assenso|m|assent|souhlas
+astio|m|grudge|zášť
+astuzia|f|cunning|lest
+attentato|m|attack|atentát
+attrito|m|friction|tření
+audacia|f|daring|odvaha
+avvenimento|m|event|událost
+azzardo|m|gamble|hazard
+bagliore|m|glare|záře
+balbettio|m|stammering|koktání
+baldoria|f|revelry|veselí
+balzo|m|leap|skok
+barlume|m|glimmer|záblesk
+battibecco|m|squabble|hádka
+beffa|f|mockery|posměch
+bisbiglio|m|whisper|šepot
+boato|m|roar, boom|dunění
+borbottio|m|mutter|mumlání
+brama|f|longing|touha
+brusio|m|buzz|šum
+bugiardo|m|liar|lhář
+burla|f|prank|žertík
+calca|f|crowd|tlačenice
+caos|m|chaos|chaos
+capriccio|m|whim|rozmar
+carneficina|f|slaughter|krveprolití
+castigo|m|punishment|trest
+cenno|m|nod, sign|kývnutí, pokyn
+cerimonia funebre|f|funeral service|smuteční obřad
+chiacchierata|f|chat|pokec
+chiarore|m|glow|záře
+cigolio|m|creak|vrzání
+clamore|m|clamour|rozruch
+colluttazione|f|scuffle|potyčka
+compiacimento|m|satisfaction|uspokojení
+complotto|m|plot|spiknutí
+compromesso|m|compromise|kompromis
+conforto|m|comfort|útěcha
+congedo|m|leave|dovolená, rozloučení
+congettura|f|conjecture|domněnka
+congiura|f|conspiracy|spiknutí
+contegno|m|demeanour|vystupování
+contrattempo|m|hitch|nepříjemnost
+convegno|m|meeting|setkání
+corruccio|m|vexation|mrzutost
+cospirazione|f|conspiracy|spiknutí
+crepitio|m|crackling|praskání
+cruccio|m|worry|starost
+delirio|m|delirium|blouznění
+delitto|m|crime|zločin
+diceria|f|rumour|pomluva
+diletto|m|delight|potěšení
+diniego|m|denial|odepření
+disagio|m|discomfort|nepohodlí
+disappunto|m|disappointment|zklamání
+disavventura|f|mishap|nehoda
+discordia|f|discord|nesvár
+disegno|m|plan|záměr
+disgusto|m|disgust|odpor
+disinvoltura|f|ease|nenucenost
+disprezzo|m|scorn|opovržení
+dissenso|m|dissent|nesouhlas
+diverbio|m|argument|hádka
+dolcezza|f|gentleness|jemnost
+ebbrezza|f|intoxication|opojení
+eccitazione|f|excitement|vzrušení
+ebollizione|f|boiling|var
+enigma|m|riddle|hádanka
+entusiasmo|m|eagerness|nadšení
+equivoco|m|misunderstanding|nedorozumění
+esitazione|f|hesitancy|zaváhání
+esultanza|f|exultation|jásot
+fallo|m|foul; mistake|faul; chyba
+fandonia|f|tall story|výmysl
+fantasticheria|f|daydream|snění
+fardello|m|burden|břemeno
+fastidio|m|annoyance|obtíž
+favilla|f|spark|jiskra
+fervore|m|fervour|zápal
+festino|m|party|večírek
+fierezza|f|pride|hrdost
+finezza|f|finesse|jemnost
+fischio|m|whistle|hvízdnutí
+fitta|f|stab of pain|bodavá bolest
+fragore|m|crash|rachot
+fremito|m|quiver|chvění
+frenesia|f|frenzy|šílenství
+fretta|f|haste|chvat
+fruscio|m|rustling|šelest
+furberia|f|cunning|vychytralost
+furto|m|theft|krádež
+gaffe|f|gaffe|přešlap
+gemito|m|moan|sten
+giuramento|m|oath|přísaha
+gorgoglio|m|gurgle|bublání
+grinta|f|determination|odhodlání
+grugnito|m|grunt|zachrochtání
+guizzo|m|flicker|záblesk
+ilarità|f|hilarity|veselost
+imbarazzo|m|embarrassment|rozpaky
+impeto|m|impetus|prudkost
+impiccio|m|nuisance|potíž
+impresa|f|enterprise, feat|podnik, čin
+imprevisto|m|unforeseen event|nečekaná událost
+incanto|m|enchantment|kouzlo
+incarico|m|assignment|pověření
+incubo|m|nightmare|noční můra
+indizio|m|clue|stopa
+indugio|m|delay|otálení
+inezia|f|trifle|maličkost
+infamia|f|infamy|hanba
+inganno|m|deceit|podvod
+insidia|f|trap|nástraha
+insulto|m|insult|urážka
+intesa|f|understanding|dohoda
+intralcio|m|hindrance|překážka
+intrigo|m|intrigue|intrika
+ira|f|wrath|hněv
+lagnanza|f|complaint|stížnost
+lamento|m|lament|nářek
+lampo di genio|m|brainwave|nápad
+languore|m|languor|malátnost
+lusinga|f|flattery|lichotka
+malanno|m|illness|neduh
+malcontento|m|discontent|nespokojenost
+malessere|m|malaise|nevolnost
+malinteso|m|misunderstanding|nedorozumění
+malumore|m|bad mood|špatná nálada
+mancanza|f|lack|nedostatek
+mansione|f|duty|úkol
+meraviglia|f|wonder|úžas
+mestiere|m|trade, craft|řemeslo
+minaccia|f|threat|hrozba
+miraggio|m|mirage|fata morgána
+misfatto|m|misdeed|zločin
+mormorio|m|murmur|šumění
+mossa|f|move|tah
+mugolio|m|whimper|kňučení
+noia|f|boredom|nuda
+nostalgia|f|homesickness|stesk
+oblio|m|oblivion|zapomnění
+occhiata|f|glance|pohled
+oltraggio|m|outrage|urážka
+omaggio|m|homage; free gift|pocta; dárek
+onta|f|disgrace|potupa
+oracolo|m|oracle|věštba
+orda|f|horde|horda
+pallore|m|pallor|bledost
+panico|m|panic|panika
+parentela|f|relatives|příbuzenstvo
+pasticcio|m|mess|zmatek
+patimento|m|suffering|utrpení
+pazzia|f|insanity|šílenství
+pegno|m|pledge|zástava
+pentimento|m|repentance|pokání
+percossa|f|blow|úder
+perizia|f|skill; expert report|dovednost; posudek
+pettegolezzo|m|gossip|drb
+piagnisteo|m|whining|fňukání
+pigrizia|f|laziness|lenost
+pizzico|m|pinch|štipka
+premura|f|care; hurry|péče; spěch
+presentimento|m|premonition|předtucha
+presunzione|f|presumption|domýšlivost
+prodezza|f|prowess|hrdinství
+profezia|f|prophecy|proroctví
+prodigio|m|prodigy, marvel|zázrak
+proposito|m|purpose|úmysl
+puntiglio|m|obstinacy|tvrdohlavost
+raggiro|m|swindle|podvod
+rammarico|m|regret|lítost
+rancore|m|rancour|zášť
+rantolo|m|death rattle|chroptění
+rapimento|m|kidnapping; rapture|únos; vytržení
+rapina|f|robbery|loupež
+rassegnazione|f|resignation|odevzdanost
+ribellione|f|rebellion|vzpoura
+ricatto|m|blackmail|vydírání
+richiamo|m|call|volání
+ricompensa|f|reward|odměna
+rifiuto|m|refusal; waste|odmítnutí; odpad
+rimprovero|m|reproach|výčitka
+rintocco|m|toll|úder zvonu
+riparo|m|shelter|úkryt
+riserbo|m|reserve|zdrženlivost
+risata|f|laugh|smích
+riscatto|m|ransom|výkupné
+risentimento|m|resentment|zášť
+risveglio|m|awakening|probuzení
+rivincita|f|revenge, rematch|odveta
+rossore|m|blush|ruměnec
+rumorio|m|noise|hluk
+ruggito|m|roar|řev
+sacrilegio|m|sacrilege|svatokrádež
+sbadiglio|m|yawn|zívnutí
+sbaglio|m|mistake|chyba
+sberla|f|slap|facka
+scalpore|m|sensation, stir|rozruch
+scandalo|m|scandal|skandál
+scatto|m|jerk; click|trhnutí; cvaknutí
+schiaffo|m|slap|facka
+scherno|m|scorn|posměch
+schiamazzo|m|racket|řev
+scompiglio|m|confusion|zmatek
+sconforto|m|despondency|sklíčenost
+scoppio|m|burst, explosion|výbuch
+scossa|f|shock, jolt|otřes
+sdegno|m|indignation|rozhořčení
+sentore|m|inkling|tušení
+sfida|f|challenge|výzva
+sfiducia|f|distrust|nedůvěra
+sfogo|m|outburst|výlev
+sforzo|m|effort|úsilí
+sghignazzata|f|guffaw|řehot
+sgomento|m|dismay|zděšení
+singhiozzo|m|sob; hiccup|vzlyk; škytavka
+smarrimento|m|bewilderment|zmatení
+smania|f|craving|touha
+smorfia|f|grimace|grimasa
+sobbalzo|m|jolt|škubnutí
+soggezione|f|awe|ostych
+sollievo|m|relief|úleva
+sospiro|m|sigh|povzdech
+sostegno|m|support|podpora
+sprazzo|m|flash|záblesk
+spregio|m|contempt|pohrdání
+squillo|m|ring|zazvonění
+stima|f|esteem|úcta
+stizza|f|irritation|zlost
+stratagemma|m|stratagem|lest
+strattone|m|jerk|škubnutí
+strazio|m|torment|muka
+strillo|m|scream|výkřik
+stupidaggine|f|nonsense|hloupost
+supplizio|m|torture|muka
+sussulto|m|start|leknutí
+sussurro|m|whisper|šepot
+svago|m|recreation|zábava
+svista|f|oversight|přehlédnutí
+tafferuglio|m|brawl|šarvátka
+tedio|m|tedium|nuda
+tenebra|f|darkness|tma
+tenacia|f|tenacity|houževnatost
+tepore|m|warmth|teplo
+tormento|m|torment|trápení
+tracotanza|f|arrogance|zpupnost
+trambusto|m|commotion|povyk
+tranello|m|trap|léčka
+trauma|m|trauma|trauma
+tregua|f|truce|příměří
+tremore|m|tremor|třes
+trepidazione|f|trepidation|úzkost
+trionfo|m|triumph|triumf
+trucco|m|trick; make-up|trik; líčení
+tumulto|m|tumult|vřava
+turbamento|m|disturbance|rozrušení
+uggia|f|boredom|nuda
+ululato|m|howl|vytí
+urlo|m|scream|křik
+usanza|f|custom|zvyk
+vaneggiamento|m|raving|blouznění
+vanto|m|boast|chlouba
+vertigine|f|dizziness|závrať
+vezzo|m|habit; charm|zvyk; půvab
+vicenda|f|event, affair|událost
+vigore|m|vigour|síla
+viltà|f|cowardice|zbabělost
+vincolo|m|bond|pouto
+zelo|m|zeal|horlivost
+zuffa|f|scuffle|rvačka

@@ -1,0 +1,163 @@
+addosso|adv|on (one's body), on top of|na sobě, na
+alcuno|adj|some; any|nějaký; žádný
+altrettanto|adv|likewise, as much|rovněž, stejně tak
+atto|m|act, deed|čin, akt
+attraverso|prep|through, across|skrz, přes
+causa|f|cause; lawsuit|příčina; soudní spor
+cura|f|care; cure|péče; léčba
+destra|f|right (side)|pravice, pravá strana
+diritto|m|right; law|právo
+diritto|adj|straight|rovný
+età|f|age|věk
+giungere|v|to arrive, to reach|dorazit, dosáhnout
+lato|m|side|strana
+limite|m|limit|mez, hranice
+massimo|adj|maximum, greatest|největší, maximální
+misura|f|measure; size|míra; velikost
+natura|f|nature|příroda, povaha
+opera|f|work; opera|dílo; opera
+passo|m|step; pass|krok; průsmyk
+popolo|m|people, nation|lid, národ
+questione|f|question, matter|otázka, záležitost
+rapporto|m|relationship; report|vztah; zpráva
+sguardo|m|look, gaze|pohled
+sinistra|f|left (side)|levice, levá strana
+spazio|m|space|prostor
+stato|m|state|stát, stav
+respiro|m|breath|dech
+fiato|m|breath|dech
+accordarsi|v|to agree|dohodnout se
+ambiente|m|surroundings|prostředí
+angolo|m|angle|úhel
+appartamento|m|apartment|byt
+argomento|m|subject|téma
+aria|f|air; tune; look|vzduch; melodie; výraz
+attesa|f|waiting|čekání
+autunno|m|autumn|podzim
+avvenimento|m|happening|událost
+battito|m|beat|tep
+bordo|m|edge; board|okraj; paluba
+calma|f|stillness|klid
+campagna|f|campaign|kampaň
+capitale|m|capital (money)|kapitál
+carico|m|load|náklad
+centinaio|m|about a hundred|stovka
+chilometro|m|kilometre|kilometr
+cifra|f|figure, digit|číslice
+coltello|m|knife|nůž
+comando|m|command|velení
+compagnia|f|company|společnost
+confronto|m|comparison|srovnání
+coppia|f|pair|dvojice
+cornice|f|picture frame|rámeček
+costume|m|custom; swimsuit|zvyk; plavky
+decina|f|about ten|desítka
+dozzina|f|dozen|tucet
+direzione|f|way|směr
+disposizione|f|order|dispozice
+dovere|m|obligation|povinnost
+eccezione|f|exception|výjimka
+fila|f|line|řada
+fine|m|aim, purpose|cíl, účel
+fortuna|f|fortune|jmění
+fronte|m|front (war)|fronta
+giudizio|m|judgement|úsudek
+grado|m|degree; rank|stupeň; hodnost
+impegno|m|commitment|závazek
+indietro|adv|behind|pozadu
+inizio|m|beginning|začátek
+legame|m|bond|pouto
+livello|m|level|úroveň
+mancanza|f|absence|nedostatek
+materia|f|matter; subject|látka; předmět
+merito|m|merit|zásluha
+mestiere|m|job|řemeslo
+metro|m|metre; underground (f.)|metr; metro
+migliaio|m|about a thousand|tisícovka
+mezzo|m|means|prostředek
+mira|f|aim|mířidlo, cíl
+nascita|f|birth|zrození
+nota|f|note|poznámka, nota
+occasione|f|chance|příležitost
+ordine|m|order|řád
+paio|m|couple|pár
+parecchi|adj|several|několik
+partenza|f|departure|odjezd
+passaggio|m|passage; lift|průchod; svezení
+percorso|m|path|trasa
+periodo|m|period|doba
+pezzo|m|bit|kousek
+pianto|m|tears|pláč
+piega|f|fold, crease|záhyb
+pressione|f|pressure|tlak
+prima|f|premiere; first gear|premiéra; jednička
+punta|f|tip, point|špička
+qualcuno|pron|somebody|někdo
+quota|f|share; altitude|podíl; výška
+raggio|m|ray; radius|paprsek; poloměr
+regola|f|rule|pravidlo
+resto|m|remainder|zbytek
+riga|f|line; ruler|řádek; pravítko
+rischio|m|danger|riziko
+riva|f|bank|břeh
+sapore|m|taste, flavour|chuť
+scena|f|scene; stage|scéna; jeviště
+scherzo|m|prank|žert
+seno|m|breast; bosom|prs; ňadra
+servizio|m|service|služba
+sfondo|m|background|pozadí
+sorta|f|sort, kind|druh
+spalla|f|shoulder|rameno
+sponda|f|riverbank|břeh
+stampa|f|press|tisk
+stile|m|style|styl
+strumento|m|instrument|nástroj
+tappa|f|stage, stop|etapa, zastávka
+tema|m|theme; essay|téma; sloh
+tipo|m|type; guy|typ; chlápek
+traccia|f|trace, track|stopa
+tratto|m|stretch; feature|úsek; rys
+turno|m|turn; shift|pořadí; směna
+uso|m|use|použití
+valle|f|valley|údolí
+vantaggio|m|advantage|výhoda
+veduta|f|view|pohled
+vena|f|vein; mood|žíla; nálada
+verso|m|line (poem); direction|verš; směr
+vigilia|f|eve|předvečer
+virtù|f|virtue|ctnost
+zona|f|zone|zóna
+accadere|v|to befall|přihodit se
+accorgersi di|v|to notice|všimnout si
+affacciarsi alla finestra|v|to look out of the window|vyhlédnout z okna
+alzare la voce|v|to raise one's voice|zvýšit hlas
+fare caso a|v|to pay attention to|dbát na
+fare in tempo|v|to make it in time|stihnout
+fare la fila|v|to queue|stát frontu
+farcela|v|to manage, to make it|zvládnout to
+prendersi cura|v|to take care|postarat se
+tenerci|v|to care about|záležet na
+avercela|v|to be angry with|mít zlost na
+smetterla|v|to stop it|přestat s tím
+sentirsela|v|to feel up to|cítit se na
+andarci|v|to go there|jít tam
+starci|v|to agree, to fit|souhlasit, vejít se
+metterci|v|to take (time)|trvat
+volerci bene|v|to love each other|mít se rádi
+tirare fuori|v|to take out|vytáhnout
+venire fuori|v|to come out|vyjít najevo
+mettere in moto|v|to start (engine)|nastartovat
+dare fuoco|v|to set on fire|zapálit
+prendere fuoco|v|to catch fire|vzplanout
+dare ragione|v|to agree with|dát za pravdu
+fare festa|v|to celebrate|slavit
+fare una domanda|v|to ask a question|položit otázku
+rendere omaggio|v|to pay tribute|vzdát hold
+correre il rischio|v|to run the risk|riskovat
+cadere a pezzi|v|to fall apart|rozpadat se
+perdere la pazienza|v|to lose patience|ztratit trpělivost
+perdere i sensi|v|to lose consciousness|ztratit vědomí
+riprendere i sensi|v|to regain consciousness|nabýt vědomí
+tirare un sospiro di sollievo|v|to breathe a sigh of relief|oddechnout si
+tenere d'occhio|v|to keep an eye on|hlídat
+non vedere l'ora|v|to look forward to|nemoci se dočkat

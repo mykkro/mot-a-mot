@@ -1,0 +1,57 @@
+oscurità|f|darkness|tma
+vecchiaia|f|old age|stáří
+giovinezza|f|youth|mládí
+gioventù|f|youth|mládež, mládí
+stanchezza|f|tiredness|únava
+freschezza|f|freshness|svěžest
+lentezza|f|slowness|pomalost
+larghezza|f|width|šířka
+lunghezza|f|length|délka
+grandezza|f|size; greatness|velikost
+ricchezza|f|wealth|bohatství
+chiarezza|f|clarity|jasnost
+malattia|f|illness|nemoc
+umidità|f|humidity|vlhkost
+sanità|f|health care|zdravotnictví
+pulizia|f|cleaning; cleanliness|úklid; čistota
+sporcizia|f|dirt|špína
+durezza|f|hardness|tvrdost
+morbidezza|f|softness|měkkost
+leggerezza|f|lightness|lehkost
+pesantezza|f|heaviness|tíha
+altezza|f|height; highness|výška; výsost
+bassezza|f|baseness|nízkost
+profondità|f|depth|hloubka
+vicinanza|f|proximity|blízkost
+lontananza|f|distance|dálka
+somiglianza|f|resemblance|podobnost
+fierezza|f|pride|hrdost
+furbizia|f|cunning|mazanost
+pigrizia|f|idleness|lenost
+avarizia|f|avarice|lakota
+cortesia|f|courtesy|zdvořilost
+gentilezza|f|kindness|laskavost
+gelosia|f|jealousy|žárlivost
+amicizia|f|friendship|přátelství
+inimicizia|f|enmity|nepřátelství
+allegrezza|f|joy|veselost
+tenebrosità|f|gloom|temnota
+libertà|f|liberty|svoboda
+schiavitù|f|slavery|otroctví
+gratitudine|f|thankfulness|vděk
+solitudine|f|solitude|samota
+abitudine|f|custom|zvyk
+attitudine|f|aptitude|nadání
+inquietudine|f|restlessness|nepokoj
+moltitudine|f|multitude|množství
+beatitudine|f|bliss|blaženost
+certezza|f|certainty|jistota
+sicurezza|f|security|jistota
+debolezza|f|frailty|slabost
+fermezza|f|firmness|pevnost
+saggezza|f|wisdom|moudrost
+stupidità|f|stupidity|hloupost
+povertà|f|poverty|bída
+ferocia|f|ferocity|divokost
+astuzia|f|shrewdness|lstivost
+pazzia|f|folly|bláznovství
