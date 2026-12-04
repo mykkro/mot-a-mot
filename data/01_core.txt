@@ -1,0 +1,1133 @@
+le|det|the (m.); him, it|ten, to; ho, jej
+la|det|the (f.); her, it|ta, to; ji
+les|det|the (pl.); them|ti, ty; je
+l'|det|the (before vowel); him/her/it|ten/ta (před samohláskou); ho/ji
+un|det|a, an; one|nějaký, jeden
+une|det|a, an; one (f.)|nějaká, jedna
+des|det|some; of the|nějací; (z) těch
+du|det|some (m.); of the|trochu (něčeho); z (toho)
+de|prep|of, from, about|z, od, o; (2. pád)
+d'|prep|of, from (before vowel)|z, od (před samohláskou)
+à|prep|to, at, in|do, k, na, v
+au|prep|to the, at the (m.)|do, k, na (+ člen m.)
+aux|prep|to the, at the (pl.)|do, k, na (+ člen pl.)
+et|conj|and|a
+ou|conj|or|nebo
+où|adv|where|kde, kam
+mais|conj|but|ale
+donc|conj|so, therefore|tedy, takže
+or|conj|now, yet, however|avšak, nuže
+ni|conj|nor, neither|ani
+car|conj|for, because|neboť, protože
+que|conj|that; than; what|že; než; co
+qu'|conj|that (before vowel)|že (před samohláskou)
+qui|pron|who, which, that|kdo, který
+quoi|pron|what|co
+quel|adj|which, what (m.)|který, jaký
+quelle|adj|which, what (f.)|která, jaká
+quels|adj|which, what (m. pl.)|kteří, jací
+quelles|adj|which, what (f. pl.)|které, jaké
+lequel|pron|which one (m.)|který (z nich)
+laquelle|pron|which one (f.)|která (z nich)
+lesquels|pron|which ones (m.)|kteří (z nich)
+lesquelles|pron|which ones (f.)|které (z nich)
+duquel|pron|of which (m.)|ze kterého
+auquel|pron|to which (m.)|ke kterému
+dont|pron|of which, whose|jehož, o kterém, z něhož
+si|conj|if; so; yes (contradicting)|jestli, kdyby; tak; ale ano
+s'|pron|himself, herself, itself (before vowel)|se, si (před samohláskou)
+comme|conj|like, as, since|jako, jak, protože
+quand|conj|when|když, kdy
+lorsque|conj|when|když
+puisque|conj|since, as|poněvadž, když už
+parce que|conj|because|protože
+pourquoi|adv|why|proč
+comment|adv|how|jak
+combien|adv|how much, how many|kolik
+je|pron|I|já
+j'|pron|I (before vowel)|já (před samohláskou)
+tu|pron|you (informal)|ty
+il|pron|he, it|on, ono
+elle|pron|she, it; her|ona; ji, ní
+on|pron|one, we, people|člověk, se, my
+nous|pron|we, us|my, nás, nám
+vous|pron|you (formal/plural)|vy, vás, vám
+ils|pron|they (m.)|oni
+elles|pron|they (f.); them|ony, ně
+me|pron|me, myself|mě, mi, se
+m'|pron|me (before vowel)|mě, mi (před samohláskou)
+te|pron|you, yourself|tě, ti, se
+t'|pron|you (before vowel)|tě, ti (před samohláskou)
+se|pron|himself, herself, themselves|se, si
+lui|pron|him, to him/her|on, jemu, jí
+leur|pron|to them; their|jim; jejich
+leurs|det|their (pl.)|jejich
+eux|pron|them (m.)|oni, je, nich
+moi|pron|me, I|já, mně, mě
+toi|pron|you|ty, tobě, tě
+soi|pron|oneself|sebe, sobě
+y|pron|there; to it|tam; na to, o tom
+en|prep|in, into; of it, some|v, do; z toho, nějaké
+ce|det|this, that (m.); it|tento, ten; to
+c'|pron|it, that (before vowel)|to (před samohláskou)
+cet|det|this, that (m. before vowel)|tento, ten
+cette|det|this, that (f.)|tato, ta
+ces|det|these, those|tito, ty, ta
+ça|pron|that, it|to
+cela|pron|that|to, tamto
+ceci|pron|this|toto
+celui|pron|the one (m.)|ten
+celle|pron|the one (f.)|ta
+ceux|pron|those (m.)|ti
+celles|pron|those (f.)|ty
+celui-ci|pron|this one|tento
+celui-là|pron|that one|tamten
+voici|prep|here is, here are|tady je, hle
+voilà|prep|there is, there you are|tady je, tak, a je to
+mon|det|my (m.)|můj
+ma|det|my (f.)|moje
+mes|det|my (pl.)|moji, moje
+ton|det|your (m.); tone|tvůj; tón
+ta|det|your (f.)|tvoje
+tes|det|your (pl.)|tvoji, tvoje
+son|det|his, her, its (m.); sound|jeho, její, svůj; zvuk
+sa|det|his, her, its (f.)|jeho, její, svá
+ses|det|his, her, its (pl.)|jeho, její, své
+notre|det|our|náš
+nos|det|our (pl.)|naši, naše
+votre|det|your (formal/pl.)|váš
+vos|det|your (pl.)|vaši, vaše
+mien|pron|mine|můj
+tien|pron|yours|tvůj
+sien|pron|his, hers|jeho, její
+nôtre|pron|ours|náš
+vôtre|pron|yours|váš
+ne|adv|not (with pas)|ne-
+n'|adv|not (before vowel)|ne- (před samohláskou)
+pas|adv|not; step|ne; krok
+plus|adv|more; no more (ne...plus)|více; už ne
+jamais|adv|never; ever|nikdy; někdy
+rien|pron|nothing|nic
+personne|pron|nobody; person (f.)|nikdo; osoba
+aucun|adj|no, none, not any|žádný
+aucune|adj|no, none (f.)|žádná
+nul|adj|no, null; useless|žádný; nulový, neschopný
+guère|adv|hardly, scarcely|sotva, málokdy
+point|m|point, dot; not at all (lit.)|bod, tečka; vůbec ne
+non|adv|no, not|ne
+oui|adv|yes|ano
+si|adv|yes (to negative question)|ale ano
+tout|adj|all, every; everything; quite|celý, všechen; všechno; úplně
+toute|adj|all, whole (f.)|celá, všechna
+tous|adj|all (m. pl.); everyone|všichni
+toutes|adj|all (f. pl.)|všechny
+même|adj|same; even; -self|stejný; dokonce; sám
+autre|adj|other, another|jiný, další
+autres|adj|others|jiní, ostatní
+autrui|pron|others, other people|druzí, bližní
+chaque|adj|each, every|každý
+chacun|pron|each one, everyone|každý
+chacune|pron|each one (f.)|každá
+quelque|adj|some, a few|nějaký, několik
+quelques|adj|a few, some|několik, pár
+quelqu'un|pron|someone, somebody|někdo
+quelque chose|pron|something|něco
+plusieurs|adj|several|několik
+certain|adj|certain, sure; some|jistý, určitý
+certains|pron|some (people)|někteří
+tel|adj|such|takový
+telle|adj|such (f.)|taková
+tant|adv|so much, so many|tolik, tak
+autant|adv|as much, as many|stejně, tolik
+trop|adv|too, too much|příliš
+très|adv|very|velmi
+bien|adv|well; good; very|dobře; hodně; majetek
+mal|adv|badly; evil, pain (m.)|špatně; zlo, bolest
+mieux|adv|better|lépe
+pire|adj|worse|horší
+pis|adv|worse|hůř
+beaucoup|adv|a lot, much, many|hodně, mnoho
+peu|adv|little, few|málo
+assez|adv|enough; rather|dost; docela
+moins|adv|less, fewer|méně
+si|adv|so|tak
+aussi|adv|also, too; as|také; tak
+encore|adv|again, still, yet|znovu, ještě
+déjà|adv|already|už, již
+toujours|adv|always; still|vždy; pořád
+souvent|adv|often|často
+parfois|adv|sometimes|někdy
+quelquefois|adv|sometimes|někdy
+jadis|adv|formerly, long ago|kdysi
+alors|adv|then, so|pak, tehdy, tak
+puis|adv|then, next|potom
+ensuite|adv|then, afterwards|potom, pak
+enfin|adv|finally, at last|konečně
+aujourd'hui|adv|today|dnes
+hier|adv|yesterday|včera
+demain|adv|tomorrow|zítra
+maintenant|adv|now|teď
+bientôt|adv|soon|brzy
+tôt|adv|early|brzy
+tard|adv|late|pozdě
+tantôt|adv|sometimes; soon|hned...hned; brzy
+ici|adv|here|tady, sem
+là|adv|there|tam, tady
+là-bas|adv|over there|tamhle
+ailleurs|adv|elsewhere|jinde
+partout|adv|everywhere|všude
+dedans|adv|inside|uvnitř
+dehors|adv|outside|venku
+dessus|adv|on top|nahoře, na tom
+dessous|adv|underneath|dole, pod tím
+devant|prep|in front of|před
+derrière|prep|behind|za
+avant|prep|before|před
+après|prep|after|po, potom
+pendant|prep|during|během
+depuis|prep|since, for|od, už
+dès|prep|from, as soon as|od, hned
+jusque|prep|until, up to|až
+jusqu'à|prep|until, up to|až do
+vers|prep|towards, around|k, směrem k, kolem
+contre|prep|against|proti
+avec|prep|with|s, se
+sans|prep|without|bez
+pour|prep|for, in order to|pro, aby
+par|prep|by, through|skrz, přes, od
+sur|prep|on, about|na, o
+sous|prep|under|pod
+dans|prep|in, into|v, do
+entre|prep|between|mezi
+parmi|prep|among|mezi
+chez|prep|at (someone's place)|u, k (někomu)
+selon|prep|according to|podle
+malgré|prep|despite|navzdory
+sauf|prep|except|kromě
+hors|prep|out of|mimo
+outre|prep|besides|kromě
+envers|prep|towards (attitude)|vůči
+près|adv|near, close|blízko
+loin|adv|far|daleko
+autour|adv|around|kolem
+travers|m|à travers: through|skrz
+au-dessus|adv|above|nad
+au-dessous|adv|below|pod
+auprès|adv|near, beside|u, vedle
+lors|adv|lors de: during|během
+afin|conj|afin de/que: in order to|aby
+ainsi|adv|thus, so|tak, takto
+cependant|adv|however|avšak
+pourtant|adv|yet, nevertheless|přesto
+toutefois|adv|however|nicméně
+néanmoins|adv|nevertheless|nicméně
+sinon|conj|otherwise, if not|jinak, jestli ne
+d'ailleurs|adv|besides, moreover|ostatně
+surtout|adv|above all, especially|hlavně
+seulement|adv|only|jen, pouze
+seul|adj|alone, only, single|sám, jediný
+même si|conj|even if|i když
+tandis que|conj|while, whereas|zatímco
+pendant que|conj|while|zatímco
+bien que|conj|although|ačkoli
+quoique|conj|although|ačkoli
+avant que|conj|before|dříve než
+sans que|conj|without|aniž
+pourvu que|conj|provided that; let's hope|pokud; snad
+dès que|conj|as soon as|jakmile
+aussitôt|adv|immediately|ihned
+soudain|adv|suddenly|náhle
+tout à coup|adv|suddenly|najednou
+tout de suite|adv|right away|hned
+peut-être|adv|maybe, perhaps|možná
+presque|adv|almost|skoro
+environ|adv|about, approximately|přibližně
+vraiment|adv|really|opravdu
+voire|adv|even, indeed|ba dokonce
+plutôt|adv|rather|spíše
+tellement|adv|so, so much|tak, tolik
+vite|adv|quickly, fast|rychle
+ensemble|adv|together|spolu
+lentement|adv|slowly|pomalu
+doucement|adv|gently, softly|jemně, potichu
+exactement|adv|exactly|přesně
+évidemment|adv|obviously|samozřejmě
+complètement|adv|completely|úplně
+absolument|adv|absolutely|naprosto
+probablement|adv|probably|pravděpodobně
+certainement|adv|certainly|jistě
+justement|adv|precisely, just|právě
+simplement|adv|simply|prostě
+rapidement|adv|quickly|rychle
+brusquement|adv|abruptly|prudce, náhle
+aussitôt que|conj|as soon as|jakmile
+oh|int|oh|ach, ó
+ah|int|ah|ach
+hé|int|hey|hej
+eh bien|int|well|nuže, tak
+bon|adj|good; well, OK|dobrý; tak, dobře
+bonjour|int|hello, good morning|dobrý den
+bonsoir|int|good evening|dobrý večer
+bonne nuit|int|good night|dobrou noc
+salut|int|hi; bye|ahoj
+au revoir|int|goodbye|na shledanou
+merci|int|thank you|děkuji
+s'il vous plaît|int|please|prosím
+s'il te plaît|int|please (informal)|prosím
+pardon|m|sorry, excuse me; forgiveness|promiňte; odpuštění
+excusez-moi|int|excuse me|promiňte
+d'accord|adv|OK, agreed|souhlasím, dobře
+zut|int|darn|sakra
+hélas|int|alas|bohužel, běda
+bravo|int|well done|bravo
+allô|int|hello (phone)|haló
+chut|int|shh|pst
+tiens|int|well, look, here|hele, na
+voyons|int|come on, let's see|no tak, uvidíme
+ouf|int|phew|uf
+aïe|int|ouch|au
+zéro|num|zero|nula
+un|num|one|jeden
+deux|num|two|dva
+trois|num|three|tři
+quatre|num|four|čtyři
+cinq|num|five|pět
+six|num|six|šest
+sept|num|seven|sedm
+huit|num|eight|osm
+neuf|num|nine; new|devět; nový
+dix|num|ten|deset
+onze|num|eleven|jedenáct
+douze|num|twelve|dvanáct
+treize|num|thirteen|třináct
+quatorze|num|fourteen|čtrnáct
+quinze|num|fifteen|patnáct
+seize|num|sixteen|šestnáct
+dix-sept|num|seventeen|sedmnáct
+dix-huit|num|eighteen|osmnáct
+dix-neuf|num|nineteen|devatenáct
+vingt|num|twenty|dvacet
+trente|num|thirty|třicet
+quarante|num|forty|čtyřicet
+cinquante|num|fifty|padesát
+soixante|num|sixty|šedesát
+soixante-dix|num|seventy|sedmdesát
+quatre-vingts|num|eighty|osmdesát
+quatre-vingt-dix|num|ninety|devadesát
+cent|num|hundred|sto
+cents|num|hundreds|stovky
+mille|num|thousand|tisíc
+million|m|million|milion
+milliard|m|billion|miliarda
+premier|adj|first|první
+première|adj|first (f.)|první
+deuxième|adj|second|druhý
+second|adj|second|druhý
+troisième|adj|third|třetí
+quatrième|adj|fourth|čtvrtý
+cinquième|adj|fifth|pátý
+sixième|adj|sixth|šestý
+septième|adj|seventh|sedmý
+huitième|adj|eighth|osmý
+neuvième|adj|ninth|devátý
+dixième|adj|tenth|desátý
+dernier|adj|last|poslední
+dernière|adj|last (f.)|poslední
+moitié|f|half|polovina
+demi|adj|half|půl
+quart|m|quarter|čtvrtina
+tiers|m|third|třetina
+douzaine|f|dozen|tucet
+dizaine|f|about ten|desítka
+centaine|f|about a hundred|stovka
+millier|m|about a thousand|tisícovka
+double|adj|double|dvojitý
+lundi|m|Monday|pondělí
+mardi|m|Tuesday|úterý
+mercredi|m|Wednesday|středa
+jeudi|m|Thursday|čtvrtek
+vendredi|m|Friday|pátek
+samedi|m|Saturday|sobota
+dimanche|m|Sunday|neděle
+janvier|m|January|leden
+février|m|February|únor
+mars|m|March|březen
+avril|m|April|duben
+mai|m|May|květen
+juin|m|June|červen
+juillet|m|July|červenec
+août|m|August|srpen
+septembre|m|September|září
+octobre|m|October|říjen
+novembre|m|November|listopad
+décembre|m|December|prosinec
+printemps|m|spring|jaro
+été|m|summer; been (p.p. of être)|léto; byl
+automne|m|autumn|podzim
+hiver|m|winter|zima
+être|v|to be|být
+avoir|v|to have|mít
+faire|v|to do, to make|dělat
+dire|v|to say, to tell|říct, říkat
+aller|v|to go|jít, jet
+pouvoir|v|can, to be able to; power (m.)|moci; moc
+voir|v|to see|vidět
+savoir|v|to know|vědět, umět
+vouloir|v|to want|chtít
+venir|v|to come|přijít
+devoir|v|must, to have to; to owe; duty (m.)|muset; dlužit; povinnost
+prendre|v|to take|vzít, brát
+trouver|v|to find|najít
+donner|v|to give|dát
+falloir|v|to be necessary (il faut)|být třeba, muset
+parler|v|to speak, to talk|mluvit
+mettre|v|to put|dát, položit
+passer|v|to pass, to spend|projít, strávit
+regarder|v|to look at, to watch|dívat se
+aimer|v|to love, to like|milovat, mít rád
+croire|v|to believe|věřit
+demander|v|to ask|ptát se, žádat
+rester|v|to stay, to remain|zůstat
+répondre|v|to answer|odpovědět
+entendre|v|to hear|slyšet
+penser|v|to think|myslet
+arriver|v|to arrive, to happen|přijet, stát se
+connaître|v|to know (be acquainted)|znát
+devenir|v|to become|stát se
+sentir|v|to feel, to smell|cítit
+sembler|v|to seem|zdát se
+tenir|v|to hold|držet
+comprendre|v|to understand|rozumět
+rendre|v|to give back, to make|vrátit; učinit
+attendre|v|to wait|čekat
+sortir|v|to go out|vyjít, vycházet
+vivre|v|to live|žít
+entrer|v|to enter|vstoupit
+porter|v|to carry, to wear|nést, nosit
+chercher|v|to look for|hledat
+revenir|v|to come back|vrátit se
+appeler|v|to call|volat, nazývat
+mourir|v|to die|zemřít
+partir|v|to leave|odejít, odjet
+jeter|v|to throw|hodit
+suivre|v|to follow|následovat
+écrire|v|to write|psát
+montrer|v|to show|ukázat
+tomber|v|to fall|spadnout
+ouvrir|v|to open|otevřít
+lire|v|to read|číst
+servir|v|to serve|sloužit, podávat
+recevoir|v|to receive|obdržet
+continuer|v|to continue|pokračovat
+reprendre|v|to resume, to take back|pokračovat, vzít zpět
+paraître|v|to appear, to seem|zdát se, objevit se
+manger|v|to eat|jíst
+boire|v|to drink|pít
+dormir|v|to sleep|spát
+courir|v|to run|běžet
+marcher|v|to walk; to work (function)|chodit; fungovat
+monter|v|to go up, to climb|vystoupit, jít nahoru
+descendre|v|to go down|sejít, sestoupit
+tourner|v|to turn|otočit
+lever|v|to raise, to lift|zvednout
+se lever|v|to get up, to stand up|vstát
+asseoir|v|to seat; s'asseoir: to sit down|posadit; sednout si
+coucher|v|to put to bed; se coucher: to go to bed|uložit; jít spát
+laisser|v|to leave, to let|nechat
+perdre|v|to lose|ztratit
+gagner|v|to win, to earn|vyhrát, vydělat
+jouer|v|to play|hrát
+travailler|v|to work|pracovat
+apprendre|v|to learn, to teach|učit se; naučit
+commencer|v|to begin|začít
+finir|v|to finish|skončit, dokončit
+essayer|v|to try|zkusit
+oublier|v|to forget|zapomenout
+souvenir|v|se souvenir: to remember; souvenir (m.)|vzpomenout si; vzpomínka
+rappeler|v|to remind, to call back|připomenout, zavolat zpět
+reconnaître|v|to recognize|poznat
+permettre|v|to allow|dovolit
+promettre|v|to promise|slíbit
+sourire|v|to smile; smile (m.)|usmát se; úsměv
+rire|v|to laugh; laughter (m.)|smát se; smích
+pleurer|v|to cry|plakat
+crier|v|to shout|křičet
+murmurer|v|to murmur, to whisper|zamumlat, šeptat
+chuchoter|v|to whisper|šeptat
+hurler|v|to yell, to howl|řvát, výt
+taire|v|se taire: to be quiet|mlčet, zmlknout
+ajouter|v|to add|dodat, přidat
+expliquer|v|to explain|vysvětlit
+raconter|v|to tell (a story)|vyprávět
+annoncer|v|to announce|oznámit
+déclarer|v|to declare|prohlásit
+affirmer|v|to assert|tvrdit
+avouer|v|to admit, to confess|přiznat
+nier|v|to deny|popřít
+refuser|v|to refuse|odmítnout
+accepter|v|to accept|přijmout
+décider|v|to decide|rozhodnout
+choisir|v|to choose|vybrat
+préférer|v|to prefer|dávat přednost
+espérer|v|to hope|doufat
+craindre|v|to fear|bát se
+avoir peur|v|to be afraid|bát se
+inquiéter|v|to worry|znepokojit; se: dělat si starosti
+aider|v|to help|pomoci
+empêcher|v|to prevent|zabránit
+arrêter|v|to stop; to arrest|zastavit; zatknout
+garder|v|to keep, to guard|ponechat, hlídat
+cacher|v|to hide|schovat
+découvrir|v|to discover|objevit
+apercevoir|v|to notice, to glimpse|zahlédnout
+remarquer|v|to notice|všimnout si
+observer|v|to observe|pozorovat
+fixer|v|to stare at; to fix|upřeně hledět; upevnit
+contempler|v|to contemplate|hledět, rozjímat
+écouter|v|to listen|poslouchat
+toucher|v|to touch|dotknout se
+tirer|v|to pull, to shoot|táhnout, střílet
+pousser|v|to push, to grow|tlačit, růst
+frapper|v|to hit, to knock|udeřit, zaklepat
+battre|v|to beat|bít, porazit
+casser|v|to break|rozbít
+briser|v|to break, to shatter|roztříštit
+couper|v|to cut|řezat, stříhat
+fermer|v|to close|zavřít
+poser|v|to put down; to ask (a question)|položit
+placer|v|to place|umístit
+ranger|v|to tidy, to put away|uklidit
+remplir|v|to fill|naplnit
+vider|v|to empty|vyprázdnit
+quitter|v|to leave|opustit
+rejoindre|v|to join, to rejoin|připojit se, dohonit
+rencontrer|v|to meet|potkat
+retrouver|v|to find again, to meet|znovu najít, sejít se
+retourner|v|to return, to turn over|vrátit se, otočit
+rentrer|v|to go home, to come back in|vrátit se domů
+habiter|v|to live (reside)|bydlet
+acheter|v|to buy|koupit
+vendre|v|to sell|prodat
+payer|v|to pay|platit
+coûter|v|to cost|stát (cenu)
+compter|v|to count|počítat
+changer|v|to change|změnit
+envoyer|v|to send|poslat
+apporter|v|to bring|přinést
+emporter|v|to take away|odnést
+amener|v|to bring (someone)|přivést
+emmener|v|to take (someone) away|odvést
+mener|v|to lead|vést
+conduire|v|to drive, to lead|řídit, vést
+voler|v|to fly; to steal|letět; krást
+nager|v|to swim|plavat
+sauter|v|to jump|skočit
+grimper|v|to climb|šplhat
+glisser|v|to slide, to slip|klouzat
+lancer|v|to throw, to launch|hodit, vrhnout
+attraper|v|to catch|chytit
+saisir|v|to seize, to grab|uchopit
+serrer|v|to squeeze, to tighten|stisknout
+lâcher|v|to let go, to drop|pustit
+tenter|v|to try, to tempt|zkusit, lákat
+réussir|v|to succeed|uspět
+échouer|v|to fail|selhat
+obtenir|v|to obtain|získat
+offrir|v|to offer, to give|nabídnout, darovat
+souffrir|v|to suffer|trpět
+couvrir|v|to cover|zakrýt
+naître|v|to be born|narodit se
+grandir|v|to grow up|vyrůst
+vieillir|v|to age|stárnout
+tuer|v|to kill|zabít
+sauver|v|to save|zachránit
+protéger|v|to protect|chránit
+défendre|v|to defend; to forbid|bránit; zakázat
+attaquer|v|to attack|zaútočit
+menacer|v|to threaten|vyhrožovat
+punir|v|to punish|potrestat
+pardonner|v|to forgive|odpustit
+mentir|v|to lie|lhát
+tromper|v|to deceive; se tromper: to be wrong|podvést; mýlit se
+deviner|v|to guess|hádat, uhodnout
+imaginer|v|to imagine|představit si
+rêver|v|to dream|snít
+réfléchir|v|to think, to reflect|přemýšlet
+considérer|v|to consider|zvážit, považovat
+juger|v|to judge|soudit
+valoir|v|to be worth|mít hodnotu, stát za
+suffire|v|to be enough|stačit
+manquer|v|to miss, to lack|chybět, postrádat
+exister|v|to exist|existovat
+apparaître|v|to appear|objevit se
+disparaître|v|to disappear|zmizet
+se passer|v|to happen|stát se, dít se
+produire|v|to produce|vyrábět, způsobit
+se produire|v|to happen|stát se
+occuper|v|to occupy|obsadit, zaměstnat
+s'occuper|v|to take care of|starat se
+intéresser|v|to interest|zajímat
+plaire|v|to please|líbit se
+agir|v|to act|jednat
+s'agir|v|il s'agit de: it is about|jde o
+s'approcher|v|to approach|přiblížit se
+approcher|v|to approach|přiblížit
+éloigner|v|to move away|vzdálit
+s'enfuir|v|to flee|utéct
+fuir|v|to flee|prchat
+échapper|v|to escape|uniknout
+s'échapper|v|to escape|uprchnout
+cesser|v|to stop, to cease|přestat
+achever|v|to complete|dokončit
+préparer|v|to prepare|připravit
+utiliser|v|to use|používat
+se servir|v|to use; to help oneself|použít; posloužit si
+ressembler|v|to resemble|podobat se
+ressentir|v|to feel|pociťovat
+souhaiter|v|to wish|přát si
+désirer|v|to desire|toužit
+oser|v|to dare|odvážit se
+risquer|v|to risk|riskovat
+hésiter|v|to hesitate|váhat
+plaisanter|v|to joke|žertovat
+se moquer|v|to make fun of|posmívat se
+se fâcher|v|to get angry|rozzlobit se
+se calmer|v|to calm down|uklidnit se
+se réveiller|v|to wake up|probudit se
+réveiller|v|to wake (someone)|vzbudit
+s'endormir|v|to fall asleep|usnout
+s'habiller|v|to get dressed|obléct se
+laver|v|to wash|mýt, prát
+se dépêcher|v|to hurry|pospíšit si
+se promener|v|to go for a walk|procházet se
+se tourner|v|to turn (oneself)|otočit se
+se retourner|v|to turn around|ohlédnout se
+se rendre|v|to go; to surrender|odebrat se; vzdát se
+se rendre compte|v|to realize|uvědomit si
+se demander|v|to wonder|ptát se sám sebe
+se trouver|v|to be (located)|nacházet se
+s'arrêter|v|to stop|zastavit se
+s'en aller|v|to go away|odejít
+se taire|v|to be silent|mlčet
+se battre|v|to fight|bojovat, prát se
+se mettre|v|se mettre à: to start|začít
+s'asseoir|v|to sit down|sednout si
+se coucher|v|to go to bed|jít spát
+se sentir|v|to feel|cítit se
+se souvenir|v|to remember|vzpomenout si
+s'appeler|v|to be called|jmenovat se
+homme|m|man|muž, člověk
+femme|f|woman; wife|žena; manželka
+enfant|mf|child|dítě
+fille|f|girl; daughter|dívka; dcera
+garçon|m|boy; waiter|chlapec; číšník
+père|m|father|otec
+mère|f|mother|matka
+fils|m|son|syn
+frère|m|brother|bratr
+sœur|f|sister|sestra
+parents|mpl|parents; relatives|rodiče; příbuzní
+oncle|m|uncle|strýc
+tante|f|aunt|teta
+cousin|m|cousin|bratranec
+cousine|f|cousin (f.)|sestřenice
+grand-père|m|grandfather|dědeček
+grand-mère|f|grandmother|babička
+grands-parents|mpl|grandparents|prarodiče
+neveu|m|nephew|synovec
+nièce|f|niece|neteř
+mari|m|husband|manžel
+épouse|f|wife|manželka
+époux|m|husband, spouse|manžel
+famille|f|family|rodina
+bébé|m|baby|miminko
+ami|m|friend|přítel, kamarád
+amie|f|friend (f.)|přítelkyně, kamarádka
+copain|m|friend, pal; boyfriend|kamarád; přítel
+copine|f|friend; girlfriend|kamarádka; přítelkyně
+voisin|m|neighbour|soused
+voisine|f|neighbour (f.)|sousedka
+gens|mpl|people|lidé
+monde|m|world; people|svět; lidé
+tout le monde|pron|everybody|všichni
+personne|f|person|osoba
+monsieur|m|sir, Mr, gentleman|pan, pane
+madame|f|madam, Mrs, lady|paní
+mademoiselle|f|miss|slečna
+messieurs|mpl|gentlemen|pánové
+dame|f|lady|dáma
+roi|m|king|král
+reine|f|queen|královna
+prince|m|prince|princ
+princesse|f|princess|princezna
+maître|m|master, teacher|mistr, pán, učitel
+maîtresse|f|mistress; teacher|paní; učitelka
+élève|mf|pupil, student|žák
+étudiant|m|student|student
+professeur|m|teacher, professor|učitel, profesor
+directeur|m|director, headmaster|ředitel
+directrice|f|headmistress|ředitelka
+médecin|m|doctor|lékař
+docteur|m|doctor|doktor
+infirmière|f|nurse|zdravotní sestra
+policier|m|police officer|policista
+soldat|m|soldier|voják
+juge|m|judge|soudce
+ministre|m|minister|ministr
+chef|m|chief, boss, chef|šéf, vůdce
+patron|m|boss|šéf
+ouvrier|m|worker|dělník
+paysan|m|peasant, farmer|rolník
+fermier|m|farmer|farmář
+marchand|m|merchant|obchodník
+vendeur|m|salesman|prodavač
+cuisinier|m|cook|kuchař
+gardien|m|guard, keeper|strážce, hlídač
+voleur|m|thief|zloděj
+ennemi|m|enemy|nepřítel
+héros|m|hero|hrdina
+jour|m|day|den
+journée|f|day (duration)|den
+nuit|f|night|noc
+matin|m|morning|ráno
+matinée|f|morning (duration)|dopoledne
+soir|m|evening|večer
+soirée|f|evening; party|večer; večírek
+midi|m|noon; south|poledne; jih
+minuit|m|midnight|půlnoc
+après-midi|m|afternoon|odpoledne
+heure|f|hour; o'clock; time|hodina; čas
+minute|f|minute|minuta
+seconde|f|second|vteřina
+instant|m|instant, moment|okamžik
+moment|m|moment|chvíle
+temps|m|time; weather|čas; počasí
+fois|f|time (occurrence)|krát, jednou
+semaine|f|week|týden
+mois|m|month|měsíc
+an|m|year|rok
+année|f|year|rok
+siècle|m|century|století
+date|f|date|datum
+âge|m|age|věk
+passé|m|past|minulost
+présent|m|present|přítomnost
+avenir|m|future|budoucnost
+futur|m|future|budoucnost
+début|m|beginning|začátek
+fin|f|end|konec
+milieu|m|middle|střed
+veille|f|eve, day before|předvečer
+lendemain|m|next day|další den
+retard|m|delay; en retard: late|zpoždění; pozdě
+vacances|fpl|holidays|prázdniny
+fête|f|party, celebration|oslava, svátek
+anniversaire|m|birthday|narozeniny
+Noël|m|Christmas|Vánoce
+Pâques|fpl|Easter|Velikonoce
+chose|f|thing|věc
+truc|m|thing, trick|věc, trik
+machin|m|thingy|věcička
+objet|m|object|předmět
+affaire|f|matter, affair, business|záležitost, věc
+affaires|fpl|things, belongings; business|věci; obchod
+façon|f|way, manner|způsob
+manière|f|manner|způsob
+sorte|f|sort, kind|druh
+genre|m|kind, type; gender|druh; rod
+espèce|f|species, kind|druh
+partie|f|part; game|část; hra, partie
+part|f|share, part|díl, podíl
+côté|m|side|strana
+bout|m|end, tip, piece|konec, kousek
+morceau|m|piece|kus
+reste|m|rest, remainder|zbytek
+nombre|m|number|počet, číslo
+numéro|m|number|číslo
+chiffre|m|figure, digit|číslice
+place|f|place, seat, square|místo, náměstí
+endroit|m|place, spot|místo
+lieu|m|place|místo
+coin|m|corner|roh, kout
+bord|m|edge, side|okraj, břeh
+fond|m|bottom, back|dno, pozadí
+haut|m|top|vršek
+bas|m|bottom; stocking|spodek; punčocha
+centre|m|centre|střed
+surface|f|surface|povrch
+ligne|f|line|čára, řádek
+rang|m|row, rank|řada
+rangée|f|row|řada
+tour|m|turn; tour, trick|kolo, řada; trik
+tour|f|tower|věž
+mot|m|word|slovo
+parole|f|word, speech|slovo, řeč
+phrase|f|sentence|věta
+langue|f|language; tongue|jazyk
+voix|f|voice|hlas
+nom|m|name; noun|jméno
+prénom|m|first name|křestní jméno
+question|f|question|otázka
+réponse|f|answer|odpověď
+idée|f|idea|nápad, myšlenka
+pensée|f|thought|myšlenka
+raison|f|reason|důvod, rozum
+avoir raison|v|to be right|mít pravdu
+avoir tort|v|to be wrong|mýlit se
+tort|m|wrong|křivda, chyba
+vérité|f|truth|pravda
+mensonge|m|lie|lež
+histoire|f|story; history|příběh; dějiny
+exemple|m|example|příklad
+cas|m|case|případ
+problème|m|problem|problém
+besoin|m|need|potřeba
+avoir besoin|v|to need|potřebovat
+envie|f|desire, wish; envy|chuť; závist
+avoir envie|v|to feel like|mít chuť
+peur|f|fear|strach
+faim|f|hunger|hlad
+soif|f|thirst|žízeň
+froid|m|cold|zima, chlad
+chaud|adj|hot, warm|horký, teplý
+sommeil|m|sleep|spánek
+rêve|m|dream|sen
+vie|f|life|život
+mort|f|death; dead|smrt; mrtvý
+amour|m|love|láska
+cœur|m|heart|srdce
+âme|f|soul|duše
+esprit|m|mind, spirit, wit|mysl, duch
+corps|m|body|tělo
+tête|f|head|hlava
+visage|m|face|obličej
+figure|f|face; figure|tvář; postava
+yeux|mpl|eyes|oči
+œil|m|eye|oko
+bouche|f|mouth|ústa
+nez|m|nose|nos
+oreille|f|ear|ucho
+cheveux|mpl|hair|vlasy
+cheveu|m|a hair|vlas
+main|f|hand|ruka
+bras|m|arm|paže, ruka
+jambe|f|leg|noha
+pied|m|foot|chodidlo, noha
+doigt|m|finger|prst
+dos|m|back|záda
+épaule|f|shoulder|rameno
+cou|m|neck|krk
+genou|m|knee|koleno
+ventre|m|belly|břicho
+poitrine|f|chest|hrudník
+dent|f|tooth|zub
+lèvre|f|lip|ret
+joue|f|cheek|tvář
+front|m|forehead; front|čelo; fronta
+menton|m|chin|brada
+peau|f|skin|kůže
+sang|m|blood|krev
+os|m|bone|kost
+regard|m|look, gaze|pohled
+geste|m|gesture|gesto
+pas|m|step|krok
+bruit|m|noise|hluk, zvuk
+silence|m|silence|ticho
+cri|m|cry, shout|výkřik
+lumière|f|light|světlo
+ombre|f|shadow, shade|stín
+feu|m|fire|oheň
+eau|f|water|voda
+air|m|air; look, tune|vzduch; výraz, melodie
+terre|f|earth, ground, land|země, půda
+ciel|m|sky|nebe
+soleil|m|sun|slunce
+lune|f|moon|měsíc
+étoile|f|star|hvězda
+vent|m|wind|vítr
+pluie|f|rain|déšť
+neige|f|snow|sníh
+nuage|m|cloud|mrak
+orage|m|storm|bouřka
+mer|f|sea|moře
+lac|m|lake|jezero
+rivière|f|river|řeka
+fleuve|m|river (large)|veletok, řeka
+montagne|f|mountain|hora
+colline|f|hill|kopec
+forêt|f|forest|les
+bois|m|wood, woods|dřevo; les
+arbre|m|tree|strom
+fleur|f|flower|květina
+herbe|f|grass; herb|tráva; bylina
+feuille|f|leaf; sheet|list
+pierre|f|stone|kámen
+rocher|m|rock|skála
+sable|m|sand|písek
+champ|m|field|pole
+jardin|m|garden|zahrada
+pays|m|country|země
+ville|f|town, city|město
+village|m|village|vesnice
+rue|f|street|ulice
+route|f|road|silnice, cesta
+chemin|m|path, way|cesta
+pont|m|bridge|most
+maison|f|house, home|dům, domov
+porte|f|door|dveře
+fenêtre|f|window|okno
+mur|m|wall|zeď
+toit|m|roof|střecha
+chambre|f|bedroom, room|ložnice, pokoj
+pièce|f|room; coin; play|místnost; mince; hra
+salle|f|hall, room|sál, místnost
+cuisine|f|kitchen; cooking|kuchyně; vaření
+escalier|m|staircase|schodiště
+étage|m|floor, storey|patro
+couloir|m|corridor|chodba
+sol|m|floor, ground|podlaha, zem
+plafond|m|ceiling|strop
+lit|m|bed|postel
+table|f|table|stůl
+chaise|f|chair|židle
+fauteuil|m|armchair|křeslo
+bureau|m|desk; office|psací stůl; kancelář
+armoire|f|wardrobe|skříň
+placard|m|cupboard|vestavěná skříň
+lampe|f|lamp|lampa
+miroir|m|mirror|zrcadlo
+clé|f|key|klíč
+clef|f|key|klíč
+livre|m|book|kniha
+livre|f|pound|libra
+lettre|f|letter|dopis; písmeno
+papier|m|paper|papír
+journal|m|newspaper; diary|noviny; deník
+carte|f|card; map|karta; mapa
+photo|f|photo|fotka
+image|f|picture|obrázek
+tableau|m|painting; board|obraz; tabule
+argent|m|money; silver|peníze; stříbro
+or|m|gold|zlato
+fer|m|iron|železo
+verre|m|glass|sklo; sklenice
+bouteille|f|bottle|láhev
+tasse|f|cup|šálek
+assiette|f|plate|talíř
+couteau|m|knife|nůž
+fourchette|f|fork|vidlička
+cuillère|f|spoon|lžíce
+boîte|f|box; can|krabice; plechovka
+sac|m|bag|taška
+paquet|m|parcel, packet|balík
+cadeau|m|present, gift|dárek
+vêtement|m|garment, clothes|oděv
+robe|f|dress; robe|šaty; róba
+chapeau|m|hat|klobouk
+manteau|m|coat|kabát
+chemise|f|shirt|košile
+pantalon|m|trousers|kalhoty
+chaussure|f|shoe|bota
+veste|f|jacket|sako, bunda
+pull|m|sweater|svetr
+pain|m|bread|chléb
+viande|f|meat|maso
+poisson|m|fish|ryba
+fromage|m|cheese|sýr
+lait|m|milk|mléko
+œuf|m|egg|vejce
+fruit|m|fruit|ovoce
+pomme|f|apple|jablko
+légume|m|vegetable|zelenina
+sucre|m|sugar|cukr
+sel|m|salt|sůl
+vin|m|wine|víno
+bière|f|beer|pivo
+café|m|coffee; café|káva; kavárna
+thé|m|tea|čaj
+repas|m|meal|jídlo
+petit déjeuner|m|breakfast|snídaně
+déjeuner|m|lunch; to have lunch|oběd; obědvat
+dîner|m|dinner; to dine|večeře; večeřet
+gâteau|m|cake|dort, koláč
+bonbon|m|sweet, candy|bonbon
+chocolat|m|chocolate|čokoláda
+nourriture|f|food|jídlo
+animal|m|animal|zvíře
+chien|m|dog|pes
+chat|m|cat|kočka
+cheval|m|horse|kůň
+oiseau|m|bird|pták
+souris|f|mouse|myš
+rat|m|rat|krysa
+serpent|m|snake|had
+loup|m|wolf|vlk
+école|f|school|škola
+classe|f|class, classroom|třída
+cours|m|lesson, course|hodina, kurz
+leçon|f|lesson|lekce
+devoir|m|homework; duty|úkol; povinnost
+examen|m|exam|zkouška
+travail|m|work|práce
+métier|m|trade, job|řemeslo, povolání
+emploi|m|job, use|zaměstnání, použití
+argent de poche|m|pocket money|kapesné
+voiture|f|car|auto
+train|m|train|vlak
+gare|f|station|nádraží
+bus|m|bus|autobus
+avion|m|plane|letadlo
+bateau|m|boat|loď
+vélo|m|bicycle|kolo
+voyage|m|journey, trip|cesta
+guerre|f|war|válka
+paix|f|peace|mír
+loi|f|law|zákon
+droit|m|right; law|právo
+pouvoir|m|power|moc
+force|f|strength, force|síla
+gouvernement|m|government|vláda
+État|m|state|stát
+société|f|society; company|společnost
+groupe|m|group|skupina
+équipe|f|team|tým
+match|m|match|zápas
+jeu|m|game|hra
+sport|m|sport|sport
+musique|f|music|hudba
+chanson|f|song|píseň
+film|m|film|film
+art|m|art|umění
+bon|adj|good|dobrý
+bonne|adj|good (f.)|dobrá
+mauvais|adj|bad|špatný
+grand|adj|big, tall, great|velký, vysoký
+petit|adj|small, little|malý
+gros|adj|big, fat|tlustý, velký
+long|adj|long|dlouhý
+court|adj|short|krátký
+haut|adj|high, tall|vysoký
+bas|adj|low|nízký
+large|adj|wide|široký
+étroit|adj|narrow|úzký
+épais|adj|thick|tlustý, hustý
+mince|adj|thin|tenký, štíhlý
+lourd|adj|heavy|těžký
+léger|adj|light|lehký
+nouveau|adj|new|nový
+nouvelle|adj|new (f.); news (f.)|nová; zpráva
+neuf|adj|brand new|zbrusu nový
+vieux|adj|old|starý
+vieil|adj|old (m. before vowel)|starý
+vieille|adj|old (f.)|stará
+jeune|adj|young|mladý
+âgé|adj|old, aged|starý, letitý
+beau|adj|beautiful, handsome|krásný, hezký
+bel|adj|beautiful (m. before vowel)|krásný
+belle|adj|beautiful (f.)|krásná
+joli|adj|pretty|hezký
+laid|adj|ugly|ošklivý
+propre|adj|clean; own|čistý; vlastní
+sale|adj|dirty|špinavý
+vrai|adj|true, real|pravdivý, skutečný
+faux|adj|false, wrong|falešný, nesprávný
+juste|adj|fair, right; just|spravedlivý, správný; právě
+facile|adj|easy|snadný
+difficile|adj|difficult|těžký, obtížný
+simple|adj|simple|jednoduchý
+possible|adj|possible|možný
+impossible|adj|impossible|nemožný
+important|adj|important|důležitý
+sûr|adj|sure, safe|jistý, bezpečný
+certain|adj|certain|jistý
+prêt|adj|ready|připravený
+plein|adj|full|plný
+vide|adj|empty|prázdný
+ouvert|adj|open|otevřený
+fermé|adj|closed|zavřený
+libre|adj|free|volný, svobodný
+riche|adj|rich|bohatý
+pauvre|adj|poor|chudý
+heureux|adj|happy|šťastný
+heureuse|adj|happy (f.)|šťastná
+malheureux|adj|unhappy, unfortunate|nešťastný
+triste|adj|sad|smutný
+content|adj|pleased|spokojený, rád
+fâché|adj|angry|rozzlobený
+fatigué|adj|tired|unavený
+malade|adj|ill, sick|nemocný
+fort|adj|strong; loud|silný; hlasitě
+faible|adj|weak|slabý
+gentil|adj|kind, nice|milý, hodný
+méchant|adj|nasty, wicked|zlý
+calme|adj|calm|klidný
+drôle|adj|funny|legrační
+étrange|adj|strange|podivný
+bizarre|adj|odd, weird|divný
+curieux|adj|curious|zvědavý, zvláštní
+intelligent|adj|intelligent|inteligentní
+bête|adj|stupid; beast (f.)|hloupý; zvíře
+stupide|adj|stupid|hloupý
+fou|adj|mad, crazy|šílený
+folle|adj|mad (f.)|šílená
+sérieux|adj|serious|vážný
+célèbre|adj|famous|slavný
+cher|adj|dear; expensive|drahý
+chère|adj|dear (f.)|drahá
+rapide|adj|fast|rychlý
+lent|adj|slow|pomalý
+froid|adj|cold|studený
+tiède|adj|lukewarm|vlažný
+sec|adj|dry|suchý
+sèche|adj|dry (f.)|suchá
+mouillé|adj|wet|mokrý
+humide|adj|damp|vlhký
+doux|adj|soft, sweet, mild|měkký, sladký, jemný
+douce|adj|soft, sweet (f.)|měkká, sladká
+dur|adj|hard|tvrdý
+clair|adj|clear, light|jasný, světlý
+sombre|adj|dark|tmavý, temný
+obscur|adj|dark, obscure|temný
+noir|adj|black|černý
+blanc|adj|white|bílý
+blanche|adj|white (f.)|bílá
+rouge|adj|red|červený
+bleu|adj|blue|modrý
+vert|adj|green|zelený
+jaune|adj|yellow|žlutý
+gris|adj|grey|šedý
+brun|adj|brown|hnědý
+marron|adj|brown|hnědý
+rose|adj|pink; rose (f.)|růžový; růže
+violet|adj|purple|fialový
+orange|adj|orange|oranžový
+doré|adj|golden|zlatý
+argenté|adj|silver|stříbrný
+pâle|adj|pale|bledý
+rond|adj|round|kulatý
+carré|adj|square|čtvercový
+droit|adj|straight; right|rovný; pravý
+gauche|adj|left; clumsy|levý; nešikovný
+premier|adj|first|první
+prochain|adj|next|příští
+précédent|adj|previous|předchozí
+ancien|adj|old, former|starý, bývalý
+moderne|adj|modern|moderní
+entier|adj|whole|celý
+seul|adj|alone|sám
+différent|adj|different|odlišný
+pareil|adj|similar, same|stejný
+semblable|adj|similar|podobný
+principal|adj|main|hlavní
+public|adj|public|veřejný
+privé|adj|private|soukromý
+général|adj|general|obecný
+particulier|adj|particular|zvláštní
+spécial|adj|special|zvláštní
+normal|adj|normal|normální
+naturel|adj|natural|přirozený
+humain|adj|human|lidský
+français|adj|French|francouzský
+anglais|adj|English|anglický
+tchèque|adj|Czech|český
+étranger|adj|foreign; stranger (m.)|cizí; cizinec

@@ -1,0 +1,592 @@
+absolument|adv|absolutely|absolutně
+accompagnateur|m|guide, escort|průvodce
+accord|m|agreement|souhlas
+achèvement|m|completion|dokončení
+acquis|adj|acquired|nabytý
+actif|m|assets|aktiva
+actuellement|adv|at present|nyní
+adieux|mpl|farewells|loučení
+adorable|adj|lovely|rozkošný
+adroitement|adv|skilfully|obratně
+affreusement|adv|dreadfully|hrozně
+âgé|adj|elderly|starší
+agréablement|adv|pleasantly|příjemně
+aiguë|adj|sharp (f.)|ostrá
+ailé|adj|winged|okřídlený
+aimablement|adv|kindly|vlídně
+aîné|adj|elder, eldest|starší, nejstarší
+aisément|adv|easily|snadno
+alentour|adv|around|kolem
+alimentaire|adj|food|potravinový
+allégrement|adv|cheerfully|vesele
+allemand|adj|German|německý
+américain|adj|American|americký
+amoureusement|adv|lovingly|láskyplně
+ample|adj|wide|široký
+anciennement|adv|formerly|dříve
+anglaise|adj|English (f.)|anglická
+animal|adj|animal|zvířecí
+annuel|adj|yearly|roční
+antérieur|adj|previous|předchozí
+anxieux|adj|worried|ustaraný
+apparent|adj|apparent|zjevný
+approximativement|adv|approximately|přibližně
+après-demain|adv|the day after tomorrow|pozítří
+arbitraire|adj|arbitrary|svévolný
+ardemment|adv|ardently|vroucně
+arrière|adj|rear|zadní
+artistique|adj|artistic|umělecký
+assidûment|adv|assiduously|pilně
+assurément|adv|certainly|zajisté
+atomique|adj|atomic|atomový
+attentivement|adv|carefully|pozorně
+au-dedans|adv|inside|uvnitř
+au-dehors|adv|outside|venku
+audacieusement|adv|boldly|odvážně
+aujourd'hui|adv|today|dnes
+auparavant|adv|before|dříve
+aussi longtemps que|conj|as long as|dokud
+aussitôt que|conj|as soon as|jakmile
+autant que|conj|as much as|tolik jako
+automatiquement|adv|automatically|automaticky
+autrefois|adv|once, formerly|kdysi
+avant-hier|adv|the day before yesterday|předevčírem
+avantageux|adj|advantageous|výhodný
+basique|adj|basic|základní
+bas|adv|low|nízko
+beaucoup trop|adv|far too much|příliš mnoho
+bel et bien|adv|well and truly|skutečně
+bénévole|adj|voluntary|dobrovolný
+bien-aimé|adj|beloved|milovaný
+bienvenu|adj|welcome|vítaný
+biologique|adj|biological; organic|biologický; bio
+blessant|adj|hurtful|zraňující
+bleu marine|adj|navy blue|námořnicky modrý
+bon marché|adj|cheap|levný
+bouleversé|adj|shattered|otřesený
+bref|adv|in short|zkrátka
+britannique|adj|British|britský
+bruyamment|adv|noisily|hlučně
+budgétaire|adj|budgetary|rozpočtový
+c'est|phr|it is|je to
+ça alors|int|well I never|no tohle
+calmement|adv|calmly|klidně
+capable|adj|able|schopný
+carrément|adv|downright|vyloženě
+catholique|adj|Catholic|katolický
+celle-ci|pron|this one (f.)|tato
+celle-là|pron|that one (f.)|tamta
+ceux-ci|pron|these|tito
+ceux-là|pron|those|tamti
+chaleureusement|adv|warmly|srdečně
+chinois|adj|Chinese|čínský
+chrétien|adj|Christian|křesťanský
+ci-dessous|adv|below|níže
+ci-dessus|adv|above|výše
+clairement|adv|clearly|zřetelně
+collectif|adj|collective|společný
+combien de|adv|how many|kolik
+comique|adj|funny|komický
+commercial|adj|commercial|obchodní
+communément|adv|commonly|obvykle
+complètement|adv|completely|úplně
+compréhensible|adj|understandable|pochopitelný
+concrètement|adv|in practical terms|konkrétně
+confusément|adv|vaguely|nejasně
+conjugal|adj|marital|manželský
+consciencieux|adj|conscientious|svědomitý
+considérablement|adv|considerably|značně
+contemporain|adj|contemporary|současný
+continuel|adj|continual|neustálý
+continuellement|adv|continually|neustále
+contre-attaque|f|counter-attack|protiútok
+correctement|adv|correctly|správně
+couramment|adv|fluently|plynně
+courtoisement|adv|courteously|zdvořile
+craintivement|adv|fearfully|bojácně
+cruellement|adv|cruelly|krutě
+culturel|adj|cultural|kulturní
+curieusement|adv|curiously|kupodivu
+dangereusement|adv|dangerously|nebezpečně
+débrouillard|adj|resourceful|vynalézavý
+décemment|adv|decently|slušně
+dedans|adv|in it|v tom
+définitif|adj|final|konečný
+définitivement|adv|for good|nadobro
+déjà vu|phr|déjà vu|déjà vu
+délicatement|adv|delicately|jemně
+délicieusement|adv|deliciously|lahodně
+demi-heure|f|half an hour|půlhodina
+démocratique|adj|democratic|demokratický
+dense|adj|thick|hustý
+dernièrement|adv|lately|v poslední době
+derrière|m|behind; bottom|zadek
+désespérément|adv|desperately|zoufale
+désormais|adv|henceforth|nadále
+dessous|m|underside|spodek
+dessus|m|top|vršek
+deuxièmement|adv|secondly|za druhé
+devant|m|front|předek
+différemment|adv|differently|jinak
+difficilement|adv|with difficulty|obtížně
+digne|adj|worthy|důstojný
+diplomatique|adj|diplomatic|diplomatický
+discrètement|adv|discreetly|diskrétně
+distinctement|adv|distinctly|zřetelně
+divin|adj|divine|božský
+doucement|adv|softly|potichu
+douloureusement|adv|painfully|bolestně
+dramatiquement|adv|dramatically|dramaticky
+drôlement|adv|really|pořádně
+durement|adv|harshly|tvrdě
+durant|prep|during|během
+économique|adj|economical|hospodárný
+effectivement|adv|indeed|skutečně
+efficace|adj|effective|účinný
+égal|adj|equal|rovný
+également|adv|also|rovněž
+électronique|adj|electronic|elektronický
+élégamment|adv|elegantly|elegantně
+emblématique|adj|iconic|symbolický
+en dessous|adv|underneath|pod tím
+en dessus|adv|on top|nad tím
+en-dehors|adv|outside|mimo
+encore une fois|adv|once again|ještě jednou
+énergiquement|adv|energetically|energicky
+énormément|adv|hugely|ohromně
+ensuite|adv|next|pak
+entièrement|adv|wholly|úplně
+environnemental|adj|environmental|ekologický
+épais|adj|thick|tlustý
+espagnol|adj|Spanish|španělský
+essentiellement|adv|mainly|hlavně
+et cetera|adv|et cetera|a tak dále
+étrangement|adv|strangely|podivně
+européen|adj|European|evropský
+éventuel|adj|possible|případný
+exactement|adv|exactly|přesně
+excellent|adj|excellent|výborný
+exceptionnellement|adv|exceptionally|výjimečně
+exclusivement|adv|exclusively|výhradně
+explicitement|adv|explicitly|výslovně
+extraordinairement|adv|extraordinarily|mimořádně
+facultatif|adj|optional|nepovinný
+familial|adj|family|rodinný
+fatalement|adv|inevitably|nevyhnutelně
+favorable|adj|favourable|příznivý
+fédéral|adj|federal|federální
+féminin|adj|feminine|ženský
+fermement|adv|firmly|pevně
+fiable|adj|reliable|spolehlivý
+fichtre|int|gosh|hrome
+financier|adj|financial|finanční
+fiscal|adj|tax|daňový
+fixement|adv|fixedly|upřeně
+fièrement|adv|proudly|pyšně
+fonctionnel|adj|functional|funkční
+forcément|adv|inevitably|nutně
+formellement|adv|formally|výslovně
+fortuitement|adv|by chance|náhodou
+fraîchement|adv|freshly|čerstvě
+franchement|adv|honestly|upřímně
+fréquemment|adv|frequently|často
+froidement|adv|coldly|chladně
+furtivement|adv|furtively|kradmo
+gaiement|adv|merrily|vesele
+généreusement|adv|generously|štědře
+gentiment|adv|nicely|hezky
+globalement|adv|overall|celkově
+gracieusement|adv|gracefully; free|půvabně; zdarma
+grandement|adv|greatly|velmi
+gratuitement|adv|free|zadarmo
+gravement|adv|gravely|vážně
+grièvement|adv|seriously|těžce
+grossièrement|adv|rudely|hrubě
+habilement|adv|skilfully|šikovně
+hardiment|adv|boldly|směle
+hâtivement|adv|hastily|ukvapeně
+hautement|adv|highly|vysoce
+hélas|adv|alas|bohužel
+hier soir|adv|last night|včera večer
+historiquement|adv|historically|historicky
+horriblement|adv|horribly|hrozně
+humainement|adv|humanly|lidsky
+humble|adj|humble|skromný
+humblement|adv|humbly|pokorně
+ici-bas|adv|here below|na zemi
+idéalement|adv|ideally|ideálně
+illico|adv|right away|okamžitě
+immanquablement|adv|without fail|nevyhnutelně
+immobile|adj|still|nehybný
+impatiemment|adv|impatiently|netrpělivě
+impeccablement|adv|impeccably|bezvadně
+impérativement|adv|absolutely|bezpodmínečně
+implicitement|adv|implicitly|mlčky
+impossible|adj|impossible|nemožný
+incessamment|adv|shortly|záhy
+incontestablement|adv|indisputably|nesporně
+inconsciemment|adv|unconsciously|nevědomky
+incroyablement|adv|incredibly|neuvěřitelně
+indéfiniment|adv|indefinitely|donekonečna
+indépendamment|adv|independently|nezávisle
+indirectement|adv|indirectly|nepřímo
+individuel|adj|individual|individuální
+inévitablement|adv|inevitably|nevyhnutelně
+infiniment|adv|infinitely|nekonečně
+injustement|adv|unfairly|nespravedlivě
+innocemment|adv|innocently|nevinně
+inquiet|adj|anxious|neklidný
+instamment|adv|insistently|naléhavě
+instantanément|adv|instantly|okamžitě
+intensément|adv|intensely|intenzivně
+intentionnellement|adv|intentionally|úmyslně
+intérieurement|adv|inwardly|v duchu
+international|adj|international|mezinárodní
+intimement|adv|intimately|důvěrně
+inversement|adv|conversely|naopak
+involontairement|adv|involuntarily|bezděčně
+ironiquement|adv|ironically|ironicky
+irrésistiblement|adv|irresistibly|neodolatelně
+italien|adj|Italian|italský
+jadis|adv|in olden days|za starých časů
+japonais|adj|Japanese|japonský
+jeudi|m|Thursday|čtvrtek
+jusqu'alors|adv|until then|do té doby
+jusqu'à présent|adv|until now|dosud
+juste|adv|just; exactly|právě; přesně
+là-dedans|adv|in there|tam uvnitř
+là-dessous|adv|under there|tam pod tím
+là-dessus|adv|on that; thereupon|na tom; nato
+là-haut|adv|up there|tam nahoře
+laborieusement|adv|laboriously|pracně
+largement|adv|widely; easily|široce; bohatě
+lentement|adv|slowly|pomalu
+lequel|pron|which|který
+lestement|adv|nimbly|hbitě
+librement|adv|freely|svobodně
+littéralement|adv|literally|doslova
+local|adj|local|místní
+loin|adv|far|daleko
+lointain|m|distance|dálka
+longtemps|adv|long|dlouho
+lorsque|conj|when|když
+lourdement|adv|heavily|těžce
+loyalement|adv|loyally|věrně
+lucidement|adv|lucidly|jasně
+machinalement|adv|mechanically|mechanicky
+magnifiquement|adv|magnificently|nádherně
+majoritaire|adj|majority|většinový
+mal à l'aise|adj|uncomfortable|nesvůj
+maladroitement|adv|clumsily|nešikovně
+malgré tout|adv|in spite of everything|navzdory všemu
+manifestement|adv|obviously|zjevně
+manuel|adj|manual|ruční
+marginal|adj|marginal|okrajový
+masculin|adj|masculine|mužský
+matériel|adj|material|hmotný
+maternel|adj|maternal|mateřský
+mauvaise|adj|bad (f.)|špatná
+médical|adj|medical|lékařský
+mensuel|adj|monthly|měsíční
+mentalement|adv|mentally|v duchu
+merveilleusement|adv|wonderfully|báječně
+mieux|m|best; improvement|to nejlepší; zlepšení
+mondial|adj|world|světový
+moral|adj|moral|morální
+moral|m|morale|morálka
+mortellement|adv|fatally|smrtelně
+mûrement|adv|carefully|zrale
+mutuel|adj|mutual|vzájemný
+mutuellement|adv|mutually|vzájemně
+mystérieusement|adv|mysteriously|tajemně
+naguère|adv|not long ago|nedávno
+naïvement|adv|naively|naivně
+national|adj|national|národní
+naturel|adj|natural|přirozený
+néanmoins|adv|nonetheless|nicméně
+nécessairement|adv|necessarily|nutně
+négligemment|adv|carelessly|nedbale
+nerveusement|adv|nervously|nervózně
+net|adv|clean; flatly|čistě; rázně
+nettement|adv|markedly|výrazně
+neuve|adj|new (f.)|nová
+noblement|adv|nobly|vznešeně
+nombreux|adj|many|mnohý
+nominal|adj|nominal|jmenovitý
+nonchalamment|adv|nonchalantly|nonšalantně
+nord|adj|north|severní
+nouvellement|adv|newly|nově
+nuit blanche|f|sleepless night|probdělá noc
+nullement|adv|not at all|vůbec ne
+objectif|adj|objective|objektivní
+obligatoirement|adv|necessarily|povinně
+obscurément|adv|obscurely|temně
+obstinément|adv|stubbornly|tvrdohlavě
+occasionnellement|adv|occasionally|příležitostně
+officiellement|adv|officially|oficiálně
+officieux|adj|unofficial|neoficiální
+oral|adj|oral|ústní
+ordinairement|adv|ordinarily|obvykle
+originairement|adv|originally|původně
+ouvertement|adv|openly|otevřeně
+pacifique|adj|peaceful|mírumilovný
+paisiblement|adv|peacefully|pokojně
+pâlement|adv|palely|bledě
+par-dessous|adv|underneath|zespodu
+par-dessus|prep|over|přes
+par-derrière|adv|from behind|zezadu
+par-devant|adv|in front|zepředu
+par conséquent|adv|consequently|v důsledku toho
+par moments|adv|at times|chvílemi
+parallèlement|adv|at the same time|souběžně
+parfois|adv|at times|občas
+parisien|adj|Parisian|pařížský
+parmi|prep|amongst|mezi
+partiel|adj|partial|částečný
+partout ailleurs|adv|everywhere else|všude jinde
+passablement|adv|fairly|dosti
+passionnément|adv|passionately|vášnivě
+paternel|adj|fatherly|otcovský
+pauvrement|adv|poorly|chudě
+pendant ce temps|adv|meanwhile|mezitím
+périodiquement|adv|periodically|pravidelně
+perpétuel|adj|perpetual|věčný
+perpétuellement|adv|perpetually|věčně
+pertinent|adj|relevant|relevantní
+peu à peu|adv|gradually|postupně
+pieusement|adv|piously|zbožně
+piteusement|adv|pitifully|žalostně
+pitoyablement|adv|pathetically|ubohě
+plaintivement|adv|plaintively|žalostně
+plaisamment|adv|amusingly|vtipně
+plus loin|adv|further|dál
+plus tôt|adv|earlier|dříve
+plusieurs fois|adv|several times|několikrát
+poétique|adj|poetic|básnický
+polonais|adj|Polish|polský
+pompeusement|adv|pompously|nabubřele
+ponctuellement|adv|punctually|dochvilně
+portugais|adj|Portuguese|portugalský
+positivement|adv|positively|kladně
+posément|adv|calmly|rozvážně
+pourquoi pas|adv|why not|proč ne
+pratiquement|adv|practically|prakticky
+préalable|adj|preliminary|předběžný
+précieusement|adv|preciously|pečlivě
+précipitamment|adv|hurriedly|spěšně
+premièrement|adv|firstly|za prvé
+présentement|adv|presently|nyní
+presque pas|adv|hardly at all|skoro vůbec
+prestement|adv|swiftly|svižně
+principalement|adv|mainly|především
+privé|adj|private|soukromý
+probablement|adv|probably|asi
+professionnel|adj|professional|profesionální
+progressivement|adv|gradually|postupně
+promptement|adv|promptly|pohotově
+proprement|adv|properly; cleanly|pořádně; čistě
+provisoirement|adv|temporarily|prozatím
+psychologique|adj|psychological|psychologický
+publiquement|adv|publicly|veřejně
+puissamment|adv|powerfully|mocně
+purement|adv|purely|čistě
+quasi|adv|almost|téměř
+quasiment|adv|almost|skoro
+quelque peu|adv|somewhat|poněkud
+quelquefois|adv|now and then|občas
+quiconque|pron|whoever|kdokoli
+quotidien|adj|daily|každodenní
+radicalement|adv|radically|radikálně
+rageusement|adv|angrily|vztekle
+raisonnablement|adv|reasonably|rozumně
+rapidement|adv|rapidly|rychle
+rationnel|adj|rational|racionální
+réciproque|adj|mutual|vzájemný
+réellement|adv|actually|skutečně
+régional|adj|regional|regionální
+régulièrement|adv|regularly|pravidelně
+relativement|adv|relatively|poměrně
+religieux|adj|religious|náboženský
+religieusement|adv|religiously|zbožně
+remarquablement|adv|remarkably|pozoruhodně
+résolument|adv|resolutely|rozhodně
+respectivement|adv|respectively|respektive
+respectueusement|adv|respectfully|uctivě
+ridiculement|adv|ridiculously|směšně
+rigoureusement|adv|rigorously|přísně
+romantique|adj|romantic|romantický
+rudement|adv|roughly; very|hrubě; velmi
+rural|adj|rural|venkovský
+russe|adj|Russian|ruský
+sacrément|adv|damned|zatraceně
+sainement|adv|healthily|zdravě
+salement|adv|dirtily; badly|špinavě; hrozně
+sauvagement|adv|wildly|divoce
+savamment|adv|skilfully|zkušeně
+scientifique|adj|scientific|vědecký
+scolaire|adj|academic|školní
+sec|adv|sharply|ostře
+sèchement|adv|curtly|úsečně
+secondaire|adj|minor|druhořadý
+séparément|adv|separately|odděleně
+sexuel|adj|sexual|sexuální
+significatif|adj|significant|významný
+simultanément|adv|simultaneously|současně
+singulier|adj|singular, peculiar|zvláštní
+social|adj|social|společenský
+soi-disant|adj|so-called|takzvaný
+sombrement|adv|darkly|zachmuřeně
+sommairement|adv|briefly|stručně
+soudainement|adv|all of a sudden|najednou
+soupçonneusement|adv|suspiciously|podezíravě
+sourdement|adv|dully|tlumeně
+sous peu|adv|shortly|zanedlouho
+spécialement|adv|specially|speciálně
+spontanément|adv|spontaneously|spontánně
+sportif|adj|sporty|sportovní
+stratégique|adj|strategic|strategický
+strictement|adv|strictly|přísně
+stupidement|adv|stupidly|hloupě
+subitement|adv|suddenly|náhle
+successivement|adv|successively|postupně
+sud|adj|south|jižní
+suffisamment|adv|sufficiently|dostatečně
+superbement|adv|superbly|skvěle
+supplémentaire|adj|additional|dodatečný
+surnaturel|adj|supernatural|nadpřirozený
+symbolique|adj|symbolic|symbolický
+systématiquement|adv|systematically|systematicky
+tacitement|adv|tacitly|mlčky
+tardivement|adv|belatedly|pozdě
+technique|adj|technical|technický
+temporaire|adj|temporary|dočasný
+tendrement|adv|tenderly|něžně
+théoriquement|adv|theoretically|teoreticky
+timidement|adv|shyly|nesměle
+tôt le matin|adv|early in the morning|brzy ráno
+tour à tour|adv|by turns|střídavě
+tous les deux|pron|both|oba
+tous les jours|adv|every day|každý den
+tout au plus|adv|at most|nanejvýš
+tout d'abord|adv|first of all|nejprve
+tout de suite|adv|immediately|hned
+toute la journée|adv|all day|celý den
+traditionnel|adj|traditional|tradiční
+tragiquement|adv|tragically|tragicky
+traîtreusement|adv|treacherously|zrádně
+tranquillement|adv|calmly|klidně
+très bien|adv|very well|velmi dobře
+triomphalement|adv|triumphantly|vítězoslavně
+troisièmement|adv|thirdly|za třetí
+trop tard|adv|too late|příliš pozdě
+uniquement|adv|solely|výhradně
+universel|adj|universal|všeobecný
+urbain|adj|urban|městský
+utile|adj|helpful|užitečný
+vaguement|adv|vaguely|neurčitě
+vaillamment|adv|valiantly|statečně
+véritable|adj|genuine|skutečný
+véritablement|adv|truly|opravdu
+vertical|adj|vertical|svislý
+vicieusement|adv|viciously|zlomyslně
+vigoureusement|adv|vigorously|důrazně
+virtuel|adj|virtual|virtuální
+visuel|adj|visual|vizuální
+vital|adj|vital|životně důležitý
+vivement|adv|sharply; deeply|prudce; hluboce
+volontairement|adv|deliberately|dobrovolně, úmyslně
+vraisemblable|adj|likely|pravděpodobný
+vraisemblablement|adv|probably|pravděpodobně
+abattre|v|to cut down|pokácet
+s'abattre|v|to crash down|zřítit se
+s'accrocher|v|to cling|přidržet se
+s'adosser|v|to lean back|opřít se zády
+s'affaler|v|to slump|svalit se
+s'affairer|v|to bustle about|shánět se
+s'agiter|v|to fidget|vrtět se
+s'allonger|v|to lie down|lehnout si
+s'amuser|v|to have fun|bavit se
+s'apprêter|v|to get ready|chystat se
+s'attendre|v|to expect|očekávat
+s'avancer|v|to move forward|vykročit
+s'éclaircir|v|to clear (s'éclaircir la gorge: to clear one's throat)|vyjasnit se (odkašlat si)
+s'écarter|v|to step aside|uhnout
+s'efforcer|v|to strive|snažit se
+s'élever|v|to rise|zvednout se
+s'éloigner|v|to move away|vzdálit se
+s'emparer|v|to seize|zmocnit se
+s'empresser|v|to hasten|pospíšit si
+s'énerver|v|to get worked up|rozčílit se
+s'engager|v|to commit; to enter|zavázat se; vjet
+s'enfoncer|v|to sink|zabořit se
+s'entraîner|v|to train|trénovat
+s'étendre|v|to stretch out|natáhnout se
+s'évanouir|v|to faint|omdlít
+s'exclamer|v|to exclaim|zvolat
+s'habituer|v|to get used|zvyknout si
+s'immobiliser|v|to come to a stop|znehybnět
+s'incliner|v|to bow|uklonit se
+s'inquiéter|v|to worry|strachovat se
+s'installer|v|to settle down|usadit se
+s'interrompre|v|to break off|zarazit se
+s'obstiner|v|to persist|trvat na svém
+s'ouvrir|v|to open|otevřít se
+se blottir|v|to snuggle|přitulit se
+se cacher|v|to hide|schovat se
+se casser|v|to break|zlomit se
+se coucher|v|to lie down|lehnout si
+se diriger|v|to head|mířit
+se disputer|v|to quarrel|hádat se
+se douter|v|to suspect|tušit
+se fâcher|v|to get cross|zlobit se
+se faufiler|v|to slip through|proklouznout
+se figer|v|to freeze|ztuhnout
+se frayer|v|se frayer un chemin: to make one's way|prodrat se
+se glisser|v|to slip|vklouznout
+se hâter|v|to hasten|pospíchat
+se hisser|v|to haul oneself up|vytáhnout se
+se jeter|v|to throw oneself|vrhnout se
+se lancer|v|to launch into|pustit se do
+se laver|v|to wash|umýt se
+se méfier|v|to be wary|mít se na pozoru
+se montrer|v|to appear|ukázat se
+se moucher|v|to blow one's nose|vysmrkat se
+se noyer|v|to drown|utopit se
+se pencher|v|to lean|naklonit se
+se plaindre|v|to complain|stěžovat si
+se précipiter|v|to dash|vrhnout se
+se préparer|v|to get ready|připravit se
+se presser|v|to crowd; to hurry|tlačit se; spěchat
+se raidir|v|to stiffen|ztuhnout
+se ranger|v|to line up|seřadit se
+se rapprocher|v|to draw near|přiblížit se
+se redresser|v|to sit up|narovnat se
+se relever|v|to get back up|zvednout se
+se remettre|v|to recover|zotavit se
+se rendormir|v|to fall asleep again|znovu usnout
+se reposer|v|to rest|odpočinout si
+se résoudre|v|to bring oneself to|odhodlat se
+se ressaisir|v|to pull oneself together|vzchopit se
+se retirer|v|to withdraw|stáhnout se
+se réunir|v|to get together|sejít se
+se révéler|v|to prove to be|ukázat se
+se sauver|v|to run away|utéct
+se sécher|v|to dry oneself|osušit se
+se serrer|v|to squeeze together|stisknout se
+se soucier|v|to care about|starat se
+se tenir|v|to stand; to behave|stát; chovat se
+se tordre|v|to twist; to writhe|vykloubit si; svíjet se
+se tromper|v|to make a mistake|splést se
+se vanter|v|to boast|chlubit se
+se vexer|v|to take offence|urazit se
+avoir lieu|v|to take place|konat se
+donner sur|v|to look onto|vést do, mít výhled na
+faire exprès|v|to do on purpose|dělat schválně
+faire semblant|v|to pretend|předstírat
+mettre en marche|v|to start|spustit
+prendre conscience|v|to become aware|uvědomit si
+rendre visite|v|to visit (someone)|navštívit
+tenir compte|v|to take into account|brát v úvahu
+valoir la peine|v|to be worth it|stát za to
+venir de|v|to have just (done)|právě (něco udělat)
+vouloir dire|v|to mean|znamenat

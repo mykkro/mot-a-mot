@@ -1,0 +1,1322 @@
+abeille|f|bee|včela
+abri|m|shelter|úkryt
+absence|f|absence|nepřítomnost
+accent|m|accent|přízvuk
+accident|m|accident|nehoda
+accord|m|agreement|dohoda, souhlas
+accueil|m|welcome|přivítání
+achat|m|purchase|nákup
+acier|m|steel|ocel
+acte|m|act|čin, akt
+action|f|action|čin, akce
+activité|f|activity|činnost
+adieu|m|farewell|sbohem
+adresse|f|address; skill|adresa; obratnost
+adulte|mf|adult|dospělý
+adversaire|mf|opponent|soupeř
+aéroport|m|airport|letiště
+affiche|f|poster|plakát
+âge|m|age|věk
+agent|m|agent, officer|agent, strážník
+aide|f|help|pomoc
+aigle|m|eagle|orel
+aiguille|f|needle; hand (clock)|jehla; ručička
+aile|f|wing|křídlo
+aîné|m|eldest|nejstarší
+alarme|f|alarm|poplach
+alcool|m|alcohol|alkohol
+aliment|m|food|potravina
+allée|f|path, avenue|alej, cesta
+allumette|f|match|zápalka
+amande|f|almond|mandle
+ambiance|f|atmosphere|atmosféra
+ambulance|f|ambulance|sanitka
+amende|f|fine|pokuta
+amitié|f|friendship|přátelství
+ampoule|f|light bulb; blister|žárovka; puchýř
+amulette|f|amulet|amulet
+ancêtre|mf|ancestor|předek
+ange|m|angel|anděl
+angle|m|angle, corner|úhel, roh
+angoisse|f|anguish|úzkost
+anneau|m|ring|kroužek, prsten
+annonce|f|announcement|oznámení
+antenne|f|antenna|anténa
+appareil|m|device, appliance|přístroj
+apparence|f|appearance|vzhled
+appartement|m|flat, apartment|byt
+appel|m|call|výzva, volání
+appétit|m|appetite|chuť k jídlu
+apprenti|m|apprentice|učeň
+araignée|f|spider|pavouk
+arbuste|m|shrub|keř
+arc|m|bow, arc|luk, oblouk
+arc-en-ciel|m|rainbow|duha
+architecte|m|architect|architekt
+argile|f|clay|hlína
+arme|f|weapon|zbraň
+armée|f|army|armáda
+armure|f|armour|brnění
+arrêt|m|stop|zastávka
+arrivée|f|arrival|příjezd
+article|m|article|článek
+artiste|mf|artist|umělec
+ascenseur|m|lift, elevator|výtah
+aspect|m|aspect|vzhled, stránka
+assaut|m|assault|útok
+assemblée|f|assembly|shromáždění
+assistant|m|assistant|asistent
+association|f|association|sdružení
+atelier|m|workshop|dílna
+atmosphère|f|atmosphere|atmosféra
+attaque|f|attack|útok
+attente|f|wait|čekání
+attention|f|attention|pozornost
+attitude|f|attitude|postoj
+auberge|f|inn|hostinec
+aube|f|dawn|úsvit
+audace|f|audacity|odvaha
+autobus|m|bus|autobus
+autorité|f|authority|autorita
+autoroute|f|motorway|dálnice
+avance|f|advance; en avance: early|náskok; v předstihu
+avantage|m|advantage|výhoda
+aventure|f|adventure|dobrodružství
+avertissement|m|warning|varování
+avis|m|opinion|názor
+avocat|m|lawyer; avocado|advokát; avokádo
+bagage|m|luggage|zavazadlo
+bague|f|ring|prsten
+baguette|f|stick; wand; baguette|hůlka; bageta
+bain|m|bath|koupel
+baiser|m|kiss|polibek
+balai|m|broom|koště
+balance|f|scales|váha
+balcon|m|balcony|balkón
+balle|f|ball; bullet|míček; kulka
+ballon|m|ball; balloon|míč; balón
+banane|f|banana|banán
+banc|m|bench|lavice
+bande|f|band, gang; strip|banda; pruh
+banque|f|bank|banka
+banquet|m|banquet|hostina
+barbe|f|beard|vousy
+barque|f|small boat|loďka
+barreau|m|bar|mříž, příčka
+barrière|f|barrier, fence|bariéra, plot
+bassin|m|pond, basin|nádrž, bazén
+bataille|f|battle|bitva
+bâton|m|stick|hůl
+batterie|f|battery; drums|baterie; bicí
+beauté|f|beauty|krása
+bec|m|beak|zobák
+berceau|m|cradle|kolébka
+berger|m|shepherd|pastýř
+besogne|f|work, job|práce
+bête|f|beast|zvíře
+beurre|m|butter|máslo
+bibliothèque|f|library|knihovna
+bijou|m|jewel|šperk
+billet|m|ticket; banknote|lístek; bankovka
+biscuit|m|biscuit|sušenka
+blague|f|joke|vtip
+blessure|f|wound|zranění
+bloc|m|block|blok
+bocal|m|jar|sklenice
+bœuf|m|ox; beef|vůl; hovězí
+bonheur|m|happiness|štěstí
+bonnet|m|hat, cap|čepice
+bord|m|edge|okraj
+botte|f|boot|holínka
+bouche|f|mouth|ústa
+bouchée|f|mouthful|sousto
+boucle|f|buckle; curl|přezka; kudrna
+bougie|f|candle|svíčka
+boule|f|ball|koule
+bouquet|m|bunch of flowers|kytice
+bourse|f|purse; scholarship|měšec; stipendium
+boussole|f|compass|kompas
+bouton|m|button; spot|knoflík; pupínek
+bracelet|m|bracelet|náramek
+branche|f|branch|větev
+bras|m|arm|paže
+brebis|f|ewe|ovce
+brique|f|brick|cihla
+brise|f|breeze|vánek
+brouillard|m|fog|mlha
+brume|f|mist|opar
+bulle|f|bubble|bublina
+buisson|m|bush|keř
+but|m|goal, aim|cíl; gól
+butin|m|loot|kořist
+cabane|f|hut|chatrč
+cabinet|m|office; closet|kabinet; kancelář
+cachette|f|hiding place|úkryt
+cachot|m|dungeon|žalář
+cadavre|m|corpse|mrtvola
+cadre|m|frame; executive|rám; vedoucí
+cage|f|cage|klec
+caillou|m|pebble|oblázek
+caisse|f|box; till|bedna; pokladna
+calendrier|m|calendar|kalendář
+calme|m|calm|klid
+camarade|mf|friend, comrade|kamarád
+caméra|f|camera|kamera
+camion|m|lorry, truck|nákladní auto
+camp|m|camp|tábor
+campagne|f|countryside; campaign|venkov; kampaň
+canapé|m|sofa|pohovka
+canard|m|duck|kachna
+canne|f|cane|hůl
+canon|m|cannon|dělo
+cape|f|cape, cloak|plášť
+capitaine|m|captain|kapitán
+caprice|m|whim|rozmar
+carafe|f|jug|karafa
+caractère|m|character, nature|povaha
+carnet|m|notebook|zápisník
+carotte|f|carrot|mrkev
+carreau|m|tile; window pane|dlaždice; okenní tabulka
+carrosse|m|coach|kočár
+carton|m|cardboard|lepenka, karton
+casque|m|helmet|helma
+casserole|f|saucepan|hrnec
+catastrophe|f|disaster|katastrofa
+cause|f|cause; à cause de: because of|příčina; kvůli
+cave|f|cellar|sklep
+caverne|f|cave|jeskyně
+ceinture|f|belt|pásek
+célébrité|f|fame; celebrity|sláva; celebrita
+cendre|f|ash|popel
+cercle|m|circle|kruh
+cercueil|m|coffin|rakev
+cérémonie|f|ceremony|obřad
+cerf|m|stag|jelen
+cerise|f|cherry|třešeň
+cerveau|m|brain|mozek
+chagrin|m|grief, sorrow|zármutek
+chaîne|f|chain; channel|řetěz; kanál
+chair|f|flesh|maso, tělo
+chaleur|f|heat|teplo, horko
+chambre|f|bedroom|ložnice
+chance|f|luck, chance|štěstí, šance
+chandelier|m|candlestick|svícen
+chandelle|f|candle|svíčka
+changement|m|change|změna
+chant|m|song, singing|zpěv
+chapelle|f|chapel|kaple
+chapitre|m|chapter|kapitola
+charbon|m|coal|uhlí
+charge|f|load, charge|náklad, břemeno
+chariot|m|trolley|vozík
+charme|m|charm|kouzlo, půvab
+château|m|castle|zámek, hrad
+chaudron|m|cauldron|kotel
+chauffeur|m|driver|řidič
+chaussette|f|sock|ponožka
+chauve-souris|f|bat|netopýr
+chemin de fer|m|railway|železnice
+cheminée|f|fireplace, chimney|krb, komín
+chêne|m|oak|dub
+chevalier|m|knight|rytíř
+cheville|f|ankle|kotník
+chèvre|f|goat|koza
+choc|m|shock|šok, náraz
+chœur|m|choir|sbor
+choix|m|choice|výběr
+chou|m|cabbage|zelí
+chouette|f|owl; great (adj.)|sova; skvělý
+ciel|m|sky; heaven|nebe
+cigarette|f|cigarette|cigareta
+cimetière|m|cemetery|hřbitov
+cinéma|m|cinema|kino
+circonstance|f|circumstance|okolnost
+cire|f|wax|vosk
+ciseaux|mpl|scissors|nůžky
+citron|m|lemon|citron
+citrouille|f|pumpkin|dýně
+clairière|f|clearing|mýtina
+clarté|f|light, clarity|jas, jasnost
+classeur|m|binder|šanon
+client|m|customer|zákazník
+climat|m|climate|podnebí
+cloche|f|bell|zvon
+clocher|m|bell tower|zvonice
+clou|m|nail|hřebík
+club|m|club|klub
+cochon|m|pig|prase
+code|m|code|kód, zákoník
+coffre|m|chest, trunk|truhla; kufr auta
+coffre-fort|m|safe|trezor
+colère|f|anger|hněv, vztek
+collier|m|necklace; collar|náhrdelník; obojek
+colonne|f|column|sloup
+combat|m|fight|boj
+comédie|f|comedy|komedie
+commencement|m|beginning|začátek
+commentaire|m|comment|komentář
+commerce|m|trade, shop|obchod
+commission|f|commission; errand|komise; pochůzka
+compagnie|f|company|společnost
+compagnon|m|companion|společník
+compartiment|m|compartment|kupé, přihrádka
+complice|mf|accomplice|spolupachatel
+comportement|m|behaviour|chování
+compte|m|account|účet
+comptoir|m|counter|pult
+concert|m|concert|koncert
+concours|m|competition|soutěž
+condition|f|condition|podmínka
+conduite|f|conduct; driving|chování; řízení
+confiance|f|trust|důvěra
+confiture|f|jam|džem
+confusion|f|confusion|zmatek
+congé|m|leave, holiday|volno, dovolená
+connaissance|f|knowledge; acquaintance|znalost; známý
+conscience|f|conscience; consciousness|svědomí; vědomí
+conseil|m|advice; council|rada
+conséquence|f|consequence|důsledek
+construction|f|construction|stavba
+conte|m|tale|pohádka
+contenu|m|content|obsah
+contraire|m|opposite|opak
+contrat|m|contract|smlouva
+contrôle|m|check, control|kontrola
+conversation|f|conversation|rozhovor
+coq|m|rooster|kohout
+coquille|f|shell|ulita, skořápka
+corbeau|m|crow, raven|vrána, havran
+corde|f|rope|provaz
+corne|f|horn|roh
+corridor|m|corridor|chodba
+costume|m|suit, costume|oblek, kostým
+côte|f|coast; rib|pobřeží; žebro
+coton|m|cotton|bavlna
+couche|f|layer; nappy|vrstva; plenka
+coude|m|elbow|loket
+couleur|f|colour|barva
+coup|m|blow, knock|rána, úder
+coupable|mf|culprit; guilty (adj.)|viník; vinný
+coupe|f|cup (trophy); cut|pohár; střih
+cour|f|courtyard; court|nádvoří; dvůr
+courage|m|courage|odvaha
+courant|m|current|proud
+courrier|m|mail|pošta
+course|f|race; errand|závod; nákup
+couronne|f|crown|koruna
+coussin|m|cushion|polštář
+couteau|m|knife|nůž
+coutume|f|custom|zvyk
+couvercle|m|lid|víko
+couverture|f|blanket; cover|deka; obálka
+crainte|f|fear|obava
+crâne|m|skull|lebka
+crapaud|m|toad|ropucha
+cravate|f|tie|kravata
+crayon|m|pencil|tužka
+crème|f|cream|krém, smetana
+crépuscule|m|dusk|soumrak
+creux|m|hollow|dutina
+crime|m|crime|zločin
+criminel|m|criminal|zločinec
+crise|f|crisis; fit|krize; záchvat
+cristal|m|crystal|krystal, křišťál
+croix|f|cross|kříž
+croûte|f|crust|kůrka
+cuillère|f|spoon|lžíce
+cuir|m|leather|kůže
+cuisse|f|thigh|stehno
+cuivre|m|copper|měď
+culotte|f|knickers|kalhotky
+culture|f|culture|kultura
+curiosité|f|curiosity|zvědavost
+danger|m|danger|nebezpečí
+danse|f|dance|tanec
+dé|m|die, dice|kostka
+débat|m|debate|debata
+débris|m|debris|trosky
+décision|f|decision|rozhodnutí
+décor|m|decor, scenery|výzdoba, kulisy
+défaite|f|defeat|porážka
+défaut|m|fault, flaw|vada
+défense|f|defence|obrana
+degré|m|degree|stupeň
+délai|m|deadline, time limit|lhůta
+délice|m|delight|potěšení
+demande|f|request|žádost
+démon|m|demon|démon
+départ|m|departure|odjezd
+dépense|f|expense|výdaj
+dernier|m|the last one|poslední
+désastre|m|disaster|pohroma
+descente|f|descent|sestup
+désert|m|desert|poušť
+désespoir|m|despair|zoufalství
+désir|m|desire|touha
+désordre|m|mess|nepořádek
+dessert|m|dessert|dezert
+dessin|m|drawing|kresba
+destin|m|fate|osud
+destination|f|destination|cíl cesty
+détail|m|detail|detail
+détective|m|detective|detektiv
+dette|f|debt|dluh
+deuil|m|mourning|smutek
+devise|f|motto; currency|heslo; měna
+devoir|m|duty|povinnost
+diable|m|devil|ďábel
+diamant|m|diamond|diamant
+dictionnaire|m|dictionary|slovník
+dieu|m|god|bůh
+différence|f|difference|rozdíl
+difficulté|f|difficulty|obtíž
+dignité|f|dignity|důstojnost
+diplôme|m|diploma|diplom
+direction|f|direction; management|směr; vedení
+discipline|f|discipline|kázeň, obor
+discours|m|speech|projev
+discussion|f|discussion|diskuse
+dispute|f|argument|hádka
+distance|f|distance|vzdálenost
+divan|m|couch|pohovka
+document|m|document|dokument
+doigt|m|finger|prst
+domaine|m|domain, estate|oblast, panství
+dommage|m|damage; c'est dommage: it's a pity|škoda
+don|m|gift, talent|dar, nadání
+dortoir|m|dormitory|ložnice (společná)
+dos|m|back|záda
+dossier|m|file; backrest|složka; opěradlo
+douane|f|customs|celnice
+douche|f|shower|sprcha
+douleur|f|pain|bolest
+doute|m|doubt|pochybnost
+dragon|m|dragon|drak
+drap|m|sheet|prostěradlo
+drapeau|m|flag|vlajka
+drogue|f|drug|droga
+duel|m|duel|souboj
+durée|f|duration|doba trvání
+eau|f|water|voda
+écaille|f|scale (fish)|šupina
+écharpe|f|scarf|šála
+échec|m|failure|neúspěch
+échecs|mpl|chess|šachy
+échelle|f|ladder; scale|žebřík; měřítko
+écho|m|echo|ozvěna
+éclair|m|lightning; flash|blesk
+éclat|m|burst; shine; fragment|výbuch; lesk; střep
+économie|f|economy; savings|ekonomika; úspory
+écorce|f|bark|kůra
+écran|m|screen|obrazovka
+écriture|f|writing, handwriting|písmo, rukopis
+écrivain|m|writer|spisovatel
+écurie|f|stable|stáj
+édifice|m|building|budova
+éducation|f|education|vzdělání, výchova
+effet|m|effect|účinek
+effort|m|effort|úsilí
+égal|m|equal|rovný
+église|f|church|kostel
+élan|m|momentum; elk|rozběh, nadšení; los
+électricité|f|electricity|elektřina
+élément|m|element|prvek
+éléphant|m|elephant|slon
+élégance|f|elegance|elegance
+émotion|f|emotion|emoce
+empereur|m|emperor|císař
+empire|m|empire|říše
+emploi du temps|m|timetable|rozvrh
+empreinte|f|print, footprint|otisk, stopa
+encre|f|ink|inkoust
+encrier|m|inkwell|kalamář
+énergie|f|energy|energie
+enfance|f|childhood|dětství
+enfer|m|hell|peklo
+énigme|f|riddle|hádanka
+ennui|m|boredom; trouble|nuda; potíž
+enquête|f|investigation|vyšetřování
+enseignant|m|teacher|učitel
+enseignement|m|teaching|výuka
+ensemble|m|whole, set|celek, soubor
+entrée|f|entrance; starter|vchod; předkrm
+entreprise|f|company, undertaking|podnik
+entretien|m|interview; maintenance|rozhovor; údržba
+enveloppe|f|envelope|obálka
+environs|mpl|surroundings|okolí
+épaule|f|shoulder|rameno
+épée|f|sword|meč
+épisode|m|episode|epizoda
+époque|f|era, time|doba, epocha
+épreuve|f|test, ordeal|zkouška
+équilibre|m|balance|rovnováha
+erreur|f|mistake|chyba
+escalier|m|stairs|schody
+espace|m|space|prostor
+espoir|m|hope|naděje
+espion|m|spy|špion
+essai|m|attempt; essay|pokus; esej
+est|m|east|východ
+estomac|m|stomach|žaludek
+étable|f|cowshed|chlév
+étagère|f|shelf|police
+étang|m|pond|rybník
+état|m|state, condition|stav
+étincelle|f|spark|jiskra
+étoffe|f|fabric|látka
+étonnement|m|astonishment|úžas
+étude|f|study|studium
+événement|m|event|událost
+évidence|f|evidence, obviousness|zřejmost
+examen|m|exam|zkouška
+excuse|f|excuse; apology|výmluva; omluva
+exercice|m|exercise|cvičení
+existence|f|existence|existence
+expérience|f|experience; experiment|zkušenost; pokus
+explication|f|explanation|vysvětlení
+explosion|f|explosion|výbuch
+expression|f|expression|výraz
+extérieur|m|outside|vnějšek
+fable|f|fable|bajka
+face|f|face, side; en face: opposite|tvář; naproti
+facteur|m|postman; factor|pošťák; činitel
+faculté|f|faculty, ability|fakulta, schopnost
+faiblesse|f|weakness|slabost
+faim|f|hunger|hlad
+fait|m|fact|fakt
+falaise|f|cliff|útes
+fantôme|m|ghost|duch
+farine|f|flour|mouka
+fatigue|f|tiredness|únava
+faute|f|fault, mistake|chyba, vina
+fauteuil|m|armchair|křeslo
+faveur|f|favour|přízeň
+fée|f|fairy|víla
+félicitations|fpl|congratulations|blahopřání
+fenêtre|f|window|okno
+fer|m|iron|železo
+ferme|f|farm|statek
+fermeture|f|closing|uzávěr
+festin|m|feast|hody
+festival|m|festival|festival
+feuillage|m|foliage|listí
+fiancé|m|fiancé|snoubenec
+ficelle|f|string|provázek
+fichier|m|file|soubor
+fièvre|f|fever|horečka
+fil|m|thread, wire|nit, drát
+file|f|line, queue|řada, fronta
+filet|m|net|síť
+fin|f|end|konec
+flacon|m|bottle, flask|lahvička
+flamme|f|flame|plamen
+flèche|f|arrow|šíp
+fleuve|m|river|řeka
+flot|m|flood, stream|proud, příval
+foi|f|faith|víra
+foin|m|hay|seno
+foire|f|fair|pouť, trh
+folie|f|madness|šílenství
+fonction|f|function|funkce
+fond|m|bottom|dno
+fontaine|f|fountain|fontána
+football|m|football|fotbal
+forme|f|shape, form|tvar, forma
+formule|f|formula; spell|vzorec; formule
+fortune|f|fortune|jmění, štěstí
+fossé|m|ditch|příkop
+fou|m|madman; bishop (chess)|blázen; střelec
+foudre|f|lightning|blesk
+foule|f|crowd|dav
+four|m|oven|trouba
+fourmi|f|ant|mravenec
+fourrure|f|fur|kožešina
+fraise|f|strawberry|jahoda
+franc|m|franc|frank
+frisson|m|shiver|mrazení
+frite|f|chip, French fry|hranolek
+front|m|forehead|čelo
+frontière|f|border|hranice
+fumée|f|smoke|kouř
+fureur|f|fury|zuřivost
+fusée|f|rocket|raketa
+fusil|m|rifle|puška
+gaieté|f|cheerfulness|veselost
+gant|m|glove|rukavice
+garage|m|garage|garáž
+garde|f|guard|stráž
+gare|f|station|nádraží
+gaz|m|gas|plyn
+gazon|m|lawn|trávník
+géant|m|giant|obr
+gelée|f|frost; jelly|mráz; želé
+gendarme|m|policeman|četník
+genou|m|knee|koleno
+geste|m|gesture|gesto
+glace|f|ice; ice cream; mirror|led; zmrzlina; zrcadlo
+gloire|f|glory|sláva
+gobelet|m|goblet, cup|pohár, kelímek
+gorge|f|throat|hrdlo
+goût|m|taste|chuť
+goutte|f|drop|kapka
+grain|m|grain|zrno
+graine|f|seed|semeno
+grand-chose|pron|pas grand-chose: not much|nic moc
+grandeur|f|size, greatness|velikost
+grange|f|barn|stodola
+gratitude|f|gratitude|vděčnost
+grenier|m|attic|půda
+grenouille|f|frog|žába
+grève|f|strike|stávka
+griffe|f|claw|dráp
+grille|f|gate, railings|mříž, brána
+grimace|f|grimace|grimasa
+grotte|f|cave|jeskyně
+groupe|m|group|skupina
+guerrier|m|warrior|bojovník
+guichet|m|ticket window|okénko, přepážka
+guide|m|guide|průvodce
+habit|m|outfit|oděv
+habitant|m|inhabitant|obyvatel
+habitude|f|habit|zvyk
+hache|f|axe|sekera
+haie|f|hedge|živý plot
+haine|f|hatred|nenávist
+haleine|f|breath|dech
+hall|m|hall|hala
+hameau|m|hamlet|osada
+hanche|f|hip|bok
+hasard|m|chance|náhoda
+hâte|f|haste|spěch
+hauteur|f|height|výška
+herbe|f|grass|tráva
+héritage|m|inheritance|dědictví
+héritier|m|heir|dědic
+hibou|m|owl|sova
+hirondelle|f|swallow|vlaštovka
+honneur|m|honour|čest
+honte|f|shame|stud, hanba
+hôpital|m|hospital|nemocnice
+horaire|m|timetable|jízdní řád
+horizon|m|horizon|obzor
+horloge|f|clock|hodiny
+horreur|f|horror|hrůza
+hôte|m|host; guest|hostitel; host
+hôtel|m|hotel|hotel
+huile|f|oil|olej
+humeur|f|mood|nálada
+humour|m|humour|humor
+hurlement|m|howl|vytí, řev
+hymne|m|anthem|hymna
+idiot|m|idiot|idiot
+île|f|island|ostrov
+image|f|picture|obrázek
+imagination|f|imagination|představivost
+impatience|f|impatience|netrpělivost
+importance|f|importance|důležitost
+impression|f|impression|dojem
+incendie|m|fire (blaze)|požár
+incident|m|incident|incident
+inconnu|m|stranger|neznámý
+indice|m|clue|stopa, vodítko
+individu|m|individual|jedinec
+information|f|information|informace
+injure|f|insult|urážka
+innocence|f|innocence|nevinnost
+inquiétude|f|worry|starost
+insecte|m|insect|hmyz
+instinct|m|instinct|instinkt
+instrument|m|instrument|nástroj
+insulte|f|insult|urážka
+intention|f|intention|úmysl
+intérêt|m|interest|zájem
+intérieur|m|inside|vnitřek
+interruption|f|interruption|přerušení
+invitation|f|invitation|pozvánka
+invité|m|guest|host
+ivoire|m|ivory|slonovina
+jalousie|f|jealousy|žárlivost
+jambon|m|ham|šunka
+jardinier|m|gardener|zahradník
+jet|m|jet, spurt|proud
+jeunesse|f|youth|mládí
+joie|f|joy|radost
+joueur|m|player|hráč
+jouet|m|toy|hračka
+jument|f|mare|klisna
+jupe|f|skirt|sukně
+jus|m|juice|šťáva
+justice|f|justice|spravedlnost
+kilomètre|m|kilometre|kilometr
+laboratoire|m|laboratory|laboratoř
+lâche|m|coward; loose (adj.)|zbabělec; volný
+laine|f|wool|vlna
+lait|m|milk|mléko
+lame|f|blade|čepel
+lampe|f|lamp|lampa
+lancement|m|launch|start
+lande|f|moor|vřesoviště
+lanterne|f|lantern|lucerna
+lapin|m|rabbit|králík
+larme|f|tear|slza
+lavabo|m|washbasin|umyvadlo
+légende|f|legend|pověst
+lèvre|f|lip|ret
+lézard|m|lizard|ještěrka
+liberté|f|freedom|svoboda
+lien|m|link, bond|pouto
+lierre|m|ivy|břečťan
+lieutenant|m|lieutenant|poručík
+lièvre|m|hare|zajíc
+limite|f|limit|hranice
+linge|m|laundry, linen|prádlo
+lion|m|lion|lev
+liquide|m|liquid|tekutina
+liste|f|list|seznam
+litre|m|litre|litr
+livraison|f|delivery|dodávka
+logement|m|accommodation|bydlení
+loisir|m|leisure|volný čas
+longueur|f|length|délka
+loupe|f|magnifying glass|lupa
+lumière|f|light|světlo
+lunettes|fpl|glasses|brýle
+lutte|f|struggle|zápas, boj
+luxe|m|luxury|přepych
+lycée|m|secondary school|gymnázium
+machine|f|machine|stroj
+mâchoire|f|jaw|čelist
+magasin|m|shop|obchod
+magie|f|magic|magie, kouzla
+magicien|m|magician|kouzelník
+maillot|m|jersey; swimsuit|dres; plavky
+maire|m|mayor|starosta
+mairie|f|town hall|radnice
+maison|f|house|dům
+majorité|f|majority|většina
+mal|m|evil; pain|zlo; bolest
+maladie|f|illness|nemoc
+malheur|m|misfortune|neštěstí
+malle|f|trunk|kufr, truhla
+manche|f|sleeve|rukáv
+manche|m|handle|rukojeť, násada
+manière|f|way|způsob
+manque|m|lack|nedostatek
+marbre|m|marble|mramor
+marche|f|step; walk|schod; chůze
+marché|m|market|trh
+mare|f|pond, pool|tůň
+marée|f|tide|příliv
+mariage|m|wedding, marriage|svatba
+marin|m|sailor|námořník
+marque|f|mark; brand|značka
+marteau|m|hammer|kladivo
+masque|m|mask|maska
+masse|f|mass|hmota, masa
+match|m|match|zápas
+matelas|m|mattress|matrace
+matériel|m|equipment|vybavení
+matière|f|matter; subject|látka; předmět
+mécanisme|m|mechanism|mechanismus
+méchanceté|f|nastiness|zlomyslnost
+médaille|f|medal|medaile
+médicament|m|medicine|lék
+mélange|m|mixture|směs
+membre|m|member; limb|člen; končetina
+mémoire|f|memory|paměť
+menace|f|threat|hrozba
+ménage|m|housework; household|domácnost
+mensonge|m|lie|lež
+menton|m|chin|brada
+menu|m|menu|jídelní lístek
+mépris|m|contempt|pohrdání
+merveille|f|marvel|zázrak
+message|m|message|vzkaz
+messe|f|mass|mše
+mesure|f|measure|míra
+métal|m|metal|kov
+méthode|f|method|metoda
+mètre|m|metre|metr
+meuble|m|piece of furniture|nábytek
+meurtre|m|murder|vražda
+meurtrier|m|murderer|vrah
+miel|m|honey|med
+miette|f|crumb|drobek
+mine|f|look, expression; mine|výraz; důl
+minorité|f|minority|menšina
+miracle|m|miracle|zázrak
+misère|f|poverty, misery|bída
+mission|f|mission|poslání
+mode|f|fashion|móda
+mode|m|mode, way|způsob
+modèle|m|model|vzor, model
+moine|m|monk|mnich
+moitié|f|half|polovina
+monnaie|f|currency; change|měna; drobné
+monstre|m|monster|netvor
+montre|f|watch|hodinky
+monument|m|monument|památník
+morale|f|morals; moral|morálka; ponaučení
+mort|m|dead person|mrtvý
+mot de passe|m|password|heslo
+moteur|m|engine|motor
+mouche|f|fly|moucha
+mouchoir|m|handkerchief|kapesník
+moustache|f|moustache|knír
+mouton|m|sheep|ovce
+mouvement|m|movement|pohyb
+moyen|m|means, way|prostředek
+muscle|m|muscle|sval
+musée|m|museum|muzeum
+mystère|m|mystery|záhada
+nain|m|dwarf|trpaslík
+naissance|f|birth|narození
+nation|f|nation|národ
+nature|f|nature|příroda
+navire|m|ship|loď
+nécessité|f|necessity|nutnost
+nerf|m|nerve|nerv
+neveu|m|nephew|synovec
+nid|m|nest|hnízdo
+niveau|m|level|úroveň
+noblesse|f|nobility|šlechta
+nœud|m|knot|uzel
+noir|m|black, darkness|čerň, tma
+noix|f|walnut, nut|ořech
+nord|m|north|sever
+note|f|note; mark|poznámka; známka
+nourriture|f|food|jídlo
+nouvelle|f|news; short story|zpráva; povídka
+nuage|m|cloud|mrak
+nuque|f|nape|šíje
+objectif|m|objective|cíl
+obligation|f|obligation|povinnost
+obscurité|f|darkness|tma
+observation|f|observation|pozorování
+obstacle|m|obstacle|překážka
+occasion|f|opportunity|příležitost
+océan|m|ocean|oceán
+odeur|f|smell|vůně, zápach
+œuvre|f|work (of art)|dílo
+offre|f|offer|nabídka
+oignon|m|onion|cibule
+ongle|m|nail|nehet
+opinion|f|opinion|názor
+or|m|gold|zlato
+orange|f|orange|pomeranč
+orchestre|m|orchestra|orchestr
+ordinateur|m|computer|počítač
+ordre|m|order|pořádek, rozkaz
+oreiller|m|pillow|polštář
+organisation|f|organization|organizace
+orgueil|m|pride|pýcha
+origine|f|origin|původ
+orphelin|m|orphan|sirotek
+orteil|m|toe|prst u nohy
+ouest|m|west|západ
+ours|m|bear|medvěd
+outil|m|tool|nástroj
+ouverture|f|opening|otvor, otevření
+page|f|page|stránka
+paille|f|straw|sláma
+paire|f|pair|pár
+palais|m|palace|palác
+panier|m|basket|koš
+panique|f|panic|panika
+panneau|m|sign, panel|cedule, panel
+pantoufle|f|slipper|pantofel
+papillon|m|butterfly|motýl
+paquet|m|parcel|balík
+paradis|m|paradise|ráj
+parapluie|m|umbrella|deštník
+parc|m|park|park
+parchemin|m|parchment|pergamen
+parfum|m|perfume; flavour|parfém; příchuť
+pari|m|bet|sázka
+parking|m|car park|parkoviště
+parole|f|word|slovo
+partenaire|mf|partner|partner
+parti|m|party (political)|strana
+passage|m|passage|průchod
+passager|m|passenger|cestující
+passion|f|passion|vášeň
+patience|f|patience|trpělivost
+patte|f|paw, leg|tlapa, noha
+paume|f|palm|dlaň
+paupière|f|eyelid|víčko
+pause|f|break|přestávka
+pavé|m|cobblestone|dlažební kostka
+pays|m|country|země
+paysage|m|landscape|krajina
+péché|m|sin|hřích
+peine|f|sorrow; trouble; à peine: barely|žal; námaha; sotva
+peintre|m|painter|malíř
+peinture|f|paint; painting|barva; malba
+pelouse|f|lawn|trávník
+pendule|f|clock|hodiny
+pensionnaire|mf|boarder|strávník, internátní žák
+pente|f|slope|svah
+perle|f|pearl|perla
+permission|f|permission|svolení
+perroquet|m|parrot|papoušek
+personnage|m|character|postava
+perte|f|loss|ztráta
+peuple|m|people|lid
+phare|m|lighthouse; headlight|maják; světlomet
+photo|f|photo|fotka
+pièce|f|room; coin|místnost; mince
+piège|m|trap|past
+pierre|f|stone|kámen
+pigeon|m|pigeon|holub
+pile|f|pile; battery|hromada; baterie
+pilier|m|pillar|pilíř
+pilote|m|pilot|pilot
+pin|m|pine|borovice
+pinceau|m|brush|štětec
+pique-nique|m|picnic|piknik
+piste|f|track, trail|stopa, dráha
+pistolet|m|pistol|pistole
+pitié|f|pity|soucit
+placard|m|cupboard|skříň
+plage|f|beach|pláž
+plaie|f|wound|rána
+plaine|f|plain|planina
+plaisir|m|pleasure|potěšení
+plan|m|plan, map|plán
+planche|f|plank, board|prkno
+plancher|m|floor|podlaha
+planète|f|planet|planeta
+plante|f|plant|rostlina
+plaque|f|plate, plaque|deska
+plat|m|dish|jídlo, mísa
+plateau|m|tray; plateau|podnos; plošina
+plomb|m|lead|olovo
+plombier|m|plumber|instalatér
+plume|f|feather; quill|pero, brk
+poche|f|pocket|kapsa
+poêle|f|frying pan|pánev
+poème|m|poem|báseň
+poésie|f|poetry|poezie
+poète|m|poet|básník
+poids|m|weight|váha
+poignée|f|handle; handful|klika; hrst
+poignet|m|wrist|zápěstí
+poing|m|fist|pěst
+pointe|f|point, tip|hrot, špička
+poire|f|pear|hruška
+poison|m|poison|jed
+poisson|m|fish|ryba
+poitrine|f|chest|hruď
+police|f|police|policie
+politesse|f|politeness|zdvořilost
+politique|f|politics|politika
+pommade|f|ointment|mast
+pomme de terre|f|potato|brambor
+pompe|f|pump|pumpa
+pompier|m|firefighter|hasič
+population|f|population|obyvatelstvo
+porc|m|pig, pork|prase, vepřové
+portail|m|gate|brána
+portefeuille|m|wallet|peněženka
+portière|f|car door|dvířka auta
+portrait|m|portrait|portrét
+position|f|position|poloha
+possibilité|f|possibility|možnost
+poste|f|post office|pošta
+poste|m|post, job; set|místo; přístroj
+pot|m|pot, jar|hrnec, květináč
+potion|f|potion|lektvar
+poubelle|f|bin|popelnice, koš
+poudre|f|powder|prášek
+poule|f|hen|slepice
+poulet|m|chicken|kuře
+poumon|m|lung|plíce
+poupée|f|doll|panenka
+pourboire|m|tip|spropitné
+poussière|f|dust|prach
+poutre|f|beam|trám
+pouvoir|m|power|moc
+prairie|f|meadow|louka
+pratique|f|practice|praxe
+précaution|f|precaution|opatrnost
+préfet|m|prefect|prefekt
+prénom|m|first name|křestní jméno
+préparation|f|preparation|příprava
+présence|f|presence|přítomnost
+président|m|president|prezident
+presse|f|press|tisk
+pression|f|pressure|tlak
+prêtre|m|priest|kněz
+preuve|f|proof|důkaz
+prière|f|prayer|modlitba
+principe|m|principle|zásada
+prison|f|prison|vězení
+prisonnier|m|prisoner|vězeň
+prix|m|price; prize|cena
+problème|m|problem|problém
+prochain|m|neighbour (fellow man)|bližní
+produit|m|product|výrobek
+profession|f|profession|povolání
+profondeur|f|depth|hloubka
+programme|m|programme|program
+progrès|m|progress|pokrok
+projet|m|project|projekt
+promenade|f|walk|procházka
+promesse|f|promise|slib
+propos|m|remark; à propos: by the way|poznámka; mimochodem
+propriétaire|mf|owner|majitel
+propriété|f|property|vlastnictví, pozemek
+protection|f|protection|ochrana
+province|f|province|venkov, provincie
+prudence|f|caution|opatrnost
+public|m|public|veřejnost
+puissance|f|power|moc, síla
+puits|m|well|studna
+punition|f|punishment|trest
+pupitre|m|desk|lavice, pult
+qualité|f|quality|kvalita
+quantité|f|quantity|množství
+quartier|m|district|čtvrť
+queue|f|tail; queue|ocas; fronta
+quotidien|m|daily paper; daily life|deník; všední den
+race|f|race, breed|rasa, plemeno
+racine|f|root|kořen
+radio|f|radio|rádio
+rage|f|rage|vztek
+raisin|m|grape|hrozno
+rameau|m|branch|větvička
+rang|m|rank, row|hodnost, řada
+rapport|m|report; relation|zpráva; vztah
+rayon|m|ray; shelf; radius|paprsek; regál; poloměr
+réalité|f|reality|skutečnost
+recette|f|recipe|recept
+recherche|f|research, search|výzkum, hledání
+récit|m|story|vyprávění
+récompense|f|reward|odměna
+reconnaissance|f|gratitude; recognition|vděčnost; uznání
+récréation|f|break (school)|přestávka
+reçu|m|receipt|stvrzenka
+réflexion|f|reflection, thought|úvaha
+refuge|m|refuge|útočiště
+regard|m|look|pohled
+régime|m|diet; regime|dieta; režim
+région|f|region|oblast
+règle|f|rule; ruler|pravidlo; pravítko
+règlement|m|regulations|předpisy
+regret|m|regret|lítost
+reine|f|queen|královna
+relation|f|relationship|vztah
+religion|f|religion|náboženství
+remède|m|remedy|lék
+remerciement|m|thanks|poděkování
+rempart|m|rampart|hradba
+rencontre|f|meeting|setkání
+rendez-vous|m|appointment|schůzka
+renard|m|fox|liška
+renseignement|m|information|informace
+rentrée|f|return to school|začátek školního roku
+repas|m|meal|jídlo
+répétition|f|repetition; rehearsal|opakování; zkouška
+réponse|f|answer|odpověď
+repos|m|rest|odpočinek
+représentant|m|representative|zástupce
+reproche|m|reproach|výčitka
+réputation|f|reputation|pověst
+réserve|f|reserve|zásoba
+résistance|f|resistance|odpor
+respect|m|respect|úcta
+respiration|f|breathing|dýchání
+responsabilité|f|responsibility|odpovědnost
+restaurant|m|restaurant|restaurace
+résultat|m|result|výsledek
+retour|m|return|návrat
+réunion|f|meeting|schůze
+rêve|m|dream|sen
+réveil|m|alarm clock; waking|budík; probuzení
+révolution|f|revolution|revoluce
+revue|f|magazine|časopis
+rhume|m|cold|rýma
+richesse|f|wealth|bohatství
+rideau|m|curtain|záclona, opona
+rire|m|laugh|smích
+risque|m|risk|riziko
+rivage|m|shore|břeh
+rive|f|bank|břeh
+riz|m|rice|rýže
+robinet|m|tap|kohoutek
+roche|f|rock|skála
+rôle|m|role|role
+roman|m|novel|román
+rond|m|circle|kruh
+ronde|f|round, patrol|obchůzka
+roue|f|wheel|kolo
+rouleau|m|roll, scroll|role, svitek
+royaume|m|kingdom|království
+ruban|m|ribbon|stuha
+ruche|f|beehive|úl
+ruelle|f|alley|ulička
+ruine|f|ruin|zřícenina
+ruisseau|m|stream|potok
+rumeur|f|rumour|pověst, šum
+ruse|f|trick, cunning|lest
+rythme|m|rhythm|rytmus
+sable|m|sand|písek
+sabot|m|clog; hoof|dřevák; kopyto
+sac à dos|m|backpack|batoh
+sacrifice|m|sacrifice|oběť
+sagesse|f|wisdom|moudrost
+saison|f|season|roční období
+salade|f|salad, lettuce|salát
+salaire|m|salary|plat
+salle de bains|f|bathroom|koupelna
+salon|m|living room|obývák, salon
+salut|m|greeting; salvation|pozdrav; spása
+sandwich|m|sandwich|sendvič
+santé|f|health|zdraví
+sapin|m|fir tree|jedle
+satisfaction|f|satisfaction|uspokojení
+saucisse|f|sausage|klobása
+saule|m|willow|vrba
+saut|m|jump|skok
+sauvage|m|savage; wild (adj.)|divoch; divoký
+savant|m|scholar, scientist|učenec
+savon|m|soap|mýdlo
+scandale|m|scandal|skandál
+scène|f|stage; scene|jeviště; scéna
+science|f|science|věda
+sculpture|f|sculpture|socha
+séance|f|session|sezení
+seau|m|bucket|kbelík
+secret|m|secret|tajemství
+secrétaire|mf|secretary|sekretářka
+sécurité|f|security|bezpečnost
+seigneur|m|lord|pán
+sein|m|breast; au sein de: within|prs; v rámci
+séjour|m|stay|pobyt
+semelle|f|sole|podrážka
+sens|m|sense; direction|smysl; směr
+sentier|m|path|stezka
+sentiment|m|feeling|cit, pocit
+sentinelle|f|sentry|hlídka
+série|f|series|série
+serpent|m|snake|had
+serre|f|greenhouse|skleník
+serrure|f|lock|zámek
+serveur|m|waiter|číšník
+service|m|service; favour|služba; laskavost
+serviette|f|towel; napkin|ručník; ubrousek
+seuil|m|threshold|práh
+siège|m|seat; siege|sedadlo; obléhání
+signal|m|signal|signál
+signature|f|signature|podpis
+signe|m|sign|znamení
+silhouette|f|silhouette, figure|silueta
+singe|m|monkey|opice
+situation|f|situation|situace
+sœur|f|sister|sestra
+soie|f|silk|hedvábí
+soin|m|care|péče
+sol|m|ground|zem
+soldat|m|soldier|voják
+solitude|f|loneliness|samota
+solution|f|solution|řešení
+sommet|m|summit|vrchol
+sorcellerie|f|witchcraft|čarodějnictví
+sorcier|m|wizard, sorcerer|čaroděj
+sorcière|f|witch|čarodějnice
+sort|m|fate; spell|osud; kouzlo
+sortie|f|exit|východ
+sortilège|m|spell|kouzlo
+souci|m|worry|starost
+soucoupe|f|saucer|podšálek
+souffle|m|breath|dech
+souffrance|f|suffering|utrpení
+soulagement|m|relief|úleva
+soulier|m|shoe|střevíc
+soupçon|m|suspicion|podezření
+soupe|f|soup|polévka
+soupir|m|sigh|povzdech
+source|f|spring, source|pramen, zdroj
+sourcil|m|eyebrow|obočí
+sourire|m|smile|úsměv
+souterrain|m|underground passage|podzemní chodba
+souvenir|m|memory; souvenir|vzpomínka; suvenýr
+spectacle|m|show|představení
+spectateur|m|spectator|divák
+sport|m|sport|sport
+stade|m|stadium; stage|stadion; stadium
+statue|f|statue|socha
+style|m|style|styl
+stylo|m|pen|pero
+succès|m|success|úspěch
+sucre|m|sugar|cukr
+sud|m|south|jih
+sueur|f|sweat|pot
+suite|f|continuation; tout de suite: at once|pokračování; hned
+sujet|m|subject|předmět, téma
+supplice|m|torture|muka
+surprise|f|surprise|překvapení
+surveillance|f|supervision|dohled
+survivant|m|survivor|přeživší
+symbole|m|symbol|symbol
+système|m|system|systém
+tabac|m|tobacco|tabák
+tableau|m|picture; blackboard|obraz; tabule
+tablier|m|apron|zástěra
+tabouret|m|stool|stolička
+tache|f|stain, spot|skvrna
+tâche|f|task|úkol
+taille|f|size; waist|velikost; pas
+tailleur|m|tailor|krejčí
+talent|m|talent|nadání
+talon|m|heel|pata, podpatek
+tambour|m|drum|buben
+tapis|m|carpet, rug|koberec
+tapisserie|f|tapestry|gobelín
+tarte|f|tart|koláč
+tas|m|pile|hromada
+taureau|m|bull|býk
+taxi|m|taxi|taxík
+technique|f|technique|technika
+teinte|f|tint, shade|odstín
+télé|f|TV|televize
+téléphone|m|telephone|telefon
+télévision|f|television|televize
+témoin|m|witness|svědek
+température|f|temperature|teplota
+tempête|f|storm|bouře
+temple|m|temple|chrám
+tendresse|f|tenderness|něha
+tension|f|tension|napětí
+tente|f|tent|stan
+tentative|f|attempt|pokus
+tenue|f|outfit|oblečení
+terrain|m|ground, pitch|pozemek, hřiště
+terrasse|f|terrace|terasa
+terreur|f|terror|hrůza
+territoire|m|territory|území
+texte|m|text|text
+théâtre|m|theatre|divadlo
+théière|f|teapot|čajová konvice
+théorie|f|theory|teorie
+tige|f|stem|stonek
+tigre|m|tiger|tygr
+timbre|m|stamp|známka
+tir|m|shooting|střelba
+tiroir|m|drawer|šuplík
+tissu|m|fabric|látka
+titre|m|title|titul, název
+toile|f|cloth, canvas; web|plátno; pavučina
+toilettes|fpl|toilet|záchod
+tombe|f|grave|hrob
+tombeau|m|tomb|hrobka
+tonneau|m|barrel|sud
+tonnerre|m|thunder|hrom
+torche|f|torch|pochodeň
+tornade|f|tornado|tornádo
+torrent|m|torrent|bystřina
+tortue|f|tortoise|želva
+torture|f|torture|mučení
+total|m|total|součet
+touche|f|key (keyboard)|klávesa
+toux|f|cough|kašel
+trace|f|trace, track|stopa
+tradition|f|tradition|tradice
+traduction|f|translation|překlad
+tragédie|f|tragedy|tragédie
+trahison|f|betrayal|zrada
+trait|m|feature, line|rys, čára
+traité|m|treaty|smlouva
+traître|m|traitor|zrádce
+trajet|m|journey|cesta
+tranche|f|slice|plátek
+tranquillité|f|peace, quiet|klid
+trappe|f|trapdoor|padací dveře
+travaux|mpl|works|práce, stavba
+traversée|f|crossing|přechod
+trésor|m|treasure|poklad
+tribunal|m|court|soud
+tricot|m|knitting; sweater|pletení; svetr
+tristesse|f|sadness|smutek
+triomphe|m|triumph|triumf
+trompette|f|trumpet|trubka
+tronc|m|trunk|kmen
+trône|m|throne|trůn
+trophée|m|trophy|trofej
+trottoir|m|pavement|chodník
+trou|m|hole|díra
+troupe|f|troop|oddíl
+troupeau|m|herd|stádo
+trousse|f|pencil case|penál
+tuile|f|tile|taška (střešní)
+tunnel|m|tunnel|tunel
+tuyau|m|pipe; tip|trubka; tip
+type|m|type; guy|typ; chlap
+tyran|m|tyrant|tyran
+uniforme|m|uniform|uniforma
+union|f|union|svaz
+univers|m|universe|vesmír
+université|f|university|univerzita
+urgence|f|emergency|naléhavost
+usage|m|use|použití
+usine|f|factory|továrna
+utilité|f|usefulness|užitečnost
+vache|f|cow|kráva
+vague|f|wave|vlna
+vaisselle|f|dishes|nádobí
+valeur|f|value|hodnota
+valise|f|suitcase|kufr
+vallée|f|valley|údolí
+vampire|m|vampire|upír
+vapeur|f|steam|pára
+veine|f|vein; luck|žíla; štěstí
+vélo|m|bike|kolo
+velours|m|velvet|samet
+vendeuse|f|shop assistant|prodavačka
+vengeance|f|revenge|pomsta
+ventre|m|belly|břicho
+verdict|m|verdict|rozsudek
+verger|m|orchard|sad
+verre|m|glass|sklenice
+verrou|m|bolt|závora
+vertige|m|dizziness|závrať
+veste|f|jacket|sako
+vestiaire|m|cloakroom|šatna
+vêtements|mpl|clothes|oblečení
+victime|f|victim|oběť
+victoire|f|victory|vítězství
+vide|m|void, emptiness|prázdnota
+vieillard|m|old man|stařec
+vieillesse|f|old age|stáří
+vigne|f|vine|réva
+villa|f|villa|vila
+vinaigre|m|vinegar|ocet
+violence|f|violence|násilí
+violon|m|violin|housle
+vipère|f|viper|zmije
+virage|m|bend|zatáčka
+vision|f|vision|vidění
+visite|f|visit|návštěva
+visiteur|m|visitor|návštěvník
+vitesse|f|speed|rychlost
+vitre|f|window pane|okenní tabulka
+vitrine|f|shop window|výloha
+vocabulaire|m|vocabulary|slovní zásoba
+vœu|m|wish, vow|přání, slib
+voile|f|sail|plachta
+voile|m|veil|závoj
+voisinage|m|neighbourhood|sousedství
+vol|m|flight; theft|let; krádež
+volaille|f|poultry|drůbež
+volcan|m|volcano|sopka
+volet|m|shutter|okenice
+volonté|f|will|vůle
+volume|m|volume|objem, svazek
+vote|m|vote|hlasování
+voûte|f|vault|klenba
+voyageur|m|traveller|cestovatel
+vue|f|view, sight|výhled, zrak
+wagon|m|carriage|vagón
+yeux|mpl|eyes|oči
+zone|f|zone|oblast
+zoo|m|zoo|zoo

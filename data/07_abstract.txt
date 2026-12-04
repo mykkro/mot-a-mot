@@ -1,0 +1,511 @@
+abondance|f|abundance|hojnost
+abus|m|abuse|zneužití
+accès|m|access|přístup
+accomplissement|m|achievement|splnění, úspěch
+accroissement|m|increase|růst
+accusation|f|accusation|obvinění
+acquisition|f|acquisition|získání
+adaptation|f|adaptation|přizpůsobení
+addition|f|addition; bill|sčítání; účet
+administration|f|administration|správa
+admission|f|admission|přijetí
+adolescence|f|adolescence|dospívání
+adolescent|m|teenager|dospívající
+adoption|f|adoption|adopce
+affirmation|f|statement|tvrzení
+agitation|f|agitation, bustle|neklid, ruch
+agression|f|aggression, assault|agrese, napadení
+alliance|f|alliance; wedding ring|spojenectví; snubní prsten
+allié|m|ally|spojenec
+allusion|f|allusion|narážka
+ambition|f|ambition|ctižádost
+amélioration|f|improvement|zlepšení
+analyse|f|analysis|rozbor
+animation|f|liveliness|ruch, oživení
+annulation|f|cancellation|zrušení
+apparition|f|apparition, appearance|zjevení, objevení se
+application|f|application|použití, aplikace
+appréciation|f|appreciation|ocenění
+approbation|f|approval|souhlas
+argument|m|argument|argument
+arrangement|m|arrangement|uspořádání
+aspiration|f|aspiration|touha
+assistance|f|assistance|pomoc
+assurance|f|confidence; insurance|jistota; pojištění
+attachement|m|attachment|náklonnost
+attraction|f|attraction|přitažlivost, atrakce
+augmentation|f|increase; pay rise|zvýšení
+authenticité|f|authenticity|pravost
+autonomie|f|autonomy|samostatnost
+autorisation|f|authorization|povolení
+aversion|f|aversion|odpor
+bavardage|m|chatter|tlachání
+bénédiction|f|blessing|požehnání
+bénéfice|m|profit|zisk
+bêtise|f|stupidity; silly thing|hloupost
+bienfait|m|benefit|dobrodiní
+bienveillance|f|kindness|laskavost
+bonté|f|goodness, kindness|dobrota
+bravoure|f|bravery|statečnost
+brutalité|f|brutality|brutalita
+calcul|m|calculation|výpočet
+capacité|f|capacity, ability|schopnost
+caractéristique|f|characteristic|rys
+certitude|f|certainty|jistota
+charité|f|charity|dobročinnost
+chute|f|fall|pád
+civilisation|f|civilization|civilizace
+clémence|f|clemency|shovívavost
+colonisation|f|colonization|kolonizace
+combinaison|f|combination|kombinace
+commandement|m|command|velení, přikázání
+communication|f|communication|komunikace
+communauté|f|community|společenství
+comparaison|f|comparison|srovnání
+compassion|f|compassion|soucit
+compétence|f|competence|způsobilost
+compétition|f|competition|soutěž
+complexité|f|complexity|složitost
+compliment|m|compliment|poklona
+complot|m|plot|spiknutí
+compréhension|f|understanding|porozumění
+concentration|f|concentration|soustředění
+conception|f|conception, design|pojetí, návrh
+concession|f|concession|ústupek
+conclusion|f|conclusion|závěr
+concurrence|f|competition|konkurence
+condamné|m|convict|odsouzený
+confession|f|confession|zpověď
+confirmation|f|confirmation|potvrzení
+conflit|m|conflict|konflikt
+conformité|f|conformity|shoda
+connexion|f|connection|spojení
+conquête|f|conquest|dobytí
+consentement|m|consent|souhlas
+conservation|f|preservation|uchování
+considération|f|consideration|ohled
+consolation|f|consolation|útěcha
+constatation|f|observation|zjištění
+consultation|f|consultation|konzultace
+contact|m|contact|kontakt
+contradiction|f|contradiction|rozpor
+contribution|f|contribution|příspěvek
+conviction|f|conviction|přesvědčení
+coopération|f|cooperation|spolupráce
+correction|f|correction|oprava
+correspondance|f|correspondence|korespondence
+corruption|f|corruption|korupce
+courtoisie|f|courtesy|zdvořilost
+création|f|creation|stvoření
+créature|f|creature|tvor
+crédit|m|credit|úvěr
+croissance|f|growth|růst
+croyance|f|belief|víra
+cruauté|f|cruelty|krutost
+culpabilité|f|guilt|vina
+cupidité|f|greed|chamtivost
+débâcle|f|collapse|debakl
+déclaration|f|declaration|prohlášení
+décoration|f|decoration|výzdoba
+découverte|f|discovery|objev
+défi|m|challenge|výzva
+définition|f|definition|definice
+délicatesse|f|delicacy, tact|jemnost, takt
+délivrance|f|deliverance, relief|vysvobození
+démarche|f|step; gait|krok; chůze
+démonstration|f|demonstration|ukázka
+dépendance|f|dependence|závislost
+déplacement|m|movement, trip|přesun, cesta
+dépression|f|depression|deprese
+désapprobation|f|disapproval|nesouhlas
+description|f|description|popis
+désobéissance|f|disobedience|neposlušnost
+destruction|f|destruction|zničení
+détermination|f|determination|odhodlání
+développement|m|development|vývoj
+dévouement|m|devotion|oddanost
+dialogue|m|dialogue|dialog
+dimension|f|dimension|rozměr
+diminution|f|decrease|snížení
+discrétion|f|discretion|diskrétnost
+disparition|f|disappearance|zmizení
+disposition|f|arrangement; disposal|uspořádání; dispozice
+distinction|f|distinction|rozlišení
+distraction|f|distraction; entertainment|rozptýlení; zábava
+distribution|f|distribution|rozdělování
+division|f|division|dělení
+domination|f|domination|nadvláda
+douceur|f|softness, gentleness|jemnost, mírnost
+droiture|f|uprightness|poctivost
+dureté|f|hardness|tvrdost
+éclaircissement|m|clarification|objasnění
+économie|f|economy|hospodářství
+efficacité|f|efficiency|účinnost
+égalité|f|equality|rovnost
+égoïsme|m|selfishness|sobectví
+élection|f|election|volba
+élévation|f|elevation|vyvýšení
+émerveillement|m|amazement|úžas
+émission|f|programme, broadcast|pořad
+empathie|f|empathy|empatie
+encouragement|m|encouragement|povzbuzení
+engagement|m|commitment|závazek
+enlèvement|m|kidnapping; removal|únos; odstranění
+enseignement|m|teaching|vyučování
+entente|f|understanding|dorozumění
+enterrement|m|burial, funeral|pohřeb
+entraînement|m|training|trénink
+environnement|m|environment|prostředí
+erreur|f|error|chyba
+éruption|f|eruption|výbuch
+espièglerie|f|mischievousness|šibalství
+estime|f|esteem|úcta
+éternité|f|eternity|věčnost
+évasion|f|escape|útěk
+évolution|f|evolution|vývoj
+exagération|f|exaggeration|přehánění
+exaltation|f|exaltation|nadšení
+exception|f|exception|výjimka
+excès|m|excess|nadbytek
+exclamation|f|exclamation|zvolání
+exécution|f|execution|provedení, poprava
+exemple|m|example|příklad
+exigence|f|demand|požadavek
+exil|m|exile|vyhnanství
+expédition|f|expedition|výprava
+explosion|f|explosion|exploze
+exposition|f|exhibition|výstava
+extension|f|extension|rozšíření
+fabrication|f|manufacture|výroba
+facilité|f|ease|snadnost
+faillite|f|bankruptcy|bankrot
+familiarité|f|familiarity|důvěrnost
+fanatisme|m|fanaticism|fanatismus
+fantaisie|f|fancy, imagination|fantazie
+fascination|f|fascination|fascinace
+fatalité|f|fate|osud
+fermeté|f|firmness|pevnost
+fidélité|f|loyalty|věrnost
+flatterie|f|flattery|lichocení
+folie|f|madness|šílenství
+formation|f|training; formation|vzdělání; útvar
+franchise|f|frankness|upřímnost
+fraternité|f|brotherhood|bratrství
+fréquence|f|frequency|četnost
+frustration|f|frustration|frustrace
+générosité|f|generosity|štědrost
+gentillesse|f|kindness|laskavost
+gestion|f|management|řízení
+grâce|f|grace; thanks to (grâce à)|milost, půvab; díky
+gravité|f|seriousness; gravity|vážnost; gravitace
+guérison|f|recovery|uzdravení
+habileté|f|skill|obratnost
+harmonie|f|harmony|souhlas, harmonie
+hésitation|f|hesitation|váhání
+hiérarchie|f|hierarchy|hierarchie
+honnêteté|f|honesty|poctivost
+hospitalité|f|hospitality|pohostinnost
+humanité|f|humanity|lidstvo, lidskost
+humiliation|f|humiliation|ponížení
+humilité|f|humility|pokora
+hypocrisie|f|hypocrisy|pokrytectví
+hypothèse|f|hypothesis|hypotéza
+identité|f|identity|totožnost
+ignorance|f|ignorance|nevědomost
+illusion|f|illusion|iluze
+impatience|f|impatience|netrpělivost
+imprudence|f|carelessness|neopatrnost
+impuissance|f|helplessness|bezmoc
+incapacité|f|inability|neschopnost
+incertitude|f|uncertainty|nejistota
+inconvénient|m|drawback|nevýhoda
+indépendance|f|independence|nezávislost
+indifférence|f|indifference|lhostejnost
+indulgence|f|leniency|shovívavost
+inégalité|f|inequality|nerovnost
+infirmité|f|disability|postižení
+influence|f|influence|vliv
+injustice|f|injustice|nespravedlnost
+inquisition|f|inquisition|inkvizice
+insolence|f|insolence|drzost
+inspection|f|inspection|kontrola
+inspiration|f|inspiration|inspirace
+installation|f|installation|instalace
+instruction|f|instruction; education|pokyn; vzdělání
+intelligence|f|intelligence|inteligence
+intensité|f|intensity|intenzita
+interdiction|f|ban|zákaz
+interprétation|f|interpretation|výklad
+intervention|f|intervention|zásah
+intimité|f|intimacy, privacy|soukromí
+intrigue|f|plot|zápletka, intrika
+intrusion|f|intrusion|vniknutí
+intuition|f|intuition|intuice
+invasion|f|invasion|invaze
+invention|f|invention|vynález
+ironie|f|irony|ironie
+isolement|m|isolation|izolace
+ivresse|f|drunkenness|opilost
+jugement|m|judgement|úsudek, rozsudek
+justesse|f|accuracy|přesnost
+lâcheté|f|cowardice|zbabělost
+largeur|f|width|šířka
+lassitude|f|weariness|únava
+lecture|f|reading|čtení
+légèreté|f|lightness|lehkost
+lenteur|f|slowness|pomalost
+libération|f|liberation|osvobození
+loyauté|f|loyalty|loajalita
+lucidité|f|lucidity|jasnost mysli
+maladresse|f|clumsiness|nešikovnost
+malaise|m|unease; faint|nevolnost; tíseň
+malchance|f|bad luck|smůla
+malentendu|m|misunderstanding|nedorozumění
+malhonnêteté|f|dishonesty|nepoctivost
+malice|f|mischief|šibalství
+manifestation|f|demonstration|demonstrace
+manœuvre|f|manoeuvre|manévr
+maturité|f|maturity|zralost
+méditation|f|meditation|rozjímání
+méfiance|f|distrust|nedůvěra
+mélancolie|f|melancholy|melancholie
+menace|f|threat|hrozba
+mention|f|mention|zmínka
+mérite|m|merit|zásluha
+merveille|f|wonder|div
+métamorphose|f|metamorphosis|proměna
+minutie|f|meticulousness|pečlivost
+modération|f|moderation|umírněnost
+modestie|f|modesty|skromnost
+modification|f|change|změna
+motivation|f|motivation|motivace
+motif|m|motive; pattern|motiv; vzor
+multitude|f|multitude|množství
+mutation|f|transfer; mutation|přeložení; mutace
+nécessité|f|necessity|nutnost
+négligence|f|negligence|nedbalost
+négociation|f|negotiation|vyjednávání
+neutralité|f|neutrality|neutralita
+nostalgie|f|nostalgia|stesk
+notion|f|notion|pojem
+obéissance|f|obedience|poslušnost
+objection|f|objection|námitka
+obligation|f|obligation|závazek
+obsession|f|obsession|posedlost
+obstination|f|stubbornness|tvrdohlavost
+occupation|f|occupation|zaměstnání, okupace
+offense|f|offence|urážka
+omission|f|omission|opomenutí
+opération|f|operation|operace
+opposition|f|opposition|odpor
+oppression|f|oppression|útlak
+optimisme|m|optimism|optimismus
+ordonnance|f|prescription|lékařský předpis
+organisation|f|organization|organizace
+orientation|f|orientation|orientace
+originalité|f|originality|originalita
+ouverture|f|opening|otevření
+paresse|f|laziness|lenost
+participation|f|participation|účast
+passivité|f|passivity|pasivita
+pauvreté|f|poverty|chudoba
+perception|f|perception|vnímání
+perfection|f|perfection|dokonalost
+performance|f|performance|výkon
+permission|f|permission|svolení
+persévérance|f|perseverance|vytrvalost
+persuasion|f|persuasion|přesvědčování
+perturbation|f|disruption|narušení
+pessimisme|m|pessimism|pesimismus
+peur|f|fear|strach
+philosophie|f|philosophy|filozofie
+plainte|f|complaint|stížnost
+plaisanterie|f|joke|žert
+politesse|f|politeness|zdvořilost
+popularité|f|popularity|obliba
+possession|f|possession|vlastnictví
+potentiel|m|potential|potenciál
+précision|f|precision|přesnost
+prédiction|f|prediction|předpověď
+préférence|f|preference|přednost
+préjugé|m|prejudice|předsudek
+préoccupation|f|concern|starost
+présentation|f|presentation|představení
+pressentiment|m|foreboding|předtucha
+prestige|m|prestige|prestiž
+prétexte|m|pretext|záminka
+prévision|f|forecast|předpověď
+priorité|f|priority|přednost
+privilège|m|privilege|výsada
+production|f|production|výroba
+profit|m|profit|zisk
+progression|f|progression|postup
+prolongation|f|extension|prodloužení
+promotion|f|promotion|povýšení
+proportion|f|proportion|poměr
+proposition|f|proposal|návrh
+prospérité|f|prosperity|prosperita
+protestation|f|protest|protest
+provocation|f|provocation|provokace
+proximité|f|proximity|blízkost
+publication|f|publication|publikace
+pudeur|f|modesty|stud
+pureté|f|purity|čistota
+qualification|f|qualification|kvalifikace
+rancœur|f|resentment|zášť
+rapidité|f|speed|rychlost
+réaction|f|reaction|reakce
+réalisation|f|achievement|uskutečnění
+rébellion|f|rebellion|vzpoura
+réconciliation|f|reconciliation|usmíření
+réconfort|m|comfort|útěcha
+réduction|f|reduction|snížení
+réforme|f|reform|reforma
+refus|m|refusal|odmítnutí
+régularité|f|regularity|pravidelnost
+rejet|m|rejection|odmítnutí
+remarque|f|remark|poznámka
+remplacement|m|replacement|náhrada
+rendement|m|output|výnos
+renommée|f|fame|věhlas
+renoncement|m|renunciation|zřeknutí se
+réparation|f|repair|oprava
+repentir|m|repentance|pokání
+reproduction|f|reproduction|reprodukce
+répulsion|f|repulsion|odpor
+réserve|f|reserve|rezerva
+résignation|f|resignation|rezignace
+résolution|f|resolution|rozhodnutí
+ressource|f|resource|zdroj
+restriction|f|restriction|omezení
+retenue|f|restraint|zdrženlivost
+réussite|f|success|úspěch
+revanche|f|revenge; return match|odveta
+révélation|f|revelation|odhalení
+révolte|f|revolt|vzpoura
+rigueur|f|rigour|přísnost
+rivalité|f|rivalry|rivalita
+routine|f|routine|rutina
+rudesse|f|roughness|drsnost
+sacrifice|m|sacrifice|oběť
+sanction|f|sanction|sankce
+sarcasme|m|sarcasm|sarkasmus
+satisfaction|f|satisfaction|spokojenost
+sauvetage|m|rescue|záchrana
+sécurité|f|safety|bezpečí
+sélection|f|selection|výběr
+sensation|f|sensation|pocit
+sensibilité|f|sensitivity|citlivost
+séparation|f|separation|odloučení
+sérénité|f|serenity|klid
+sévérité|f|severity|přísnost
+signification|f|meaning|význam
+simplicité|f|simplicity|jednoduchost
+sincérité|f|sincerity|upřímnost
+solidarité|f|solidarity|solidarita
+sollicitude|f|concern, care|péče
+soumission|f|submission|podřízenost
+soupçon|m|suspicion|podezření
+spécialité|f|speciality|specialita
+spontanéité|f|spontaneity|spontánnost
+stabilité|f|stability|stabilita
+stratégie|f|strategy|strategie
+stupidité|f|stupidity|hloupost
+substance|f|substance|látka
+succession|f|succession|posloupnost
+suggestion|f|suggestion|návrh
+supériorité|f|superiority|nadřazenost
+superstition|f|superstition|pověra
+supposition|f|assumption|předpoklad
+suppression|f|removal|odstranění
+susceptibilité|f|touchiness|vztahovačnost
+tactique|f|tactics|taktika
+témérité|f|recklessness|troufalost
+tendance|f|tendency|sklon
+tentation|f|temptation|pokušení
+timidité|f|shyness|plachost
+tolérance|f|tolerance|tolerance
+tourment|m|torment|trápení
+tranquillité|f|tranquillity|klid
+transformation|f|transformation|přeměna
+transition|f|transition|přechod
+transmission|f|transmission|přenos
+travail|m|work|práce
+tromperie|f|deception|klam
+tumulte|m|tumult|vřava
+unité|f|unity; unit|jednota; jednotka
+urgence|f|urgency|naléhavost
+utilisation|f|use|použití
+vanité|f|vanity|ješitnost
+variation|f|variation|obměna
+variété|f|variety|rozmanitost
+vérification|f|check|ověření
+vertu|f|virtue|ctnost
+vigilance|f|vigilance|ostražitost
+vigueur|f|vigour|síla
+violation|f|violation|porušení
+virtuosité|f|virtuosity|mistrovství
+vivacité|f|liveliness|živost
+vocation|f|vocation|povolání
+vulgarité|f|vulgarity|vulgárnost
+vulnérabilité|f|vulnerability|zranitelnost
+accident|m|accident|nehoda
+aide-mémoire|m|memo|připomínka
+ascension|f|ascent|výstup
+atout|m|asset, trump|trumf, výhoda
+attentat|m|attack (terrorist)|atentát
+bagarre|f|fight, brawl|rvačka
+bavure|f|blunder|přehmat
+cauchemar|m|nightmare|noční můra
+chantage|m|blackmail|vydírání
+châtiment|m|punishment|trest
+chuchotement|m|whisper|šepot
+clin d'œil|m|wink|mrknutí
+coïncidence|f|coincidence|náhoda
+complicité|f|complicity|spoluvina
+conjuration|f|conspiracy|spiknutí
+cortège|m|procession|průvod
+coup d'œil|m|glance|pohled
+craquement|m|crack, creak|praskot
+crépitement|m|crackling|praskání
+cris|mpl|shouts|výkřiky
+déguisement|m|disguise|převlek
+déluge|m|deluge|potopa
+dénouement|m|outcome|rozuzlení
+détour|m|detour|oklika
+éclat de rire|m|burst of laughter|výbuch smíchu
+effondrement|m|collapse|zhroucení
+égratignure|f|scratch|škrábnutí
+élan|m|surge, momentum|vzlet, rozběh
+embuscade|f|ambush|léčka
+emprise|f|hold, influence|nadvláda
+entrevue|f|interview|schůzka
+évanouissement|m|fainting|mdloba
+frémissement|m|quiver|zachvění
+gaffe|f|blunder|přešlap
+gémissement|m|groan|sténání
+gifle|f|slap|facka
+glissade|f|slide|klouzání
+grincement|m|creaking|skřípění
+grognement|m|grunt, growl|zavrčení
+halètement|m|panting|oddychování
+hoquet|m|hiccup|škytavka
+hululement|m|hoot|houkání
+murmure|m|murmur|šepot
+pas de course|m|running steps|běh
+plainte|f|moan; complaint|nářek; stížnost
+pleurs|mpl|tears|pláč
+poursuite|f|chase|pronásledování
+querelle|f|quarrel|hádka
+rafale|f|gust|poryv
+ricanement|m|snigger|uchechtnutí
+rugissement|m|roar|řev
+sanglot|m|sob|vzlyk
+secousse|f|jolt|otřes
+sifflement|m|whistle, hiss|hvízdání, syčení
+soubresaut|m|jolt|škubnutí
+sursaut|m|start, jump|leknutí
+tapage|m|racket|rámus
+tremblement|m|trembling|třes
+vacarme|m|din|rámus
+vertige|m|vertigo|závrať

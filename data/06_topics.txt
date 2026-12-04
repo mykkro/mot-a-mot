@@ -1,0 +1,744 @@
+abricot|m|apricot|meruňka
+agneau|m|lamb|jehně
+ail|m|garlic|česnek
+ananas|m|pineapple|ananas
+artichaut|m|artichoke|artyčok
+asperge|f|asparagus|chřest
+aubergine|f|aubergine|lilek
+bacon|m|bacon|slanina
+baie|f|berry; bay|bobule; zátoka
+beignet|m|doughnut, fritter|kobliha
+betterave|f|beetroot|červená řepa
+beurre de cacahuète|m|peanut butter|arašídové máslo
+biftek|m|steak|biftek
+blé|m|wheat|pšenice
+bouillie|f|porridge|kaše
+bouillon|m|broth|vývar
+brioche|f|brioche|brioška
+brocoli|m|broccoli|brokolice
+cacahuète|f|peanut|arašíd
+cannelle|f|cinnamon|skořice
+câpre|f|caper|kapara
+caramel|m|caramel|karamel
+cassis|m|blackcurrant|černý rybíz
+céleri|m|celery|celer
+céréales|fpl|cereals|cereálie
+champignon|m|mushroom|houba
+chips|fpl|crisps|brambůrky
+chou-fleur|m|cauliflower|květák
+choucroute|f|sauerkraut|kysané zelí
+ciboulette|f|chives|pažitka
+citrouille|f|pumpkin|dýně
+clémentine|f|clementine|klementinka
+cocotte|f|casserole dish|kastrol
+cognac|m|brandy|koňak
+compote|f|stewed fruit|kompot
+concombre|m|cucumber|okurka
+confiserie|f|confectionery|cukrovinky
+coq au vin|m|chicken in wine|kohout na víně
+cornichon|m|gherkin|okurka (nakládaná)
+côtelette|f|cutlet|kotleta
+courgette|f|courgette|cuketa
+crabe|m|crab|krab
+crêpe|f|pancake|palačinka
+crevette|f|shrimp|kreveta
+croissant|m|croissant|croissant
+croque-monsieur|m|toasted ham and cheese|toast se šunkou a sýrem
+cuisse de poulet|f|chicken leg|kuřecí stehno
+datte|f|date (fruit)|datle
+dinde|f|turkey|krůta
+eau minérale|f|mineral water|minerálka
+endive|f|chicory|čekanka
+épice|f|spice|koření
+épinards|mpl|spinach|špenát
+escargot|m|snail|hlemýžď
+farce|f|stuffing|nádivka
+figue|f|fig|fík
+flan|m|custard tart|pudinkový koláč
+framboise|f|raspberry|malina
+frites|fpl|chips, fries|hranolky
+fromage blanc|m|soft cheese|tvaroh
+galette|f|flat cake|placka
+gaufre|f|waffle|vafle
+gelée|f|jelly|želé
+gibier|m|game (meat)|zvěřina
+gigot|m|leg of lamb|kýta
+glaçon|m|ice cube|kostka ledu
+goûter|m|afternoon snack|svačina
+grenade|f|pomegranate; grenade|granátové jablko; granát
+grillade|f|grilled meat|grilované maso
+groseille|f|redcurrant|rybíz
+hamburger|m|hamburger|hamburger
+haricot|m|bean|fazole
+homard|m|lobster|humr
+huître|f|oyster|ústřice
+jambon|m|ham|šunka
+jaune d'œuf|m|egg yolk|žloutek
+ketchup|m|ketchup|kečup
+laitue|f|lettuce|hlávkový salát
+lard|m|bacon, lard|slanina, sádlo
+lentille|f|lentil; lens|čočka
+limonade|f|lemonade|limonáda
+maïs|m|maize, corn|kukuřice
+mangue|f|mango|mango
+marmelade|f|marmalade|marmeláda
+mayonnaise|f|mayonnaise|majonéza
+melon|m|melon|meloun
+menthe|f|mint|máta
+miel|m|honey|med
+moule|f|mussel|slávka
+moutarde|f|mustard|hořčice
+mûre|f|blackberry|ostružina
+myrtille|f|blueberry|borůvka
+navet|m|turnip|tuřín
+nouilles|fpl|noodles|nudle
+olive|f|olive|oliva
+omelette|f|omelette|omeleta
+pain d'épice|m|gingerbread|perník
+pamplemousse|m|grapefruit|grapefruit
+pâte|f|dough, pastry|těsto
+pâtes|fpl|pasta|těstoviny
+pâté|m|pâté|paštika
+pâtisserie|f|pastry; cake shop|zákusek; cukrárna
+pêche|f|peach; fishing|broskev; rybaření
+persil|m|parsley|petržel
+petits pois|mpl|peas|hrášek
+piment|m|chilli|feferonka
+pistache|f|pistachio|pistácie
+pizza|f|pizza|pizza
+poireau|m|leek|pórek
+pois|m|pea; dot|hrách; puntík
+poivre|m|pepper|pepř
+poivron|m|pepper (vegetable)|paprika
+porridge|m|porridge|ovesná kaše
+potage|m|soup|polévka
+potiron|m|pumpkin|dýně
+poulet rôti|m|roast chicken|pečené kuře
+prune|f|plum|švestka
+pruneau|m|prune|sušená švestka
+pudding|m|pudding|pudink
+purée|f|mashed potatoes|bramborová kaše
+radis|m|radish|ředkvička
+ragoût|m|stew|ragú, dušené maso
+raisin sec|m|raisin|rozinka
+rôti|m|roast|pečeně
+salami|m|salami|salám
+sardine|f|sardine|sardinka
+sauce|f|sauce|omáčka
+saucisson|m|dry sausage|trvanlivý salám
+saumon|m|salmon|losos
+semoule|f|semolina|krupice
+sirop|m|syrup|sirup
+soda|m|soda|limonáda
+sorbet|m|sorbet|sorbet
+steak|m|steak|steak
+tarte aux pommes|f|apple tart|jablečný koláč
+thon|m|tuna|tuňák
+tisane|f|herbal tea|bylinkový čaj
+toast|m|toast|toast
+tomate|f|tomato|rajče
+tourte|f|pie|paštika, koláč
+truite|f|trout|pstruh
+vanille|f|vanilla|vanilka
+veau|m|calf; veal|tele; telecí
+yaourt|m|yogurt|jogurt
+abat-jour|m|lampshade|stínidlo
+aspirateur|m|vacuum cleaner|vysavač
+baignoire|f|bathtub|vana
+balai-brosse|m|scrubbing brush|kartáč na podlahu
+bougeoir|m|candle holder|svícen
+buffet|m|sideboard; buffet|příborník; bufet
+cafetière|f|coffee maker|kávovar
+canapé|m|sofa|gauč
+carrelage|m|tiles|dlažba
+casier|m|locker|skříňka
+cave|f|cellar|sklep
+chaîne hi-fi|f|stereo|hi-fi věž
+chandail|m|sweater|svetr
+chauffage|m|heating|topení
+cintre|m|coat hanger|ramínko
+coiffeuse|f|dressing table; hairdresser|toaletní stolek; kadeřnice
+commode|f|chest of drawers|komoda
+congélateur|m|freezer|mrazák
+cour|f|yard|dvůr
+couette|f|duvet|peřina
+couverts|mpl|cutlery|příbory
+cuisinière|f|cooker|sporák
+débarras|m|junk room|komora
+douche|f|shower|sprcha
+drap|m|sheet|prostěradlo
+entrée|f|hall, entrance|předsíň, vchod
+évier|m|sink|dřez
+four à micro-ondes|m|microwave|mikrovlnka
+frigo|m|fridge|lednička
+réfrigérateur|m|refrigerator|lednice
+grille-pain|m|toaster|topinkovač
+haie|f|hedge|živý plot
+interrupteur|m|switch|vypínač
+lave-vaisselle|m|dishwasher|myčka
+lave-linge|m|washing machine|pračka
+loquet|m|latch|západka
+lustre|m|chandelier|lustr
+marche|f|step|schod
+moquette|f|carpet|koberec
+nappe|f|tablecloth|ubrus
+palier|m|landing|odpočívadlo
+paillasson|m|doormat|rohožka
+papier peint|m|wallpaper|tapeta
+paravent|m|screen|paraván
+penderie|f|wardrobe|šatník
+persienne|f|shutter|žaluzie
+pièce|f|room|pokoj
+poêle|m|stove|kamna
+poignée de porte|f|door handle|klika
+portemanteau|m|coat stand|věšák
+prise|f|socket; catch|zásuvka; úlovek
+radiateur|m|radiator|radiátor
+rampe|f|banister|zábradlí
+robinet|m|tap|kohoutek
+salle à manger|f|dining room|jídelna
+séjour|m|living room|obývací pokoj
+sonnette|f|doorbell|zvonek
+sous-sol|m|basement|suterén
+store|m|blind|roleta
+table de chevet|f|bedside table|noční stolek
+tiroir|m|drawer|šuplík
+tuyau|m|pipe|trubka
+vestibule|m|hall|vestibul
+volet|m|shutter|okenice
+baskets|fpl|trainers|tenisky
+béret|m|beret|baret
+blouse|f|smock, blouse|halena
+blouson|m|jacket|bunda
+bonnet|m|woolly hat|čepice
+botte|f|boot|bota (vysoká)
+bottine|f|ankle boot|kotníková bota
+boucle d'oreille|f|earring|náušnice
+bretelles|fpl|braces|kšandy
+cagoule|f|balaclava|kukla
+caleçon|m|boxer shorts|trenýrky
+casquette|f|cap|kšiltovka
+chaussons|mpl|slippers|bačkory
+chemise de nuit|f|nightdress|noční košile
+chemisier|m|blouse|halenka
+collant|m|tights|punčocháče
+col|m|collar; pass|límec; průsmyk
+costume|m|suit|oblek
+culotte|f|knickers; shorts|kalhotky; trenky
+écharpe|f|scarf|šála
+foulard|m|headscarf|šátek
+gilet|m|cardigan; waistcoat|vesta
+imperméable|m|raincoat|pláštěnka
+jean|m|jeans|džíny
+jupe|f|skirt|sukně
+lacet|m|shoelace|tkanička
+maillot de bain|m|swimsuit|plavky
+manteau|m|coat|kabát
+mouffle|f|mitten|palčák
+pantoufle|f|slipper|pantofel
+parapluie|m|umbrella|deštník
+peignoir|m|dressing gown|župan
+poche|f|pocket|kapsa
+pyjama|m|pyjamas|pyžamo
+robe de chambre|f|dressing gown|župan
+sac à main|m|handbag|kabelka
+sandale|f|sandal|sandál
+short|m|shorts|šortky
+slip|m|underpants|slipy
+soutien-gorge|m|bra|podprsenka
+survêtement|m|tracksuit|tepláky
+tablier|m|apron|zástěra
+talon|m|heel|podpatek
+tee-shirt|m|T-shirt|tričko
+tricot|m|jumper|svetr
+veston|m|jacket|sako
+abdomen|m|abdomen|břicho
+amygdale|f|tonsil|mandle
+artère|f|artery|tepna
+cil|m|eyelash|řasa
+colonne vertébrale|f|spine|páteř
+côte|f|rib|žebro
+crâne|m|skull|lebka
+cuisse|f|thigh|stehno
+estomac|m|stomach|žaludek
+foie|m|liver|játra
+front|m|forehead|čelo
+gencive|f|gum|dáseň
+gorge|f|throat|hrdlo
+hanche|f|hip|bok
+intestin|m|intestine|střevo
+joue|f|cheek|tvář
+langue|f|tongue|jazyk
+mâchoire|f|jaw|čelist
+mollet|m|calf|lýtko
+muscle|m|muscle|sval
+narine|f|nostril|nosní dírka
+nombril|m|navel|pupek
+ongle|m|nail|nehet
+orteil|m|toe|prst u nohy
+paupière|f|eyelid|víčko
+pouce|m|thumb; inch|palec
+poignet|m|wrist|zápěstí
+pupille|f|pupil (eye)|zornice
+rein|m|kidney|ledvina
+reins|mpl|lower back|kříž
+squelette|m|skeleton|kostra
+talon|m|heel|pata
+tempe|f|temple (head)|spánek
+tendon|m|tendon|šlacha
+taille|f|waist|pás
+torse|m|torso|trup
+veine|f|vein|žíla
+ambulance|f|ambulance|sanitka
+angine|f|sore throat|angína
+blessure|f|injury|zranění
+bleu|m|bruise|modřina
+bosse|f|bump|boule
+brûlure|f|burn|popálenina
+cachet|m|tablet|tableta
+comprimé|m|tablet|tableta
+coupure|f|cut|říznutí
+crise cardiaque|f|heart attack|infarkt
+diarrhée|f|diarrhoea|průjem
+écharde|f|splinter|tříska
+fracture|f|fracture|zlomenina
+grippe|f|flu|chřipka
+infirmerie|f|sick bay, infirmary|ošetřovna
+mal de tête|m|headache|bolest hlavy
+mal de ventre|m|stomach ache|bolest břicha
+nausée|f|nausea|nevolnost
+ordonnance|f|prescription|recept
+pansement|m|bandage, plaster|obvaz, náplast
+pharmacie|f|pharmacy|lékárna
+piqûre|f|injection; sting|injekce; bodnutí
+plâtre|m|plaster cast|sádra
+pommade|f|ointment|mast
+rhume|m|cold|rýma
+sirop|m|syrup|sirup
+soins|mpl|care, treatment|péče
+symptôme|m|symptom|příznak
+thermomètre|m|thermometer|teploměr
+toux|f|cough|kašel
+vaccin|m|vaccine|očkování
+vertige|m|dizziness|závrať
+virus|m|virus|virus
+agneau|m|lamb|jehně
+âne|m|donkey|osel
+antilope|f|antelope|antilopa
+baleine|f|whale|velryba
+belette|f|weasel|lasička
+biche|f|doe|laň
+blaireau|m|badger|jezevec
+bouc|m|billy goat|kozel
+buffle|m|buffalo|buvol
+caille|f|quail|křepelka
+castor|m|beaver|bobr
+chameau|m|camel|velbloud
+chaton|m|kitten|kotě
+chenille|f|caterpillar|housenka
+chevreuil|m|roe deer|srnec
+chiot|m|puppy|štěně
+chouette effraie|f|barn owl|sova pálená
+cigale|f|cicada|cikáda
+cigogne|f|stork|čáp
+coccinelle|f|ladybird|beruška
+colombe|f|dove|holubice
+corbeau|m|raven|havran
+corneille|f|crow|vrána
+cygne|m|swan|labuť
+dauphin|m|dolphin|delfín
+écureuil|m|squirrel|veverka
+escargot|m|snail|hlemýžď
+faucon|m|falcon|sokol
+fourmi|f|ant|mravenec
+furet|m|ferret|fretka
+gazelle|f|gazelle|gazela
+girafe|f|giraffe|žirafa
+guêpe|f|wasp|vosa
+hamster|m|hamster|křeček
+hérisson|m|hedgehog|ježek
+héron|m|heron|volavka
+hippopotame|m|hippopotamus|hroch
+insecte|m|insect|hmyz
+jaguar|m|jaguar|jaguár
+kangourou|m|kangaroo|klokan
+léopard|m|leopard|levhart
+limace|f|slug|slimák
+lionne|f|lioness|lvice
+lynx|m|lynx|rys
+marmotte|f|marmot|svišť
+merle|m|blackbird|kos
+moineau|m|sparrow|vrabec
+mouette|f|seagull|racek
+moustique|m|mosquito|komár
+mule|f|mule|mula
+mulot|m|field mouse|myš polní
+oie|f|goose|husa
+ours blanc|m|polar bear|lední medvěd
+panthère|f|panther|panter
+paon|m|peacock|páv
+perroquet|m|parrot|papoušek
+phoque|m|seal|tuleň
+pie|f|magpie|straka
+pieuvre|f|octopus|chobotnice
+pingouin|m|penguin, auk|tučňák
+poney|m|pony|poník
+porc-épic|m|porcupine|dikobraz
+poussin|m|chick|kuřátko
+puce|f|flea; chip|blecha; čip
+puma|m|puma|puma
+rapace|m|bird of prey|dravec
+renne|m|reindeer|sob
+requin|m|shark|žralok
+rhinocéros|m|rhinoceros|nosorožec
+rossignol|m|nightingale|slavík
+sanglier|m|wild boar|divočák
+sauterelle|f|grasshopper|kobylka
+scarabée|m|beetle|brouk
+scorpion|m|scorpion|štír
+singe|m|monkey|opice
+taupe|f|mole|krtek
+tigre|m|tiger|tygr
+truie|f|sow|prasnice
+vautour|m|vulture|sup
+ver|m|worm|červ
+ver de terre|m|earthworm|žížala
+zèbre|m|zebra|zebra
+abricotier|m|apricot tree|meruňka (strom)
+bouleau|m|birch|bříza
+bourgeon|m|bud|pupen
+bruyère|f|heather|vřes
+buis|m|box (shrub)|zimostráz
+cactus|m|cactus|kaktus
+châtaigne|f|chestnut|kaštan (jedlý)
+châtaignier|m|chestnut tree|kaštanovník
+chardon|m|thistle|bodlák
+cerisier|m|cherry tree|třešeň (strom)
+coquelicot|m|poppy|vlčí mák
+épine|f|thorn|trn
+érable|m|maple|javor
+fougère|f|fern|kapradí
+frêne|m|ash tree|jasan
+gland|m|acorn|žalud
+hêtre|m|beech|buk
+houx|m|holly|cesmína
+if|m|yew|tis
+jonquille|f|daffodil|narcis
+lilas|m|lilac|šeřík
+lis|m|lily|lilie
+lys|m|lily|lilie
+marguerite|f|daisy|kopretina
+marronnier|m|horse chestnut|jírovec
+mousse|f|moss; foam|mech; pěna
+muguet|m|lily of the valley|konvalinka
+noisetier|m|hazel|líska
+orme|m|elm|jilm
+orchidée|f|orchid|orchidej
+ortie|f|nettle|kopřiva
+palmier|m|palm tree|palma
+pâquerette|f|daisy|sedmikráska
+pétale|m|petal|okvětní lístek
+peuplier|m|poplar|topol
+pissenlit|m|dandelion|pampeliška
+platane|m|plane tree|platan
+pommier|m|apple tree|jabloň
+roseau|m|reed|rákos
+sapin|m|fir|jedle
+sureau|m|elder|bez
+tilleul|m|lime tree|lípa
+tournesol|m|sunflower|slunečnice
+tulipe|f|tulip|tulipán
+violette|f|violet|fialka
+archipel|m|archipelago|souostroví
+averse|f|shower|přeháňka
+baie|f|bay|zátoka
+banquise|f|ice floe|ledová kra
+brouillard|m|fog|mlha
+bruine|f|drizzle|mrholení
+canal|m|canal|kanál
+cascade|f|waterfall|vodopád
+chute|f|fall|pád
+climat|m|climate|klima
+continent|m|continent|kontinent
+côte|f|coast|pobřeží
+crête|f|ridge, crest|hřeben
+désert|m|desert|poušť
+dune|f|dune|duna
+éclaircie|f|sunny spell|vyjasnění
+éclair|m|lightning|blesk
+étang|m|pond|rybník
+falaise|f|cliff|útes
+gel|m|frost|mráz
+givre|m|frost|jíní
+glacier|m|glacier|ledovec
+golfe|m|gulf|záliv
+grêle|f|hail|kroupy
+grotte|f|cave|jeskyně
+inondation|f|flood|povodeň
+jungle|f|jungle|džungle
+marais|m|marsh|bažina
+marécage|m|swamp|močál
+météo|f|weather forecast|předpověď počasí
+océan|m|ocean|oceán
+oasis|f|oasis|oáza
+ouragan|m|hurricane|hurikán
+pic|m|peak|štít
+plaine|f|plain|rovina
+plateau|m|plateau|náhorní plošina
+pôle|m|pole|pól
+précipice|m|precipice|propast
+prairie|f|meadow|louka
+ravin|m|ravine|rokle
+rosée|f|dew|rosa
+sécheresse|f|drought|sucho
+séisme|m|earthquake|zemětřesení
+source|f|spring|pramen
+steppe|f|steppe|step
+tremblement de terre|m|earthquake|zemětřesení
+tropique|m|tropic|obratník
+val|m|vale|údolí
+verglas|m|black ice|náledí
+aéroport|m|airport|letiště
+ambassade|f|embassy|velvyslanectví
+arrêt de bus|m|bus stop|autobusová zastávka
+avenue|f|avenue|třída
+banlieue|f|suburbs|předměstí
+bibliothèque|f|library|knihovna
+boucherie|f|butcher's|řeznictví
+boulangerie|f|bakery|pekárna
+boulevard|m|boulevard|bulvár
+boutique|f|shop|obchod
+cathédrale|f|cathedral|katedrála
+carrefour|m|crossroads|křižovatka
+centre commercial|m|shopping centre|nákupní centrum
+commissariat|m|police station|policejní stanice
+église|f|church|kostel
+épicerie|f|grocery|potraviny
+feu rouge|m|red light|červená
+gratte-ciel|m|skyscraper|mrakodrap
+immeuble|m|block of flats|činžovní dům
+kiosque|m|kiosk|stánek
+librairie|f|bookshop|knihkupectví
+mosquée|f|mosque|mešita
+parking|m|car park|parkoviště
+passage piéton|m|pedestrian crossing|přechod pro chodce
+pâtisserie|f|cake shop|cukrárna
+piscine|f|swimming pool|bazén
+poissonnerie|f|fishmonger's|rybárna
+préfecture|f|prefecture|prefektura
+quai|m|platform|nástupiště
+rond-point|m|roundabout|kruhový objezd
+station-service|f|petrol station|benzínka
+supermarché|m|supermarket|supermarket
+synagogue|f|synagogue|synagoga
+tabac|m|tobacconist's|trafika
+banlieusard|m|commuter|dojíždějící
+ambulance|f|ambulance|sanitka
+autocar|m|coach|autobus (dálkový)
+bicyclette|f|bicycle|jízdní kolo
+billet aller-retour|m|return ticket|zpáteční jízdenka
+camionnette|f|van|dodávka
+carrosse|m|coach (horse)|kočár
+charrette|f|cart|vozík, kára
+contrôleur|m|ticket inspector|revizor
+correspondance|f|connection; correspondence|přestup; korespondence
+embouteillage|m|traffic jam|zácpa
+essence|f|petrol; essence|benzín; podstata
+frein|m|brake|brzda
+guidon|m|handlebars|řídítka
+hélicoptère|m|helicopter|vrtulník
+locomotive|f|locomotive|lokomotiva
+métro|m|underground|metro
+moto|f|motorbike|motorka
+navette|f|shuttle|kyvadlová doprava
+pare-brise|m|windscreen|čelní sklo
+péage|m|toll|mýtné
+pneu|m|tyre|pneumatika
+quai|m|platform|nástupiště
+rail|m|rail|kolejnice
+taxi|m|taxi|taxi
+tramway|m|tram|tramvaj
+valise|f|suitcase|kufr
+volant|m|steering wheel|volant
+wagon-lit|m|sleeping car|lůžkový vůz
+algèbre|f|algebra|algebra
+biologie|f|biology|biologie
+cahier|m|exercise book|sešit
+cantine|f|canteen|jídelna
+cartable|m|school bag|školní taška
+chimie|f|chemistry|chemie
+colle|f|glue; detention|lepidlo; trest po škole
+collège|m|secondary school|nižší střední škola
+copie|f|copy; test paper|kopie; písemka
+craie|f|chalk|křída
+devoirs|mpl|homework|domácí úkoly
+dictée|f|dictation|diktát
+diplôme|m|diploma|diplom
+école maternelle|f|nursery school|mateřská škola
+école primaire|f|primary school|základní škola
+emploi du temps|m|timetable|rozvrh
+étudiant|m|student|student
+exercice|m|exercise|cvičení
+gomme|f|rubber, eraser|guma
+géographie|f|geography|zeměpis
+géométrie|f|geometry|geometrie
+grammaire|f|grammar|gramatika
+interro|f|test, quiz|písemka
+mathématiques|fpl|mathematics|matematika
+maths|fpl|maths|matika
+note|f|mark|známka
+orthographe|f|spelling|pravopis
+pensionnat|m|boarding school|internátní škola
+physique|f|physics|fyzika
+proviseur|m|headteacher|ředitel (gymnázia)
+règle|f|ruler|pravítko
+rédaction|f|essay|sloh
+semestre|m|semester|semestr
+taille-crayon|m|pencil sharpener|ořezávátko
+tableau noir|m|blackboard|tabule
+trimestre|m|term|trimestr
+acteur|m|actor|herec
+actrice|f|actress|herečka
+agriculteur|m|farmer|zemědělec
+architecte|m|architect|architekt
+avocat|m|lawyer|advokát
+banquier|m|banker|bankéř
+boucher|m|butcher|řezník
+boulanger|m|baker|pekař
+caissier|m|cashier|pokladní
+charpentier|m|carpenter|tesař
+chauffeur|m|driver|řidič
+chirurgien|m|surgeon|chirurg
+coiffeur|m|hairdresser|kadeřník
+comptable|m|accountant|účetní
+cordonnier|m|cobbler|švec
+dentiste|m|dentist|zubař
+écrivain|m|writer|spisovatel
+électricien|m|electrician|elektrikář
+employé|m|employee|zaměstnanec
+espion|m|spy|špion
+facteur|m|postman|pošťák
+forgeron|m|blacksmith|kovář
+fonctionnaire|m|civil servant|úředník
+garagiste|m|mechanic|automechanik
+hôtesse de l'air|f|air hostess|letuška
+infirmier|m|nurse (m.)|ošetřovatel
+ingénieur|m|engineer|inženýr
+instituteur|m|primary teacher|učitel na základní škole
+institutrice|f|primary teacher (f.)|učitelka
+jardinier|m|gardener|zahradník
+journaliste|mf|journalist|novinář
+maçon|m|bricklayer|zedník
+mécanicien|m|mechanic|mechanik
+menuisier|m|joiner|truhlář
+musicien|m|musician|hudebník
+notaire|m|notary|notář
+peintre|m|painter|malíř
+pharmacien|m|pharmacist|lékárník
+photographe|mf|photographer|fotograf
+pilote|m|pilot|pilot
+plombier|m|plumber|instalatér
+pompier|m|firefighter|hasič
+programmeur|m|programmer|programátor
+reporter|m|reporter|reportér
+sage-femme|f|midwife|porodní asistentka
+savant|m|scientist|vědec
+scientifique|mf|scientist|vědec
+serveuse|f|waitress|servírka
+traducteur|m|translator|překladatel
+vétérinaire|mf|vet|veterinář
+admiration|f|admiration|obdiv
+affection|f|affection|náklonnost
+agacement|m|irritation|podráždění
+allégresse|f|elation|jásot
+amertume|f|bitterness|hořkost
+angoisse|f|anxiety|úzkost
+anxiété|f|anxiety|úzkost
+ardeur|f|ardour|zápal
+consternation|f|dismay|zděšení
+crainte|f|fear|obava
+culpabilité|f|guilt|vina
+déception|f|disappointment|zklamání
+dégoût|m|disgust|odpor
+détresse|f|distress|tíseň
+effroi|m|terror|zděšení
+embarras|m|embarrassment|rozpaky
+émerveillement|m|wonder|úžas
+enthousiasme|m|enthusiasm|nadšení
+épouvante|f|dread|hrůza
+espérance|f|hope|naděje
+exaspération|f|exasperation|podráždění
+excitation|f|excitement|vzrušení
+fierté|f|pride|hrdost
+frayeur|f|fright|zděšení
+fureur|f|fury|zuřivost
+gêne|f|embarrassment|rozpaky
+hilarité|f|hilarity|veselí
+hostilité|f|hostility|nepřátelství
+indignation|f|indignation|rozhořčení
+irritation|f|irritation|podráždění
+jubilation|f|jubilation|jásání
+mélancolie|f|melancholy|melancholie
+méfiance|f|mistrust|nedůvěra
+nervosité|f|nervousness|nervozita
+nostalgie|f|nostalgia|nostalgie
+panique|f|panic|panika
+remords|m|remorse|výčitky svědomí
+rancune|f|grudge|zášť
+ressentiment|m|resentment|zášť
+satisfaction|f|satisfaction|uspokojení
+stupeur|f|amazement|ohromení
+stupéfaction|f|astonishment|úžas
+sympathie|f|sympathy, liking|sympatie
+timidité|f|shyness|plachost
+tristesse|f|sadness|smutek
+appareil photo|m|camera|fotoaparát
+batterie|f|battery|baterie
+câble|m|cable|kabel
+clavier|m|keyboard|klávesnice
+courriel|m|email|e-mail
+écran|m|screen|obrazovka
+imprimante|f|printer|tiskárna
+internet|m|internet|internet
+logiciel|m|software|software
+ordinateur portable|m|laptop|notebook
+portable|m|mobile phone|mobil
+réseau|m|network|síť
+site|m|site|web, místo
+souris|f|mouse|myš
+télécommande|f|remote control|dálkové ovládání
+téléphone portable|m|mobile phone|mobilní telefon
+assemblée|f|assembly|shromáždění
+citoyen|m|citizen|občan
+constitution|f|constitution|ústava
+démocratie|f|democracy|demokracie
+député|m|MP|poslanec
+élection|f|election|volby
+électeur|m|voter|volič
+empire|m|empire|říše
+impôt|m|tax|daň
+justice|f|justice|spravedlnost
+manifestation|f|demonstration|demonstrace
+monarchie|f|monarchy|monarchie
+parlement|m|parliament|parlament
+pays|m|country|země
+président|m|president|prezident
+république|f|republic|republika
+royaume|m|kingdom|království
+sénat|m|senate|senát
+traité|m|treaty|smlouva
+tribunal|m|court|soud
+avocat de la défense|m|defence lawyer|obhájce
+procès|m|trial|soudní proces
+accusé|m|defendant|obžalovaný
+témoignage|m|testimony|svědectví
+condamnation|f|sentence|odsouzení
+amende|f|fine|pokuta
+arrestation|f|arrest|zatčení
+enquêteur|m|investigator|vyšetřovatel
+inspecteur|m|inspector|inspektor
+suspect|m|suspect|podezřelý
+cambrioleur|m|burglar|lupič
+cambriolage|m|burglary|vloupání
+assassin|m|murderer|vrah
+otage|m|hostage|rukojmí

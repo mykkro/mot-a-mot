@@ -1,0 +1,351 @@
+Poudlard|hp|Hogwarts|Bradavice
+Moldu|hp|Muggle|mudla
+moldu|adj|Muggle (adj.)|mudlovský
+Gryffondor|hp|Gryffindor|Nebelvír
+Serpentard|hp|Slytherin|Zmijozel
+Poufsouffle|hp|Hufflepuff|Mrzimor
+Serdaigle|hp|Ravenclaw|Havraspár
+Choixpeau|hp|Sorting Hat|Moudrý klobouk
+Choixpeau magique|hp|Sorting Hat|Moudrý klobouk
+Quidditch|hp|Quidditch|famfrpál
+Vif d'or|hp|Golden Snitch|Zlatonka
+Souaffle|hp|Quaffle|Camrál
+Cognard|hp|Bludger|Potlouk
+attrapeur|hp|Seeker|chytač
+batteur|hp|Beater; drummer|odrážeč; bubeník
+gardien|hp|Keeper (Quidditch); guard|brankář; strážce
+poursuiveur|hp|Chaser|střelec
+Rogue|hp|Snape (Severus)|Snape
+rogue|adj|arrogant, haughty|nadutý, povýšený
+Dumbledore|hp|Dumbledore|Brumbál
+Hagrid|hp|Hagrid|Hagrid
+Voldemort|hp|Voldemort|Voldemort
+Vous-Savez-Qui|hp|You-Know-Who|Ty-víš-kdo
+Celui-Dont-On-Ne-Doit-Pas-Prononcer-Le-Nom|hp|He-Who-Must-Not-Be-Named|Ten, jehož jméno nesmíme vyslovit
+Jedusor|hp|Riddle (Tom Marvolo)|Raddle (Tom Rojvol)
+Mangemort|hp|Death Eater|Smrtijed
+Détraqueur|hp|Dementor|mozkomor
+Pré-au-Lard|hp|Hogsmeade|Prasinky
+Chemin de Traverse|hp|Diagon Alley|Příčná ulice
+Allée des Embrumes|hp|Knockturn Alley|Obrtlá ulice
+Gringotts|hp|Gringotts (bank)|Gringottovi
+Gallion|hp|Galleon|galeon
+Mornille|hp|Sickle (coin)|srpec
+Noise|hp|Knut; noise, quarrel (f.)|svrček; hádka
+Ministère de la Magie|hp|Ministry of Magic|Ministerstvo kouzel
+Azkaban|hp|Azkaban|Azkaban
+Sang-de-Bourbe|hp|Mudblood (slur)|mudlovská šmejdka
+sang-pur|hp|pure-blood|čistokrevný
+Cracmol|hp|Squib|moták
+Retourneur de Temps|hp|Time-Turner|obraceč času
+Carte du Maraudeur|hp|Marauder's Map|Pobertův plánek
+maraudeur|m|marauder|poberta, nájezdník
+cape d'invisibilité|hp|Invisibility Cloak|neviditelný plášť
+Miroir du Riséd|hp|Mirror of Erised|Zrcadlo z Erisedu
+pierre philosophale|hp|Philosopher's Stone|Kámen mudrců
+Nimbus|hp|Nimbus (broom)|Nimbus
+Éclair de feu|hp|Firebolt|Kulový blesk
+Beuglante|hp|Howler|hulákající dopis, Huláček
+Rapeltout|hp|Remembrall|pamatovák
+Bièraubeurre|hp|Butterbeer|máslový ležák
+Dragées surprises de Bertie Crochue|hp|Bertie Bott's Every-Flavour Beans|Bertíkovy fazolky tisíckrát jinak
+Chocogrenouille|hp|Chocolate Frog|čokoládová žabka
+Poudre de Cheminette|hp|Floo Powder|letax
+Portoloin|hp|Portkey|přenášedlo
+transplaner|hp|to Apparate|přemístit se
+désartibuler|hp|to splinch|odštěpit se (při přemisťování)
+Sombral|hp|Thestral|testrál
+Hippogriffe|hp|Hippogriff|hipogryf
+Épouvantard|hp|Boggart|bubák
+Patronus|hp|Patronus|Patron
+Horcruxe|hp|Horcrux|viteál
+Mandragore|hp|Mandrake|mandragora
+Saule cogneur|hp|Whomping Willow|vrba mlátička
+Forêt interdite|hp|Forbidden Forest|Zapovězený les
+Grande Salle|hp|Great Hall|Velká síň
+Chambre des Secrets|hp|Chamber of Secrets|Tajemná komnata
+salle commune|hp|common room|společenská místnost
+Botanique|hp|Herbology|bylinkářství
+Métamorphose|hp|Transfiguration|přeměňování
+Sortilèges|hp|Charms (subject)|kouzelné formule
+Défense contre les forces du Mal|hp|Defence Against the Dark Arts|obrana proti černé magii
+forces du Mal|hp|Dark Arts|černá magie
+mage noir|hp|dark wizard|černokněžník
+magie noire|hp|dark magic|černá magie
+Divination|hp|Divination|jasnovidectví
+Soins aux créatures magiques|hp|Care of Magical Creatures|péče o kouzelné tvory
+Histoire de la magie|hp|History of Magic|dějiny čar a kouzel
+Étude des runes|hp|Ancient Runes|starodávné runy
+Étude des Moldus|hp|Muggle Studies|studium mudlů
+Arithmancie|hp|Arithmancy|věštění z čísel
+préfet-en-chef|hp|Head Boy|primus
+préfète-en-chef|hp|Head Girl|primuska
+McGonagall|hp|McGonagall|McGonagallová
+Rusard|hp|Filch|Filch
+Miss Teigne|hp|Mrs Norris (cat)|paní Norrisová
+teigne|f|moth; ringworm; pest (person)|mol; lišej; potvora
+Peeves|hp|Peeves|Protiva
+esprit frappeur|hp|poltergeist|duch rozbíječ
+Nick Quasi-Sans-Tête|hp|Nearly Headless Nick|Skoro bezhlavý Nick
+Baron Sanglant|hp|Bloody Baron|Krvavý baron
+Mimi Geignarde|hp|Moaning Myrtle|Ufňukaná Uršula
+Malefoy|hp|Malfoy|Malfoy
+Drago|hp|Draco|Draco
+Weasley|hp|Weasley|Weasley
+Hermione|hp|Hermione|Hermiona
+Londubat|hp|Longbottom (Neville)|Longbottom
+Dursley|hp|Dursley|Dursley
+Pétunia|hp|Petunia|Petunie
+Privet Drive|hp|Privet Drive|Zobí ulice
+Hedwige|hp|Hedwig|Hedvika
+Croûtard|hp|Scabbers|Prašivka
+Pattenrond|hp|Crookshanks|Křivonožka
+Touffu|hp|Fluffy (dog)|Chloupek
+touffu|adj|bushy, thick|hustý, huňatý
+Queudver|hp|Wormtail|Červíček
+Patmol|hp|Padfoot|Tichošlápek
+Lunard|hp|Moony|Náměsíčník
+Cornedrue|hp|Prongs|Dvanácterák
+Fumseck|hp|Fawkes|Fawkes
+Lockhart|hp|Lockhart (Gilderoy)|Zlatoslav Lockhart
+Chourave|hp|Sprout (Professor)|Prýtová
+Flitwick|hp|Flitwick|Kratiknot
+Trelawney|hp|Trelawney|Trelawneyová
+Bibine|hp|Hooch (Madam)|Hoochová
+Pomfresh|hp|Pomfrey (Madam)|Pomfreyová
+Ombrage|hp|Umbridge|Umbridgeová
+ombrage|m|shade (trees); offence|stín; urážka
+Fudge|hp|Fudge (Cornelius)|Popletal
+Kreattur|hp|Kreacher|Krátura
+Lestrange|hp|Lestrange|Lestrangeová
+Diggory|hp|Diggory|Diggory
+Lovegood|hp|Lovegood|Láskorádová
+Quirrell|hp|Quirrell|Quirrell
+Ollivander|hp|Ollivander|Ollivander
+Hagrid|hp|Hagrid|Hagrid
+elfe de maison|hp|house-elf|domácí skřítek
+elfe|m|elf|elf, skřítek
+gobelin|m|goblin|skřet
+centaure|m|centaur|kentaur
+troll|m|troll|troll
+basilic|m|basilisk; basil|bazilišek; bazalka
+licorne|f|unicorn|jednorožec
+phénix|m|phoenix|fénix
+loup-garou|m|werewolf|vlkodlak
+géant|m|giant|obr
+sphinx|m|sphinx|sfinga
+griffon|m|griffin|gryf
+sirène|f|mermaid; siren|mořská panna; siréna
+strangulot|hp|Grindylow|ďasovec
+farfadet|m|imp, sprite|skřítek
+lutin|m|pixie, goblin|skřítek
+gnome|m|gnome|trpaslík
+acromentule|hp|Acromantula|akromantule
+dragon|m|dragon|drak
+plume de phénix|hp|phoenix feather|pero fénixe
+crin de licorne|hp|unicorn hair|žíně z jednorožce
+ventricule de dragon|hp|dragon heartstring|blána z dračího srdce
+baguette magique|hp|magic wand|kouzelnická hůlka
+Expelliarmus|hp|Disarming Charm|Expelliarmus (odzbrojovací kouzlo)
+Wingardium Leviosa|hp|Levitation Charm|Wingardium Leviosa (levitační kouzlo)
+Lumos|hp|Wand-lighting charm|Lumos
+Alohomora|hp|Unlocking charm|Alohomora
+Avada Kedavra|hp|Killing Curse|Avada Kedavra
+Endoloris|hp|Cruciatus Curse (Crucio)|Crucio
+Impero|hp|Imperius Curse|Imperio
+Oubliettes|hp|Obliviate|Obliviate
+oubliette|f|dungeon (hole)|hladomorna
+Stupéfix|hp|Stupefy|Mdloby na tebe
+Petrificus Totalus|hp|Full Body-Bind|Petrificus Totalus
+Accio|hp|Summoning Charm|Accio
+Expecto Patronum|hp|Patronus Charm|Expecto Patronum
+Riddikulus|hp|Riddikulus|Riddikulus
+Sortilège Impardonnable|hp|Unforgivable Curse|kletba, která se nepromíjí
+Polynectar|hp|Polyjuice Potion|mnoholičný lektvar
+Felix Felicis|hp|Felix Felicis|Felix Felicis
+Veritaserum|hp|Veritaserum|veritasérum
+bézoard|m|bezoar|bezoár
+Gazette du sorcier|hp|Daily Prophet|Denní věštec
+Chicaneur|hp|The Quibbler|Jinotaj
+Poudlard Express|hp|Hogwarts Express|Bradavický expres
+voie 9 3/4|hp|Platform 9 3/4|nástupiště devět a tři čtvrtě
+Honeydukes|hp|Honeydukes|Medový ráj
+Trois Balais|hp|Three Broomsticks|U Tří košťat
+Tête de Sanglier|hp|Hog's Head|U Prasečí hlavy
+Cabane hurlante|hp|Shrieking Shack|Chroptící chýše
+Terrier|hp|the Burrow|Doupě
+terrier|m|burrow; terrier (dog)|nora; teriér
+square Grimmaurd|hp|Grimmauld Place|Grimmauldovo náměstí
+Ordre du Phénix|hp|Order of the Phoenix|Fénixův řád
+Armée de Dumbledore|hp|Dumbledore's Army|Brumbálova armáda
+Coupe de Feu|hp|Goblet of Fire|Ohnivý pohár
+Tournoi des Trois Sorciers|hp|Triwizard Tournament|Turnaj tří kouzelníků
+Beauxbâtons|hp|Beauxbatons|Krásnohůlky
+Durmstrang|hp|Durmstrang|Kruval
+Auror|hp|Auror|bystrozor
+Langue-de-plomb|hp|Unspeakable|Nevyslovitelný
+Fourchelang|hp|Parseltongue|hadí jazyk
+Fourchelangue|hp|Parselmouth|hadí jazyk (osoba)
+Prince de Sang-Mêlé|hp|Half-Blood Prince|princ dvojí krve
+sang-mêlé|hp|half-blood|dvojí krve
+Reliques de la Mort|hp|Deathly Hallows|relikvie smrti
+Baguette de Sureau|hp|Elder Wand|Bezová hůlka
+Pierre de Résurrection|hp|Resurrection Stone|Kámen vzkříšení
+Pensine|hp|Pensieve|myslánka
+Choixpeau|hp|Sorting Hat|Moudrý klobouk
+Vif|hp|Snitch (short)|Zlatonka
+souafle|hp|Quaffle|Camrál
+balai|m|broom|koště
+balai volant|hp|flying broomstick|létající koště
+manche à balai|m|broomstick handle|násada koštěte
+sorcier|m|wizard|kouzelník, čaroděj
+sorcière|f|witch|čarodějnice
+sorcellerie|f|witchcraft, wizardry|čarodějnictví
+magicien|m|magician|kouzelník
+mage|m|mage|mág
+enchanteur|m|enchanter|kouzelník
+sortilège|m|spell, charm|kouzlo
+sort|m|spell; fate|kouzlo; osud
+jeter un sort|v|to cast a spell|seslat kouzlo
+maléfice|m|jinx, hex|zaklínadlo, uhranutí
+malédiction|f|curse|kletba
+enchantement|m|enchantment|očarování
+envoûtement|m|spell, bewitchment|uhranutí
+envoûter|v|to bewitch|očarovat
+ensorceler|v|to bewitch|očarovat
+ensorcelé|adj|bewitched|očarovaný
+enchanté|adj|enchanted; pleased to meet you|kouzelný; těší mě
+contre-sort|m|counter-curse|protikouzlo
+potion|f|potion|lektvar
+philtre|m|philtre|nápoj
+philtre d'amour|m|love potion|nápoj lásky
+chaudron|m|cauldron|kotlík
+grimoire|m|book of spells|kniha kouzel
+incantation|f|incantation|zaříkání
+formule magique|f|magic formula|zaklínadlo
+fiole|f|phial|lahvička
+ingrédient|m|ingredient|přísada
+racine|f|root|kořen
+crochet|m|fang; hook|tesák; háček
+venin|m|venom|jed
+écaille de dragon|f|dragon scale|dračí šupina
+hibou|m|owl|sova
+chouette|f|owl|sova
+hiboux|mpl|owls|sovy
+volière|f|aviary; owlery|voliéra; sovinec
+crapaud|m|toad|ropucha
+cape|f|cloak|plášť
+robe de sorcier|hp|wizard's robe|kouzelnický hábit
+chapeau pointu|m|pointed hat|špičatý klobouk
+fantôme|m|ghost|duch
+spectre|m|spectre|přízrak
+revenant|m|ghost|strašidlo
+cicatrice|f|scar|jizva
+cicatrice en forme d'éclair|hp|lightning-bolt scar|jizva ve tvaru blesku
+placard sous l'escalier|hp|cupboard under the stairs|přístěnek pod schody
+sablier|m|hourglass|přesýpací hodiny
+points|mpl|points (house points)|body
+retenue|f|detention|školní trest
+renvoyer|v|to expel|vyloučit
+renvoi|m|expulsion|vyloučení
+dortoir|m|dormitory|ložnice
+mot de passe|m|password|heslo
+Grosse Dame|hp|Fat Lady (portrait)|Buclatá dáma
+cachot|m|dungeon|žalář, sklep
+cachots|mpl|dungeons|sklepení
+tour d'astronomie|hp|Astronomy Tower|Astronomická věž
+créneau|m|battlement; slot|cimbuří; okno (časové)
+préfet|m|prefect|prefekt
+directeur adjoint|m|deputy headmaster|zástupce ředitele
+directrice adjointe|f|deputy headmistress|zástupkyně ředitele
+festin|m|feast|hostina
+Coupe des Quatre Maisons|hp|House Cup|školní pohár
+Coupe de Quidditch|hp|Quidditch Cup|famfrpálový pohár
+maison|f|house (Hogwarts house)|kolej
+BUSE|hp|O.W.L.|NKÚ
+ASPIC|hp|N.E.W.T.|OVCE
+gardien des clés|hp|Keeper of Keys|klíčník
+garde-chasse|m|gamekeeper|hajný
+Hagrid le garde-chasse|hp|Hagrid the gamekeeper|hajný Hagrid
+lettre d'admission|hp|acceptance letter|dopis o přijetí
+liste de fournitures|hp|list of supplies|seznam potřeb
+fournitures|fpl|supplies|potřeby
+manuel|m|textbook, manual|učebnice
+uniforme|m|uniform|uniforma
+gants en peau de dragon|hp|dragon-hide gloves|rukavice z dračí kůže
+télescope|m|telescope|dalekohled
+balance en cuivre|hp|brass scales|mosazné váhy
+animal de compagnie|m|pet|domácí zvíře
+quai|m|platform; quay|nástupiště; nábřeží
+compartiment|m|compartment|kupé
+chariot de friandises|hp|sweet trolley|vozík se sladkostmi
+friandise|f|sweet, treat|sladkost
+farce|f|prank; stuffing|žert; nádivka
+farces et attrapes|hp|jokes and tricks|žertovné předměty
+Weasley, Farces pour sorciers facétieux|hp|Weasleys' Wizard Wheezes|Kratochvilné kouzelnické kejkle
+Bavboule|hp|Gobstones|Kuličky
+échecs version sorcier|hp|wizard's chess|kouzelnické šachy
+carte de Chocogrenouille|hp|Chocolate Frog card|kartička z čokoládové žabky
+Mangemorts|hp|Death Eaters|Smrtijedi
+Marque des Ténèbres|hp|Dark Mark|Znamení zla
+Seigneur des Ténèbres|hp|Dark Lord|Pán zla
+ténèbres|fpl|darkness|temnota
+Survivant|hp|the Boy Who Lived|chlapec, který přežil
+survivant|m|survivor|přeživší
+Élu|hp|the Chosen One|Vyvolený
+prophétie|f|prophecy|proroctví
+Sainte-Mangouste|hp|St Mungo's Hospital|Nemocnice svatého Munga
+Magenmagot|hp|Wizengamot|Starostolec
+Bureau des Aurors|hp|Auror Office|bystrozorské oddělení
+Brigade de police magique|hp|Magical Law Enforcement Squad|Útvar pro dodržování kouzelnických zákonů
+Département des mystères|hp|Department of Mysteries|Odbor záhad
+Oubliator|hp|Obliviator|zapomínač
+détecteur de mensonges|m|lie detector|detektor lži
+Scrutoscope|hp|Sneakoscope|lotroskop
+Glace à l'ennemi|hp|Foe-Glass|Zrcadlo nepřátel
+Rapeltout|hp|Remembrall|pamatovák
+Déluminateur|hp|Deluminator|Zhasínač
+Retourneur de temps|hp|Time-Turner|obraceč času
+Feuilletine|hp|Sugar quill|cukrové brko
+Fizwizbiz|hp|Fizzing Whizzbees|Šumivé vosičky
+Gnomes au poivre|hp|Pepper Imps|Pepřoví skřítci
+Plumes en sucre|hp|Sugar Quills|cukrová brka
+ectoplasme|m|ectoplasm|ektoplazma
+Croc|hp|Fang (Hagrid's dog)|Tesák
+croc|m|fang|tesák
+Norbert|hp|Norbert (dragon)|Norbert
+Buck|hp|Buckbeak|Klofan
+Aragog|hp|Aragog|Aragog
+Graup|hp|Grawp|Dráp
+Fluffy|hp|Fluffy|Chloupek
+Dudley|hp|Dudley|Dudley
+Vernon|hp|Vernon|Vernon
+Marge|hp|Marge (aunt)|Marge
+Grunnings|hp|Grunnings|Grunnings
+perceuse|f|drill|vrtačka
+cousin Dudley|hp|cousin Dudley|bratranec Dudley
+anniversaire|m|birthday|narozeniny
+cabane sur le rocher|hp|hut on the rock|chatrč na skále
+Chaudron Baveur|hp|Leaky Cauldron|Děravý kotel
+baveur|adj|dribbling|slintající
+Fleury et Bott|hp|Flourish and Blotts|Krucánky a kaňoury
+Madame Guipure|hp|Madam Malkin's|Madame Malkinová
+Ménagerie magique|hp|Magical Menagerie|Kouzelná menažérie
+Barjow et Beurk|hp|Borgin and Burkes|Borgin a Burkes
+Florian Fortarôme|hp|Florean Fortescue|Florean Fortescue
+Ronald|hp|Ronald|Ronald
+Ginny|hp|Ginny|Ginny
+Percy|hp|Percy|Percy
+Molly|hp|Molly|Molly
+Arthur|hp|Arthur|Arthur
+Lily|hp|Lily|Lily
+James|hp|James|James
+Potter|hp|Potter|Potter
+Harry|hp|Harry|Harry
+Sirius|hp|Sirius|Sirius
+Lupin|hp|Lupin|Lupin
+Pettigrow|hp|Pettigrew|Pettigrew
+Hermione Granger|hp|Hermione Granger|Hermiona Grangerová
+je jure solennellement que mes intentions sont mauvaises|hp|I solemnly swear that I am up to no good|Slavnostně přísahám, že jsem připraven ke každé špatnosti
+méfait accompli|hp|mischief managed|neplecha ukončena
+méfait|m|misdeed|neplecha, darebáctví

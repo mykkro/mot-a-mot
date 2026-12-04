@@ -1,0 +1,676 @@
+abandonné|adj|abandoned|opuštěný
+abominable|adj|abominable|odporný
+abrupt|adj|steep, abrupt|strmý, příkrý
+absent|adj|absent|nepřítomný
+absolu|adj|absolute|absolutní
+absurde|adj|absurd|absurdní
+accablé|adj|overwhelmed|zdrcený
+accessible|adj|accessible|přístupný
+acide|adj|acid, sour|kyselý
+actif|adj|active|aktivní
+actuel|adj|current, present|současný
+admirable|adj|admirable|obdivuhodný
+adorable|adj|adorable|rozkošný
+adroit|adj|skilful|obratný
+affamé|adj|starving|vyhladovělý
+affolé|adj|panic-stricken|vyděšený
+affreux|adj|awful|hrozný
+agaçant|adj|annoying|otravný
+agile|adj|agile|hbitý
+agité|adj|restless|neklidný
+agréable|adj|pleasant|příjemný
+agressif|adj|aggressive|agresivní
+aigre|adj|sour|kyselý
+aigu|adj|sharp, high-pitched|ostrý, pronikavý
+aimable|adj|kind|laskavý
+aimé|adj|loved|milovaný
+aisé|adj|easy; well-off|snadný; zámožný
+alarmé|adj|alarmed|znepokojený
+allongé|adj|lying; elongated|ležící; protáhlý
+amer|adj|bitter|hořký
+amical|adj|friendly|přátelský
+amoureux|adj|in love|zamilovaný
+ample|adj|ample, loose|široký, volný
+amusant|adj|amusing|zábavný
+amusé|adj|amused|pobavený
+anxieux|adj|anxious|úzkostný
+apaisant|adj|soothing|uklidňující
+appliqué|adj|diligent|pilný
+approximatif|adj|approximate|přibližný
+arrogant|adj|arrogant|arogantní
+assis|adj|sitting|sedící
+assuré|adj|confident|sebejistý
+atroce|adj|atrocious|krutý, strašný
+attentif|adj|attentive|pozorný
+audacieux|adj|bold|odvážný
+authentique|adj|authentic|pravý
+automatique|adj|automatic|automatický
+avare|adj|miserly|lakomý
+aveugle|adj|blind|slepý
+avide|adj|greedy, eager|chtivý
+banal|adj|banal|banální
+barbu|adj|bearded|vousatý
+bas|adj|low|nízký
+bavard|adj|talkative|upovídaný
+béant|adj|gaping|zející
+bénéfique|adj|beneficial|prospěšný
+bienveillant|adj|benevolent|laskavý
+blafard|adj|pale, wan|bledý, sinalý
+blême|adj|pallid|bledý
+blessé|adj|wounded|zraněný
+blond|adj|blond|blonďatý
+bloqué|adj|stuck|zablokovaný
+bossu|adj|hunchbacked|hrbatý
+bouclé|adj|curly|kudrnatý
+bouillant|adj|boiling|vroucí
+bourru|adj|gruff|nevrlý
+bref|adj|brief|krátký
+brillant|adj|brilliant, shiny|skvělý, lesklý
+brûlant|adj|burning hot|žhavý
+brumeux|adj|misty|mlhavý
+brusque|adj|abrupt|prudký, náhlý
+brutal|adj|brutal|brutální
+bruyant|adj|noisy|hlučný
+cabossé|adj|dented|otlučený
+caché|adj|hidden|skrytý
+calme|adj|calm|klidný
+capable|adj|capable|schopný
+capital|adj|essential|zásadní
+captivant|adj|captivating|poutavý
+catastrophique|adj|catastrophic|katastrofální
+chaleureux|adj|warm|vřelý
+chanceux|adj|lucky|šťastný
+charmant|adj|charming|okouzlující
+chauve|adj|bald|plešatý
+chétif|adj|puny|neduživý
+chic|adj|smart|elegantní
+choqué|adj|shocked|šokovaný
+cinglé|adj|crazy|cvok
+civil|adj|civil|civilní
+clos|adj|closed|zavřený
+coincé|adj|stuck|uvězněný
+coléreux|adj|irascible|vznětlivý
+collant|adj|sticky|lepkavý
+colossal|adj|colossal|obrovský
+comique|adj|comical|komický
+commun|adj|common|společný, běžný
+compétent|adj|competent|schopný
+complet|adj|complete; full|úplný; plný
+compliqué|adj|complicated|složitý
+concentré|adj|concentrated|soustředěný
+confiant|adj|confident, trusting|důvěřivý
+confortable|adj|comfortable|pohodlný
+confus|adj|confused; embarrassed|zmatený; v rozpacích
+connu|adj|known|známý
+consterné|adj|dismayed|zděšený
+contrarié|adj|annoyed|rozladěný
+convaincu|adj|convinced|přesvědčený
+correct|adj|correct|správný
+costaud|adj|sturdy|statný
+coupable|adj|guilty|vinný
+courageux|adj|brave|odvážný
+courant|adj|common, current|běžný
+courbé|adj|bent|ohnutý, shrbený
+courtois|adj|courteous|zdvořilý
+couvert|adj|covered|pokrytý
+craintif|adj|timid|bojácný
+crasseux|adj|filthy|špinavý
+creux|adj|hollow|dutý
+criard|adj|shrill, garish|pronikavý, křiklavý
+crispé|adj|tense|napjatý
+critique|adj|critical|kritický
+cruel|adj|cruel|krutý
+cuit|adj|cooked|uvařený
+curieux|adj|curious|zvědavý
+dangereux|adj|dangerous|nebezpečný
+débile|adj|stupid|pitomý
+décidé|adj|determined|odhodlaný
+décisif|adj|decisive|rozhodující
+déçu|adj|disappointed|zklamaný
+défendu|adj|forbidden|zakázaný
+dégoûtant|adj|disgusting|nechutný
+dégoûté|adj|disgusted|znechucený
+délicat|adj|delicate|jemný, choulostivý
+délicieux|adj|delicious|lahodný
+dément|adj|insane|šílený
+démesuré|adj|excessive|nadměrný
+dense|adj|dense|hustý
+dérisoire|adj|ridiculous, paltry|směšný
+désagréable|adj|unpleasant|nepříjemný
+désert|adj|deserted|pustý
+désespéré|adj|desperate|zoufalý
+désolé|adj|sorry|lituji
+désordonné|adj|untidy|neuspořádaný
+détendu|adj|relaxed|uvolněný
+déterminé|adj|determined|odhodlaný
+dévoué|adj|devoted|oddaný
+digne|adj|worthy, dignified|hodný, důstojný
+direct|adj|direct|přímý
+discret|adj|discreet|diskrétní
+disponible|adj|available|dostupný
+distant|adj|distant|vzdálený
+distrait|adj|absent-minded|roztržitý
+divers|adj|various|různý
+divin|adj|divine|božský
+docile|adj|docile|poslušný
+dodu|adj|plump|baculatý
+douloureux|adj|painful|bolestivý
+douteux|adj|doubtful|pochybný
+doux|adj|soft, gentle|jemný
+dramatique|adj|dramatic|dramatický
+dressé|adj|upright; trained|vztyčený; vycvičený
+drôle|adj|funny|legrační
+dur|adj|hard|tvrdý
+éblouissant|adj|dazzling|oslnivý
+ébloui|adj|dazzled|oslněný
+écarlate|adj|scarlet|šarlatový
+éclatant|adj|brilliant, dazzling|zářivý
+effrayant|adj|frightening|děsivý
+effrayé|adj|frightened|vyděšený
+égal|adj|equal|stejný
+élégant|adj|elegant|elegantní
+électrique|adj|electric|elektrický
+émerveillé|adj|amazed|užaslý
+ému|adj|moved|dojatý
+endormi|adj|asleep|spící
+énergique|adj|energetic|energický
+énervé|adj|irritated|podrážděný
+énorme|adj|enormous|obrovský
+ennuyeux|adj|boring|nudný
+enragé|adj|furious|vzteklý
+enroué|adj|hoarse|chraplavý
+épais|adj|thick|hustý
+épouvantable|adj|dreadful|strašlivý
+épuisé|adj|exhausted|vyčerpaný
+essentiel|adj|essential|podstatný
+essoufflé|adj|out of breath|udýchaný
+éternel|adj|eternal|věčný
+étincelant|adj|sparkling|jiskřivý
+étonnant|adj|astonishing|úžasný
+étonné|adj|astonished|udivený
+étouffant|adj|stifling|dusný
+étrange|adj|strange|podivný
+évident|adj|obvious|zřejmý
+exact|adj|exact|přesný
+excellent|adj|excellent|vynikající
+exceptionnel|adj|exceptional|výjimečný
+excité|adj|excited|vzrušený
+exigeant|adj|demanding|náročný
+exquis|adj|exquisite|vybraný, lahodný
+extraordinaire|adj|extraordinary|mimořádný
+extrême|adj|extreme|krajní
+fabuleux|adj|fabulous|báječný
+fâcheux|adj|unfortunate|nepříjemný
+familier|adj|familiar|známý, důvěrný
+fameux|adj|famous|slavný
+fané|adj|faded, withered|zvadlý, vybledlý
+fantastique|adj|fantastic|fantastický
+fascinant|adj|fascinating|fascinující
+fatal|adj|fatal|osudný
+favori|adj|favourite|oblíbený
+féroce|adj|ferocious|divoký
+fidèle|adj|faithful|věrný
+fier|adj|proud|hrdý
+figé|adj|frozen, rigid|ztuhlý
+fin|adj|fine, thin|jemný, tenký
+final|adj|final|konečný
+fixe|adj|fixed|pevný
+flou|adj|blurred|rozmazaný
+fluide|adj|fluid|plynulý
+fondamental|adj|fundamental|zásadní
+formidable|adj|great, tremendous|skvělý
+fort|adj|strong|silný
+fragile|adj|fragile|křehký
+frais|adj|fresh, cool|čerstvý, chladný
+franc|adj|frank|upřímný
+frêle|adj|frail|křehký
+fréquent|adj|frequent|častý
+frisé|adj|curly|kudrnatý
+froissé|adj|crumpled; offended|zmačkaný; uražený
+fugitif|adj|fleeting|prchavý
+furieux|adj|furious|zuřivý
+furtif|adj|furtive|kradmý
+futé|adj|crafty|mazaný
+gai|adj|cheerful|veselý
+gauche|adj|left; awkward|levý; nemotorný
+gelé|adj|frozen|zmrzlý
+gênant|adj|embarrassing|trapný
+gêné|adj|embarrassed|v rozpacích
+généreux|adj|generous|štědrý
+génial|adj|brilliant, great|geniální, super
+gigantesque|adj|gigantic|gigantický
+glacé|adj|icy|ledový
+glacial|adj|icy|ledový
+glissant|adj|slippery|kluzký
+glorieux|adj|glorious|slavný
+gonflé|adj|swollen|oteklý
+gourmand|adj|greedy (food)|mlsný
+gracieux|adj|graceful|půvabný
+grandiose|adj|grandiose|velkolepý
+gras|adj|fat, greasy|tlustý, mastný
+gratuit|adj|free (of charge)|zdarma
+grave|adj|serious; deep (voice)|vážný; hluboký
+grincheux|adj|grumpy|nevrlý
+grossier|adj|rude, crude|hrubý
+grotesque|adj|grotesque|groteskní
+habile|adj|skilful|šikovný
+habitué|adj|accustomed|zvyklý
+habituel|adj|usual|obvyklý
+hagard|adj|haggard|vyděšený, ztrhaný
+haletant|adj|panting|udýchaný
+hâtif|adj|hasty|ukvapený
+hautain|adj|haughty|povýšený
+héroïque|adj|heroic|hrdinský
+hideux|adj|hideous|ohavný
+honnête|adj|honest|poctivý
+honteux|adj|ashamed; shameful|zahanbený; hanebný
+horrible|adj|horrible|strašný
+horrifié|adj|horrified|zděšený
+hostile|adj|hostile|nepřátelský
+humble|adj|humble|pokorný
+humide|adj|damp|vlhký
+idéal|adj|ideal|ideální
+identique|adj|identical|totožný
+idiot|adj|stupid|hloupý
+ignorant|adj|ignorant|nevědomý
+illustre|adj|illustrious|slavný
+imbécile|adj|idiotic|pitomý
+immense|adj|immense|nesmírný
+immobile|adj|motionless|nehybný
+impassible|adj|impassive|nevzrušený
+impatient|adj|impatient|netrpělivý
+impeccable|adj|impeccable|bezvadný
+impérieux|adj|imperious|panovačný
+impitoyable|adj|merciless|nemilosrdný
+impressionnant|adj|impressive|působivý
+imprévu|adj|unexpected|nečekaný
+inattendu|adj|unexpected|nečekaný
+incapable|adj|incapable|neschopný
+incertain|adj|uncertain|nejistý
+incompréhensible|adj|incomprehensible|nepochopitelný
+inconnu|adj|unknown|neznámý
+inconscient|adj|unconscious|v bezvědomí
+incroyable|adj|incredible|neuvěřitelný
+indifférent|adj|indifferent|lhostejný
+indigné|adj|indignant|rozhořčený
+indispensable|adj|essential|nezbytný
+inerte|adj|inert, lifeless|nehybný
+inévitable|adj|inevitable|nevyhnutelný
+infect|adj|revolting|odporný
+inférieur|adj|lower, inferior|nižší, podřadný
+infini|adj|infinite|nekonečný
+injuste|adj|unfair|nespravedlivý
+innocent|adj|innocent|nevinný
+inoffensif|adj|harmless|neškodný
+inoubliable|adj|unforgettable|nezapomenutelný
+inquiet|adj|worried|znepokojený
+inquiétant|adj|worrying|znepokojivý
+insensé|adj|insane|nesmyslný
+insolent|adj|insolent|drzý
+insupportable|adj|unbearable|nesnesitelný
+intact|adj|intact|neporušený
+intense|adj|intense|intenzivní
+intéressant|adj|interesting|zajímavý
+intérieur|adj|inner|vnitřní
+interminable|adj|endless|nekonečný
+interdit|adj|forbidden|zakázaný
+intime|adj|intimate|důvěrný
+inutile|adj|useless|zbytečný
+invisible|adj|invisible|neviditelný
+irrité|adj|irritated|podrážděný
+isolé|adj|isolated|izolovaný
+ivre|adj|drunk|opilý
+jaloux|adj|jealous|žárlivý
+joyeux|adj|joyful|radostný
+jumeau|adj|twin|dvojče
+juste|adj|fair|spravedlivý
+lâche|adj|cowardly; loose|zbabělý; volný
+las|adj|weary|unavený
+lent|adj|slow|pomalý
+lisse|adj|smooth|hladký
+livide|adj|livid, pale|sinalý
+local|adj|local|místní
+logique|adj|logical|logický
+lointain|adj|distant|vzdálený
+long|adj|long|dlouhý
+lugubre|adj|gloomy|ponurý
+lumineux|adj|bright|jasný
+magique|adj|magic|kouzelný
+magnifique|adj|magnificent|nádherný
+maigre|adj|thin|hubený
+maladroit|adj|clumsy|nešikovný
+malheureux|adj|unhappy|nešťastný
+malicieux|adj|mischievous|šibalský
+malin|adj|clever, cunning|chytrý, mazaný
+maléfique|adj|evil|zlověstný
+massif|adj|massive|mohutný
+maternel|adj|maternal|mateřský
+mauve|adj|mauve|světle fialový
+méfiant|adj|suspicious|nedůvěřivý
+meilleur|adj|better, best|lepší, nejlepší
+menaçant|adj|threatening|hrozivý
+merveilleux|adj|wonderful|nádherný
+mesquin|adj|petty|malicherný
+mignon|adj|cute|roztomilý
+militaire|adj|military|vojenský
+minable|adj|pathetic|ubohý
+minuscule|adj|tiny|nepatrný
+misérable|adj|miserable|ubohý
+mobile|adj|mobile|pohyblivý
+modeste|adj|modest|skromný
+moelleux|adj|soft|měkký
+moindre|adj|lesser, least|menší, nejmenší
+mort|adj|dead|mrtvý
+mortel|adj|mortal, deadly|smrtelný
+moyen|adj|average|průměrný
+muet|adj|mute|němý
+mûr|adj|ripe|zralý
+mystérieux|adj|mysterious|tajemný
+naïf|adj|naive|naivní
+nécessaire|adj|necessary|nutný
+négatif|adj|negative|záporný
+nerveux|adj|nervous|nervózní
+net|adj|clear, clean|jasný, čistý
+noble|adj|noble|ušlechtilý
+nombreux|adj|numerous|početný
+normal|adj|normal|normální
+nu|adj|naked|nahý
+obéissant|adj|obedient|poslušný
+obscur|adj|dark|temný
+obstiné|adj|stubborn|tvrdohlavý
+occupé|adj|busy|zaneprázdněný
+odieux|adj|odious|odporný
+offensé|adj|offended|uražený
+officiel|adj|official|oficiální
+ordinaire|adj|ordinary|obyčejný
+original|adj|original|originální
+orgueilleux|adj|proud|pyšný
+oublié|adj|forgotten|zapomenutý
+pâle|adj|pale|bledý
+paisible|adj|peaceful|pokojný
+paniqué|adj|panicked|zpanikařený
+paresseux|adj|lazy|líný
+parfait|adj|perfect|dokonalý
+pareil|adj|same|stejný
+particulier|adj|special|zvláštní
+passionnant|adj|fascinating|vzrušující
+patient|adj|patient|trpělivý
+pauvre|adj|poor|chudý
+pénible|adj|tiresome|obtížný
+pensif|adj|thoughtful|zamyšlený
+perçant|adj|piercing|pronikavý
+perdu|adj|lost|ztracený
+permanent|adj|permanent|stálý
+perplexe|adj|perplexed|zmatený
+personnel|adj|personal|osobní
+petit|adj|small|malý
+peureux|adj|fearful|bojácný
+pire|adj|worse|horší
+pitoyable|adj|pitiful|ubohý
+plat|adj|flat|plochý
+plein|adj|full|plný
+pointu|adj|pointed|špičatý
+poli|adj|polite|zdvořilý
+populaire|adj|popular|oblíbený
+positif|adj|positive|kladný
+poussiéreux|adj|dusty|zaprášený
+pratique|adj|practical|praktický
+précieux|adj|precious|vzácný
+précis|adj|precise|přesný
+préféré|adj|favourite|oblíbený
+pressé|adj|in a hurry|spěchající
+prestigieux|adj|prestigious|prestižní
+prisonnier|adj|captive|zajatý
+probable|adj|probable|pravděpodobný
+prodigieux|adj|prodigious|úžasný
+profond|adj|deep|hluboký
+prudent|adj|careful|opatrný
+puissant|adj|powerful|mocný
+pur|adj|pure|čistý
+rare|adj|rare|vzácný
+rassuré|adj|reassured|uklidněný
+ravi|adj|delighted|nadšený
+réel|adj|real|skutečný
+reconnaissant|adj|grateful|vděčný
+redoutable|adj|formidable|obávaný
+réjoui|adj|joyful|potěšený
+remarquable|adj|remarkable|pozoruhodný
+répugnant|adj|repugnant|odporný
+résolu|adj|resolute|odhodlaný
+respectueux|adj|respectful|uctivý
+responsable|adj|responsible|zodpovědný
+ridicule|adj|ridiculous|směšný
+rigide|adj|rigid|tuhý
+robuste|adj|robust|robustní
+rouillé|adj|rusty|rezavý
+roux|adj|red-haired, ginger|zrzavý
+royal|adj|royal|královský
+rude|adj|rough, hard|drsný
+rusé|adj|cunning|lstivý
+sacré|adj|sacred|posvátný
+sage|adj|wise; well-behaved|moudrý; hodný
+sain|adj|healthy|zdravý
+sale|adj|dirty|špinavý
+sanglant|adj|bloody|krvavý
+satisfait|adj|satisfied|spokojený
+sauvage|adj|wild|divoký
+savant|adj|learned|učený
+secret|adj|secret|tajný
+sec|adj|dry|suchý
+sensible|adj|sensitive|citlivý
+serein|adj|serene|klidný
+sévère|adj|strict|přísný
+silencieux|adj|silent|tichý
+simple|adj|simple|jednoduchý
+sincère|adj|sincere|upřímný
+sinistre|adj|sinister|zlověstný
+soigneux|adj|careful|pečlivý
+solennel|adj|solemn|slavnostní
+solide|adj|solid|pevný
+solitaire|adj|lonely|osamělý
+sombre|adj|dark|temný
+somptueux|adj|sumptuous|přepychový
+songeur|adj|pensive|zamyšlený
+sonore|adj|resonant|zvučný
+soucieux|adj|worried|ustaraný
+soudain|adj|sudden|náhlý
+souple|adj|flexible|pružný
+sourd|adj|deaf; muffled|hluchý; tlumený
+soupçonneux|adj|suspicious|podezíravý
+souriant|adj|smiling|usměvavý
+spacieux|adj|spacious|prostorný
+splendide|adj|splendid|nádherný
+spontané|adj|spontaneous|spontánní
+stupéfait|adj|stunned|ohromený
+subtil|adj|subtle|jemný
+sucré|adj|sweet|sladký
+suffisant|adj|sufficient; smug|dostatečný; samolibý
+suivant|adj|following|následující
+superbe|adj|superb|nádherný
+supérieur|adj|upper, superior|vyšší
+surpris|adj|surprised|překvapený
+suspect|adj|suspicious|podezřelý
+sympathique|adj|nice, likeable|sympatický
+tendre|adj|tender|něžný
+tendu|adj|tense|napjatý
+terne|adj|dull|matný
+terrible|adj|terrible|strašný
+terrifiant|adj|terrifying|děsivý
+terrifié|adj|terrified|vyděšený
+têtu|adj|stubborn|tvrdohlavý
+timide|adj|shy|plachý
+tordu|adj|twisted|zkroucený
+total|adj|total|úplný
+touchant|adj|touching|dojemný
+tragique|adj|tragic|tragický
+tranquille|adj|quiet|klidný
+tremblant|adj|trembling|třesoucí se
+trempé|adj|soaked|promočený
+tremblotant|adj|shaky|roztřesený
+trompeur|adj|deceptive|klamný
+typique|adj|typical|typický
+unique|adj|unique, only|jedinečný, jediný
+urgent|adj|urgent|naléhavý
+usé|adj|worn out|opotřebovaný
+utile|adj|useful|užitečný
+vague|adj|vague|nejasný
+vaillant|adj|valiant|statečný
+vain|adj|vain|marný
+valable|adj|valid|platný
+vaste|adj|vast|rozlehlý
+vénéneux|adj|poisonous|jedovatý
+vexé|adj|offended|uražený
+vif|adj|lively, bright|živý, bystrý
+vilain|adj|naughty, ugly|zlobivý, ošklivý
+violent|adj|violent|násilný
+visible|adj|visible|viditelný
+vivant|adj|alive|živý
+voisin|adj|neighbouring|sousední
+volontaire|adj|voluntary; wilful|dobrovolný; svéhlavý
+vrai|adj|true|pravdivý
+vulgaire|adj|vulgar|vulgární
+vulnérable|adj|vulnerable|zranitelný
+absolument|adv|absolutely|naprosto
+activement|adv|actively|aktivně
+actuellement|adv|currently|v současnosti
+admirablement|adv|admirably|obdivuhodně
+affectueusement|adv|affectionately|láskyplně
+agréablement|adv|pleasantly|příjemně
+ainsi|adv|thus|tak
+amèrement|adv|bitterly|hořce
+amicalement|adv|in a friendly way|přátelsky
+anxieusement|adv|anxiously|úzkostlivě
+apparemment|adv|apparently|zřejmě
+attentivement|adv|attentively|pozorně
+aucunement|adv|not at all|vůbec ne
+auparavant|adv|beforehand|předtím
+aussitôt|adv|immediately|ihned
+autrefois|adv|in the past|kdysi
+autrement|adv|otherwise|jinak
+avidement|adv|eagerly|dychtivě
+bêtement|adv|stupidly|hloupě
+bizarrement|adv|strangely|podivně
+brièvement|adv|briefly|krátce
+brutalement|adv|brutally|brutálně
+calmement|adv|calmly|klidně
+carrément|adv|straight out|rovnou
+certes|adv|certainly|jistě
+clairement|adv|clearly|jasně
+comme d'habitude|adv|as usual|jako obvykle
+constamment|adv|constantly|neustále
+couramment|adv|fluently; commonly|plynně; běžně
+cruellement|adv|cruelly|krutě
+d'abord|adv|first|nejprve
+d'habitude|adv|usually|obvykle
+davantage|adv|more|více
+dedans|adv|inside|uvnitř
+délibérément|adv|deliberately|úmyslně
+désormais|adv|from now on|odteď
+directement|adv|directly|přímo
+discrètement|adv|discreetly|nenápadně
+distraitement|adv|absent-mindedly|roztržitě
+doucement|adv|gently|jemně
+drôlement|adv|funnily; awfully|legračně; hrozně
+également|adv|also, equally|také, stejně
+énormément|adv|enormously|nesmírně
+entièrement|adv|entirely|zcela
+environ|adv|about|asi
+essentiellement|adv|essentially|v podstatě
+éventuellement|adv|possibly|případně
+exprès|adv|on purpose|schválně
+extrêmement|adv|extremely|nesmírně
+facilement|adv|easily|snadno
+faiblement|adv|weakly|slabě
+fermement|adv|firmly|pevně
+fièrement|adv|proudly|hrdě
+finalement|adv|finally|nakonec
+forcément|adv|necessarily|nutně
+fort|adv|very; loudly|velmi; nahlas
+fortement|adv|strongly|silně
+franchement|adv|frankly|upřímně
+froidement|adv|coldly|chladně
+furieusement|adv|furiously|zuřivě
+gaiement|adv|cheerfully|vesele
+généralement|adv|generally|obecně
+gentiment|adv|kindly|laskavě
+grâce à|prep|thanks to|díky
+gravement|adv|seriously|vážně
+grossièrement|adv|roughly, rudely|zhruba, hrubě
+habituellement|adv|usually|obvykle
+haut|adv|high, loudly|vysoko, nahlas
+heureusement|adv|fortunately|naštěstí
+honnêtement|adv|honestly|upřímně
+immédiatement|adv|immediately|okamžitě
+immensément|adv|immensely|nesmírně
+impatiemment|adv|impatiently|netrpělivě
+inutilement|adv|needlessly|zbytečně
+jamais|adv|never|nikdy
+joyeusement|adv|joyfully|radostně
+jusqu'ici|adv|until now|dosud
+justement|adv|precisely|právě
+largement|adv|widely|značně
+légèrement|adv|slightly|lehce
+librement|adv|freely|volně
+longtemps|adv|for a long time|dlouho
+longuement|adv|at length|dlouze
+lourdement|adv|heavily|těžce
+malheureusement|adv|unfortunately|bohužel
+méchamment|adv|nastily|zle
+même|adv|even|dokonce
+mentalement|adv|mentally|duševně
+naturellement|adv|naturally|přirozeně
+nerveusement|adv|nervously|nervózně
+nettement|adv|clearly|zřetelně
+noblement|adv|nobly|ušlechtile
+normalement|adv|normally|normálně
+notamment|adv|in particular|zejména
+nulle part|adv|nowhere|nikde
+pareillement|adv|likewise|podobně
+parfaitement|adv|perfectly|dokonale
+particulièrement|adv|particularly|zvláště
+partiellement|adv|partially|částečně
+pas mal|adv|quite a lot; not bad|docela dost; ne špatně
+patiemment|adv|patiently|trpělivě
+péniblement|adv|with difficulty|ztěžka
+personnellement|adv|personally|osobně
+pleinement|adv|fully|plně
+poliment|adv|politely|zdvořile
+précédemment|adv|previously|dříve
+précisément|adv|precisely|přesně
+prochainement|adv|soon|brzy
+profondément|adv|deeply|hluboce
+prudemment|adv|carefully|opatrně
+quelque part|adv|somewhere|někde
+quotidiennement|adv|daily|denně
+rarement|adv|rarely|zřídka
+récemment|adv|recently|nedávno
+réellement|adv|really|skutečně
+sagement|adv|wisely, quietly|moudře, hezky
+sans doute|adv|probably|pravděpodobně
+sauvagement|adv|savagely|divoce
+secrètement|adv|secretly|tajně
+sérieusement|adv|seriously|vážně
+sévèrement|adv|severely|přísně
+silencieusement|adv|silently|tiše
+sincèrement|adv|sincerely|upřímně
+sinon|adv|otherwise|jinak
+sitôt|adv|as soon|jakmile
+soigneusement|adv|carefully|pečlivě
+solennellement|adv|solemnly|slavnostně
+soudainement|adv|suddenly|náhle
+sûrement|adv|surely|jistě
+tant pis|adv|too bad|smůla
+tantôt|adv|sometimes|chvílemi
+tendrement|adv|tenderly|něžně
+terriblement|adv|terribly|strašně
+totalement|adv|totally|úplně
+tranquillement|adv|quietly|klidně
+tristement|adv|sadly|smutně
+uniquement|adv|only|pouze
+vachement|adv|really (slang)|strašně (hovor.)
+vaguement|adv|vaguely|matně
+vainement|adv|in vain|marně
+violemment|adv|violently|prudce
+visiblement|adv|visibly|viditelně
+vivement|adv|briskly, keenly|živě, prudce
+volontiers|adv|willingly, gladly|rád, ochotně

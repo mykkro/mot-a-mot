@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mot à mot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a quiet reading companion beside a French novel; fast, calm, no chrome.
+   IDEA: a pocket bilingual dictionary page — bold headword, gender tag, two gloss lines.
+   PICTURE: the search field and the live dictionary entries themselves.
+   COLOUR and TYPE: white paper, ink blue-black, French blue for EN, Czech red for CS; Literata headwords, Inter UI.
+   LAYOUT: one centred 720px column; input sticky on top; results flow below. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10131a);--ink:light-dark(#141824,#e9ecf3);--mute:light-dark(#5f6677,#9aa2b4);--line:light-dark(#e4e6ec,#262b38);--card:light-dark(#f6f7fa,#171b25);--blue:light-dark(#1f4fbf,#8fb0ff);--red:light-dark(#c42a36,#ff8d96);--hl:light-dark(#fff1c2,#3a3216)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px 64px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:22px 0 6px}
+h1{font:700 30px/1.05 Literata,Georgia,serif;margin:0;letter-spacing:-.01em}
+h1 span{color:var(--red)}
+.sub{color:var(--mute);font-size:14px;margin:6px 0 0}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line)}
+.field{display:flex;gap:8px;align-items:center}
+#q{flex:1;font:500 20px/1.3 Inter,sans-serif;padding:13px 14px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink);outline:none}
+#q::-webkit-search-cancel-button{display:none}
+#q:focus-visible{border-color:var(--blue);box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 25%,transparent)}
+.btn{min-height:44px;min-width:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;font:500 14px Inter,sans-serif;padding:0 12px;cursor:pointer}
+.btn:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.langs{display:flex;gap:6px;margin-top:8px;font-size:13px;color:var(--mute);align-items:center;flex-wrap:wrap}
+.tog{min-height:32px;border-radius:99px;padding:0 12px;border:1px solid var(--line);background:transparent;color:var(--mute);font:500 13px Inter,sans-serif;cursor:pointer}
+.tog[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+<div class="wrap">
+<header>
+  <h1>Mot <span>à</span> mot</h1>
+  <p class="sub" id="status">Loading dictionary…</p>
+</header>
+<div class="bar">
+  <div class="field">
+    <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type a word or paste a sentence" aria-label="French word or sentence" disabled>
+    <button class="btn" id="clear" aria-label="Clear">✕</button>
+  </div>
+  <div class="langs">Show:
+    <button class="tog" id="tEn" aria-pressed="true">English</button>
+    <button class="tog" id="tCs" aria-pressed="true">Čeština</button>
+  </div>
+</div>
+
+<style>
+#out{padding-top:6px}
+.tok{padding:14px 0;border-bottom:1px solid var(--line)}
+.tokhead{font-size:13px;color:var(--mute);margin-bottom:4px}
+.tokhead b{color:var(--ink);font-weight:600}
+.ent{padding:6px 0}
+.hw{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.hw strong{font:700 22px/1.2 Literata,Georgia,serif}
+.pos{font-size:12px;font-weight:600;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:1px 6px;white-space:nowrap}
+.pos.m{color:var(--blue)}.pos.f{color:var(--red)}
+.say{border:0;background:none;color:var(--mute);cursor:pointer;min-width:36px;min-height:36px;border-radius:8px;display:inline-grid;place-items:center}
+.say:hover{color:var(--ink);background:var(--card)}
+.gl{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:2px 8px;margin-top:2px;font-size:16px}
+.gl .k{font-size:11px;font-weight:600;letter-spacing:.02em;padding-top:4px}
+.gl .k.en{color:var(--blue)}.gl .k.cs{color:var(--red)}
+body.noen .en{display:none}body.nocs .cs{display:none}
+.miss{color:var(--mute);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{min-height:36px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:0 12px;font:500 14px Inter,sans-serif;cursor:pointer}
+.chip:hover{border-color:var(--ink)}
+.sec{font-size:13px;color:var(--mute);margin:18px 0 4px;font-weight:600}
+mark{background:var(--hl);color:inherit;border-radius:3px}
+.hint{color:var(--mute);font-size:15px;line-height:1.6;margin:18px 0 0}
+.foot{color:var(--mute);font-size:13px;margin-top:28px}
+</style>
+<main id="out" aria-live="polite"></main>
+<p class="foot" id="foot"></p>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const out=$('#out'),q=$('#q'),statusEl=$('#status');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const strip=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/œ/g,'oe').replace(/æ/g,'ae');
+const norm=s=>s.toLowerCase().replace(/[’‘`´]/g,"'").trim();
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+let D=[],exact=new Map(),loose=new Map(),keys=[],irr=new Map();
+const POS={m:'masc.',f:'fem.',mf:'m./f.',mpl:'m. pl.',fpl:'f. pl.',v:'verb',adj:'adj.',adv:'adv.',prep:'prep.',conj:'conj.',pron:'pron.',det:'det.',num:'num.',int:'interj.',hp:'Harry Potter',phr:'phrase'};
+
+function add(map,k,i){let a=map.get(k);if(!a)map.set(k,a=[]);if(!a.includes(i))a.push(i)}
+function index(){
+  D.forEach((e,i)=>{
+    const h=norm(e[0]);
+    add(exact,h,i);
+    const bare=h.replace(/^(se |s')/,'');
+    if(bare!==h&&e[1]==='v')add(exact,bare,i);
+    add(loose,strip(h),i);if(bare!==h)add(loose,strip(bare),i);
+  });
+  keys=[...loose.keys()].sort();
+}
+
+/* ---------- irregular verbs: suffix patterns, applied to every verb in the dictionary that ends with them ---------- */
+const IRR={
+ 'être':['suis,es,est,sommes,êtes,sont','ét','ser','fut','été','sois,sois,soit,soyons,soyez,soient','étant'],
+ 'avoir':['ai,as,a,avons,avez,ont','av','aur','eut','eu','aie,aies,ait,ayons,ayez,aient','ayant'],
+ 'aller':['vais,vas,va,allons,allez,vont','all','ir','alla','allé','aill/all'],
+ 'faire':['fais,fais,fait,faisons,faites,font','fais','fer','fit','fait','fass'],
+ 'dire':['dis,dis,dit,disons,dites,disent','dis','dir','dit','dit','dis'],
+ 'pouvoir':['peux,peux,peut,pouvons,pouvez,peuvent','pouv','pourr','put','pu','puiss','pouvant,puis'],
+ 'vouloir':['veux,veux,veut,voulons,voulez,veulent','voul','voudr','voulut','voulu','veuill/voul','veuille,veuillez'],
+ 'savoir':['sais,sais,sait,savons,savez,savent','sav','saur','sut','su','sach','sachant,sachons,sachez'],
+ 'voir':['vois,vois,voit,voyons,voyez,voient','voy','verr','vit','vu','voi/voy'],
+ 'pourvoir':['pourvois,pourvois,pourvoit,pourvoyons,pourvoyez,pourvoient','pourvoy','pourvoir','pourvut','pourvu','pourvoi/pourvoy'],
+ 'prévoir':['prévois,prévois,prévoit,prévoyons,prévoyez,prévoient','prévoy','prévoir','prévit','prévu','prévoi/prévoy'],
+ 'venir':['viens,viens,vient,venons,venez,viennent','ven','viendr','vint','venu','vienn/ven'],
+ 'tenir':['tiens,tiens,tient,tenons,tenez,tiennent','ten','tiendr','tint','tenu','tienn/ten'],
+ 'prendre':['prends,prends,prend,prenons,prenez,prennent','pren','prendr','prit','pris','prenn/pren'],
+ 'mettre':['mets,mets,met,mettons,mettez,mettent','mett','mettr','mit','mis','mett'],
+ 'battre':['bats,bats,bat,battons,battez,battent','batt','battr','battit','battu','batt'],
+ 'devoir':['dois,dois,doit,devons,devez,doivent','dev','devr','dut','dû','doiv/dev','due,dus,dues'],
+ 'falloir':['faut','fall','faudr','fallut','fallu','faill'],
+ 'pleuvoir':['pleut','pleuv','pleuvr','plut','plu','pleuv'],
+ 'valoir':['vaux,vaux,vaut,valons,valez,valent','val','vaudr','valut','valu','vaill/val'],
+ 'mouvoir':['meus,meus,meut,mouvons,mouvez,meuvent','mouv','mouvr','mut','mu','meuv/mouv'],
+ 'cevoir':['çois,çois,çoit,cevons,cevez,çoivent','cev','cevr','çut','çu','çoiv/cev'],
+ 'croire':['crois,crois,croit,croyons,croyez,croient','croy','croir','crut','cru','croi/croy'],
+ 'boire':['bois,bois,boit,buvons,buvez,boivent','buv','boir','but','bu','boiv/buv'],
+ 'connaître':['connais,connais,connaît,connaissons,connaissez,connaissent','connaiss','connaîtr','connut','connu','connaiss'],
+ 'aître':['ais,ais,aît,aissons,aissez,aissent','aiss','aîtr','ut','u','aiss'],
+ 'naître':['nais,nais,naît,naissons,naissez,naissent','naiss','naîtr','naquit','né','naiss'],
+ 'vivre':['vis,vis,vit,vivons,vivez,vivent','viv','vivr','vécut','vécu','viv'],
+ 'suivre':['suis,suis,suit,suivons,suivez,suivent','suiv','suivr','suivit','suivi','suiv'],
+ 'crire':['cris,cris,crit,crivons,crivez,crivent','criv','crir','crivit','crit','criv'],
+ 'lire':['lis,lis,lit,lisons,lisez,lisent','lis','lir','lut','lu','lis'],
+ 'rire':['ris,ris,rit,rions,riez,rient','ri','rir','rit','ri','ri'],
+ 'plaire':['plais,plais,plaît,plaisons,plaisez,plaisent','plais','plair','plut','plu','plais'],
+ 'taire':['tais,tais,tait,taisons,taisez,taisent','tais','tair','tut','tu','tais'],
+ 'uire':['uis,uis,uit,uisons,uisez,uisent','uis','uir','uisit','uit','uis'],
+ 'aindre':['ains,ains,aint,aignons,aignez,aignent','aign','aindr','aignit','aint','aign'],
+ 'eindre':['eins,eins,eint,eignons,eignez,eignent','eign','eindr','eignit','eint','eign'],
+ 'oindre':['oins,oins,oint,oignons,oignez,oignent','oign','oindr','oignit','oint','oign'],
+ 'vrir':['vre,vres,vre,vrons,vrez,vrent','vr','vrir','vrit','vert','vr'],
+ 'frir':['fre,fres,fre,frons,frez,frent','fr','frir','frit','fert','fr'],
+ 'cueillir':['cueille,cueilles,cueille,cueillons,cueillez,cueillent','cueill','cueiller','cueillit','cueilli','cueill'],
+ 'courir':['cours,cours,court,courons,courez,courent','cour','courr','courut','couru','cour'],
+ 'mourir':['meurs,meurs,meurt,mourons,mourez,meurent','mour','mourr','mourut','mort','meur/mour'],
+ 'partir':['pars,pars,part,partons,partez,partent','part','partir','partit','parti','part'],
+ 'sortir':['sors,sors,sort,sortons,sortez,sortent','sort','sortir','sortit','sorti','sort'],
+ 'sentir':['sens,sens,sent,sentons,sentez,sentent','sent','sentir','sentit','senti','sent'],
+ 'mentir':['mens,mens,ment,mentons,mentez,mentent','ment','mentir','mentit','menti','ment'],
+ 'dormir':['dors,dors,dort,dormons,dormez,dorment','dorm','dormir','dormit','dormi','dorm'],
+ 'servir':['sers,sers,sert,servons,servez,servent','serv','servir','servit','servi','serv'],
+ 'vêtir':['vêts,vêts,vêt,vêtons,vêtez,vêtent','vêt','vêtir','vêtit','vêtu','vêt'],
+ 'fuir':['fuis,fuis,fuit,fuyons,fuyez,fuient','fuy','fuir','fuit','fui','fui/fuy'],
+ 'haïr':['hais,hais,hait,haïssons,haïssez,haïssent','haïss','haïr','haït','haï','haïss'],
+ 'asseoir':['assieds,assieds,assied,asseyons,asseyez,asseyent','assey','assiér','assit','assis','assey','assois,assoit,assoient'],
+ 'quérir':['quiers,quiers,quiert,quérons,quérez,quièrent','quér','querr','quit','quis','quièr/quér'],
+ 'soudre':['sous,sous,sout,solvons,solvez,solvent','solv','soudr','solut','solu','solv'],
+ 'coudre':['couds,couds,coud,cousons,cousez,cousent','cous','coudr','cousit','cousu','cous'],
+ 'clure':['clus,clus,clut,cluons,cluez,cluent','clu','clur','clut','clu','clu'],
+ 'vaincre':['vaincs,vaincs,vainc,vainquons,vainquez,vainquent','vainqu','vaincr','vainquit','vaincu','vainqu'],
+ 'rompre':['romps,romps,rompt,rompons,rompez,rompent','romp','rompr','rompit','rompu','romp'],
+ 'suffire':['suffis,suffis,suffit,suffisons,suffisez,suffisent','suffis','suffir','suffit','suffi','suffis'],
+ 'envoyer':['envoie,envoies,envoie,envoyons,envoyez,envoient','envoy','enverr','envoya','envoyé','envoi/envoy'],
+ 'maudire':['maudis,maudis,maudit,maudissons,maudissez,maudissent','maudiss','maudir','maudit','maudit','maudiss'],
+};
+function circ(s){return s.replace(/([aeiouâîû])(?!.*[aeiou])/,m=>({a:'â',i:'î',u:'û',e:'ê'}[m]||m))}
+function forms(sp){
+  const [pr,im,fu,ps,pp,sj,ex]=sp,f=[];
+  f.push(...pr.split(','));
+  ['ais','ais','ait','ions','iez','aient','ant'].forEach(e=>f.push(im+e));
+  ['ai','as','a','ons','ez','ont','ais','ait','ions','iez','aient'].forEach(e=>f.push(fu+e));
+  if(ps.endsWith('a')){const b=ps.slice(0,-1);['ai','as','a','âmes','âtes','èrent','asse','assent','ât'].forEach(e=>f.push(b+e))}
+  else{const b=ps.slice(0,-1);f.push(b+'s',b+'t',circ(b)+'mes',circ(b)+'tes',(ps.endsWith('int')?b.slice(0,-1)+'n':b)+'rent',b+'sse',b+'ssent',circ(b)+'t')}
+  f.push(pp,pp+'e',pp.endsWith('s')?pp:pp+'s',pp+'es');
+  if(sj.includes(','))f.push(...sj.split(','));
+  else{const [a,b=a]=sj.split('/');['e','es','ent'].forEach(e=>f.push(a+e));['ions','iez'].forEach(e=>f.push(b+e))}
+  if(ex)f.push(...ex.split(','));
+  return f;
+}
+function buildIrr(){
+  const sufs=Object.keys(IRR).sort((a,b)=>b.length-a.length);
+  const verbs=new Set(D.filter(e=>e[1]==='v').map(e=>norm(e[0]).replace(/^(se |s')/,'')));
+  Object.keys(IRR).forEach(v=>verbs.add(v));
+  for(const v of verbs){
+    if(v.includes(' '))continue;
+    const s=sufs.find(s=>v.endsWith(s));if(!s)continue;
+    const pre=v.slice(0,v.length-s.length);
+    for(const fm of forms(IRR[s])){const w=pre+fm;add(irr,w,v)}
+  }
+}
+
+/* ---------- regular inflection rules ---------- */
+const ER='e es ent ons ez ais ait ions iez aient ai as a âmes âtes èrent erai eras era erons erez eront erais erait erions eriez eraient asse asses ât assions assiez assent é ée és ées ant'.split(' ');
+const IR='is it issons issez issent issais issait issions issiez issaient irai iras ira irons irez iront irais irait irions iriez iraient îmes îtes irent isse isses ît issions issiez i ie ies issant'.split(' ');
+const RE='s t ons ez ent ais ait ions iez aient is it îmes îtes irent rai ras ra rons rez ront rais rait rions riez raient e es u ue us ues ant isse'.split(' ').concat(['']);
+const NOM=[[/eaux$/,'eau'],[/aux$/,'al'],[/aux$/,'ail'],[/eux$/,'eu'],[/oux$/,'ou'],[/x$/,''],[/s$/,''],[/es$/,''],[/e$/,''],[/euses?$/,'eur'],[/euses?$/,'eux'],[/trices?$/,'teur'],[/ives?$/,'if'],[/elles?$/,'el'],[/elles?$/,'eau'],[/ennes?$/,'en'],[/onnes?$/,'on'],[/ères?$/,'er'],[/ètes?$/,'et'],[/ettes?$/,'et'],[/sses?$/,'s'],[/sses?$/,'x'],[/ées?$/,'é'],[/és$/,'é'],[/ches?$/,'c'],[/ques?$/,'c'],[/gues?$/,'g'],[/olles?$/,'ou'],[/eilles?$/,'eux'],[/ces?$/,'x'],[/ignes?$/,'in'],[/ites?$/,'i'],[/illes?$/,'il']];
+const ADJX={'sèche':'sec','sèches':'sec','fraîche':'frais','fraîches':'frais','vieille':'vieux','vieilles':'vieux','vieil':'vieux','bel':'beau','nouvel':'nouveau','fol':'fou','mol':'mou','yeux':'œil','cieux':'ciel','aïeux':'aïeul','messieurs':'monsieur','mesdames':'madame','mesdemoiselles':'mademoiselle','bonshommes':'bonhomme','gentilshommes':'gentilhomme','œufs':'œuf','bœufs':'bœuf','os':'os','au':'à','aux':'à','du':'de','des':'de'};
+function stemVariants(s){
+  const v=new Set([s]);
+  v.add(s.replace(/ç$/,'c'));v.add(s.replace(/ge$/,'g'));
+  v.add(s.replace(/è([^aeiouéèê]*)$/,'e$1'));v.add(s.replace(/è([^aeiouéèê]*)$/,'é$1'));
+  v.add(s.replace(/([lt])\1$/,'$1'));v.add(s.replace(/i$/,'y'));v.add(s.replace(/ie$/,'y'));
+  return v;
+}
+function has(w){return exact.has(w)}
+function lemmasOf(w){
+  const out=new Map();const put=(l,t)=>{if(l&&has(l)&&!out.has(l))out.set(l,t)};
+  if(has(w))put(w,'');
+  if(ADJX[w])put(ADJX[w],'form');
+  const func=(exact.get(w)||[]).some(i=>/^(pron|det|prep|conj|num|int)$/.test(D[i][1]));
+  if(func)return out;
+  (irr.get(w)||[]).forEach(l=>put(l,'verb form'));
+  if(!irr.has(w)){
+  const vr=(ends,inf)=>{for(const e of ends){if(e&&!w.endsWith(e))continue;const s=w.slice(0,w.length-e.length);if(s.length<1)continue;for(const st of stemVariants(s)){const l=st+inf;if(exact.get(l)?.some(i=>D[i][1]==='v'))put(l,'verb form')}}};
+  vr(ER,'er');vr(IR,'ir');vr(RE,'re');}
+  if(!has(w))for(const [re,rep] of NOM){if(re.test(w)){const l=w.replace(re,rep);if(l.length>1)put(l,'form')}}
+  if(!out.size){const s=strip(w);(loose.get(s)||[]).forEach(i=>put(norm(D[i][0]).replace(/^(se |s')/,''),'spelling'))}
+  return out;
+}
+
+/* ---------- tokenizing ---------- */
+const ELI=/^(l|d|j|m|t|s|c|n|qu|jusqu|lorsqu|puisqu|presqu|quoiqu)'(.+)$/;
+function tokens(text){
+  const t=norm(text).replace(/[«»“”"()\[\]{}.,;:!?…—–]/g,' ');
+  const raw=t.match(/[\p{L}0-9]+(?:['-][\p{L}0-9]*)*/gu)||[];
+  const res=[];
+  for(let w of raw){
+    w=w.replace(/^[-']+|[-']+$/g,'');if(!w)continue;
+    if(has(w)||irr.has(w)){res.push(w);continue}
+    const m=w.match(ELI);
+    if(m){res.push(m[1]+"'");w=m[2];if(has(w)||irr.has(w)){res.push(w);continue}}
+    if(w.includes('-')){for(const p of w.split('-'))if(p&&p!=='t')res.push(p)}else res.push(w);
+  }
+  return res;
+}
+
+/* ---------- rendering ---------- */
+const spk=`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>`;
+const canSpeak='speechSynthesis' in window;
+function entryHTML(i,mark){
+  const [h,p,en,cs]=D[i];
+  const hi=s=>mark?esc(s).replace(new RegExp('('+mark.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark>$1</mark>'):esc(s);
+  return `<div class="ent"><div class="hw"><strong>${esc(h)}</strong><span class="pos ${esc(p)}">${esc(POS[p]||p)}</span>${canSpeak?`<button class="say" data-say="${esc(h)}" aria-label="Pronounce ${esc(h)}">${spk}</button>`:''}</div>
+  <div class="gl"><span class="k en">EN</span><span class="en">${hi(en)}</span><span class="k cs">CS</span><span class="cs">${hi(cs)}</span></div></div>`;
+}
+function entriesFor(l){const s=new Set(exact.get(l)||[]);return [...s]}
+function prefix(p,n=14){
+  p=strip(p);let lo=0,hi=keys.length;while(lo<hi){const m=(lo+hi)>>1;keys[m]<p?lo=m+1:hi=m}
+  const r=[];for(let i=lo;i<keys.length&&keys[i].startsWith(p)&&r.length<n;i++)r.push(D[loose.get(keys[i])[0]][0]);return r;
+}
+function reverse(qs){
+  const s=strip(qs.toLowerCase());if(s.length<2)return[];
+  const re=new RegExp('(^|[^a-z])'+s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'($|[^a-z])');
+  /* glosses are compared without accents, so "kost" also finds "kosť"-style variants */
+  const r=[];for(let i=0;i<D.length&&r.length<40;i++){if(re.test(strip((D[i][2]+' | '+D[i][3]).toLowerCase())))r.push(i)}return r;
+}
+function tokBlock(w,showHead){
+  const L=lemmasOf(w);let h='';
+  if(!L.size)return `<div class="tok"><div class="tokhead"><b>${esc(w)}</b></div><p class="miss">Not in the dictionary.</p></div>`;
+  for(const [l,how] of L){
+    const head=how?`<b>${esc(w)}</b> → ${how==='verb form'?'form of':how==='spelling'?'did you mean':'from'} <b>${esc(l)}</b>`:(showHead?`<b>${esc(w)}</b>`:'');
+    h+=`<div class="tok">${head?`<div class="tokhead">${head}</div>`:''}${entriesFor(l).map(i=>entryHTML(i)).join('')}</div>`;
+  }
+  return h;
+}
+const EX=["était","s'approcha","baguettes","qu'elle","Poudlard","yeux","murmura-t-il","balai"];
+function render(){
+  const v=q.value;const qn=norm(v);
+  if(!qn){
+    const rec=store.get('mam-recent',[]);
+    out.innerHTML=`<p class="hint">Type any French word — conjugated verbs, plurals and feminine forms are traced back to the dictionary form. Paste a whole sentence to gloss every word. No match? Your query is also searched in the English and Czech translations.</p>
+    ${rec.length?`<div class="sec">Recent</div><div class="chips">${rec.map(w=>`<button class="chip" data-w="${esc(w)}">${esc(w)}</button>`).join('')}</div>`:''}
+    <div class="sec">Try</div><div class="chips">${EX.map(w=>`<button class="chip" data-w="${esc(w)}">${esc(w)}</button>`).join('')}</div>`;
+    return;
+  }
+  let h='';
+  if(has(qn)&&qn.includes(' ')){h+=`<div class="tok">${entriesFor(qn).map(i=>entryHTML(i)).join('')}</div>`}
+  const T=tokens(v);
+  if(T.length>1&&!has(qn)){h+=T.map(w=>tokBlock(w,true)).join('')}
+  else if(T.length===1||has(qn)){
+    const w=has(qn)?qn:T[0];
+    if(!(has(qn)&&qn.includes(' ')))h+=tokBlock(w,false);
+    const L=lemmasOf(w);
+    if(!L.size){const r=reverse(qn);if(r.length)h+=`<div class="sec">“${esc(v.trim())}” in translations</div>`+r.map(i=>`<div class="tok">${entryHTML(i,strip(qn))}</div>`).join('')}
+    const P=prefix(w).filter(x=>norm(x)!==w);
+    if(P.length)h+=`<div class="sec">Starting with “${esc(w)}”</div><div class="chips">${P.map(x=>`<button class="chip" data-w="${esc(x)}">${esc(x)}</button>`).join('')}</div>`;
+  }
+  out.innerHTML=h||'<p class="miss">Nothing found.</p>';
+}
+let tm,rt;
+q.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(render,90);clearTimeout(rt);rt=setTimeout(remember,1500)});
+function remember(){const w=norm(q.value);if(!w||w.length>40||tokens(w).length>2)return;const r=store.get('mam-recent',[]).filter(x=>x!==w);r.unshift(w);store.set('mam-recent',r.slice(0,12))}
+$('#clear').onclick=()=>{q.value='';render();q.focus()};
+document.addEventListener('click',e=>{
+  const c=e.target.closest('[data-w]');if(c){q.value=c.dataset.w;render();remember();window.scrollTo({top:0});return}
+  const s=e.target.closest('[data-say]');if(s&&canSpeak){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s.dataset.say);u.lang='fr-FR';speechSynthesis.speak(u)}catch(err){}}
+});
+function setLang(){const en=store.get('mam-en',true),cs=store.get('mam-cs',true);$('#tEn').setAttribute('aria-pressed',en);$('#tCs').setAttribute('aria-pressed',cs);document.body.classList.toggle('noen',!en);document.body.classList.toggle('nocs',!cs)}
+$('#tEn').onclick=()=>{const en=!store.get('mam-en',true);if(!en&&!store.get('mam-cs',true))store.set('mam-cs',true);store.set('mam-en',en);setLang()};
+$('#tCs').onclick=()=>{const cs=!store.get('mam-cs',true);if(!cs&&!store.get('mam-en',true))store.set('mam-en',true);store.set('mam-cs',cs);setLang()};
+setLang();
+
+(async()=>{
+  try{
+    const res=await fetch('dict.json');
+    const reader=res.body.getReader();const chunks=[];let got=0;
+    for(;;){const {done,value}=await reader.read();if(done)break;chunks.push(value);got+=value.length;statusEl.textContent=`Loading dictionary… ${Math.round(got/1024)} KB`}
+    const txt=new TextDecoder().decode(await new Blob(chunks).arrayBuffer());
+    D=JSON.parse(txt);index();buildIrr();
+    statusEl.textContent=`French → English · Czech — ${D.length.toLocaleString('en')} entries`;
+    $('#foot').textContent='Dictionary written for this app; glosses give the most common meanings, not every sense. Pronunciation uses your device’s French voice.';
+    q.disabled=false;render();q.focus();
+  }catch(err){statusEl.textContent='Could not load the dictionary. Reload the page to try again.'}
+})();
+}
+</script>
+</body>
+</html>

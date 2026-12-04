@@ -1,0 +1,288 @@
+à bientôt|phr|see you soon|brzy na viděnou
+à cause de|phr|because of|kvůli
+à côté de|phr|next to|vedle
+à demain|phr|see you tomorrow|zítra na viděnou
+à droite|phr|on the right|vpravo
+à gauche|phr|on the left|vlevo
+à force de|phr|by dint of|díky neustálému
+à genoux|phr|on one's knees|na kolenou
+à haute voix|phr|aloud|nahlas
+à jamais|phr|forever|navždy
+à la fois|phr|at the same time|zároveň
+à la place de|phr|instead of|místo
+à l'aide|phr|help!|pomoc!
+à l'envers|phr|upside down, inside out|naruby
+à l'étranger|phr|abroad|v zahraničí
+à l'heure|phr|on time|včas
+à l'intérieur|phr|inside|uvnitř
+à l'extérieur|phr|outside|venku
+à mi-voix|phr|in a low voice|polohlasně
+à moitié|phr|half|napůl
+à nouveau|phr|again|znovu
+à peine|phr|hardly, barely|sotva
+à peu près|phr|about, roughly|přibližně
+à pied|phr|on foot|pěšky
+à plat ventre|phr|flat on one's face|na břiše
+à présent|phr|now|nyní
+à propos|phr|by the way|mimochodem
+à quoi bon|phr|what's the use|k čemu
+à reculons|phr|backwards|pozpátku
+à son tour|phr|in turn|na oplátku
+à suivre|phr|to be continued|pokračování příště
+à temps|phr|in time|včas
+à toute allure|phr|at full speed|plnou rychlostí
+à tout prix|phr|at all costs|za každou cenu
+à travers|phr|through|skrz
+à vrai dire|phr|to tell the truth|popravdě řečeno
+afin de|phr|in order to|aby
+ainsi que|phr|as well as|stejně jako
+alors que|phr|while, whereas|zatímco
+après tout|phr|after all|koneckonců
+au bord de|phr|on the edge of|na okraji
+au bout de|phr|at the end of; after|na konci; po
+au contraire|phr|on the contrary|naopak
+au fait|phr|by the way|mimochodem
+au fond|phr|basically; at the bottom|v podstatě; vzadu
+au lieu de|phr|instead of|místo
+au loin|phr|in the distance|v dálce
+au milieu de|phr|in the middle of|uprostřed
+au moins|phr|at least|alespoň
+au moment où|phr|just as|ve chvíli, kdy
+au revoir|phr|goodbye|na shledanou
+au secours|phr|help!|pomoc!
+au sujet de|phr|about|ohledně
+au-delà|phr|beyond|za, dál
+aussi bien que|phr|as well as|stejně jako
+avant de|phr|before|předtím než
+avoir besoin de|phr|to need|potřebovat
+avoir chaud|phr|to be hot|být horko
+avoir du mal à|phr|to have trouble|mít potíže
+avoir faim|phr|to be hungry|mít hlad
+avoir froid|phr|to be cold|být zima
+avoir hâte|phr|to look forward, to be eager|těšit se
+avoir honte|phr|to be ashamed|stydět se
+avoir l'air|phr|to look, to seem|vypadat
+avoir l'habitude|phr|to be used to|být zvyklý
+avoir lieu|phr|to take place|konat se
+avoir mal|phr|to hurt|bolet
+avoir pitié|phr|to take pity|slitovat se
+avoir soif|phr|to be thirsty|mít žízeň
+avoir sommeil|phr|to be sleepy|být ospalý
+bien entendu|phr|of course|samozřejmě
+bien sûr|phr|of course|samozřejmě
+bon appétit|phr|enjoy your meal|dobrou chuť
+bon courage|phr|good luck, hang in there|hodně sil
+bonne chance|phr|good luck|hodně štěstí
+c'est-à-dire|phr|that is to say|to jest
+ça fait|phr|that makes; it's been|to dělá; už je to
+ça va|phr|OK; how are you?|jde to; jak se máš?
+ça y est|phr|that's it, done|a je to
+coup de foudre|phr|love at first sight|láska na první pohled
+coup de pied|phr|kick|kopanec
+coup de poing|phr|punch|rána pěstí
+coup de téléphone|phr|phone call|telefonát
+d'ailleurs|phr|besides|ostatně
+d'autant plus|phr|all the more|tím spíše
+d'habitude|phr|usually|obvykle
+d'un air|phr|with a look of|s výrazem
+d'un coup|phr|all at once|najednou
+d'un seul coup|phr|in one go|jedním rázem
+de bonne heure|phr|early|brzy
+de nouveau|phr|again|znovu
+de plus|phr|moreover|navíc
+de plus en plus|phr|more and more|stále více
+de moins en moins|phr|less and less|stále méně
+de temps en temps|phr|from time to time|čas od času
+de toute façon|phr|anyway|stejně, tak či tak
+de toutes ses forces|phr|with all one's might|ze všech sil
+du coup|phr|so, as a result|takže
+du moins|phr|at least|aspoň
+du tout|phr|at all (pas du tout: not at all)|vůbec
+en arrière|phr|backwards|dozadu
+en avant|phr|forward|dopředu
+en bas|phr|downstairs, below|dole
+en ce moment|phr|at the moment|právě teď
+en colère|phr|angry|rozzlobený
+en effet|phr|indeed|skutečně
+en face|phr|opposite|naproti
+en fait|phr|in fact|vlastně
+en haut|phr|upstairs, above|nahoře
+en même temps|phr|at the same time|zároveň
+en outre|phr|furthermore|kromě toho
+en plein|phr|right in the middle of|uprostřed
+en principe|phr|in principle|v zásadě
+en réalité|phr|in reality|ve skutečnosti
+en retard|phr|late|pozdě
+en revanche|phr|on the other hand|naproti tomu
+en silence|phr|in silence|mlčky
+en somme|phr|in short|zkrátka
+en tout cas|phr|in any case|v každém případě
+en train de|phr|in the middle of (doing)|právě (dělat)
+en vain|phr|in vain|marně
+en vérité|phr|truly|vpravdě
+entre-temps|phr|meanwhile|mezitím
+est-ce que|phr|(question marker)|(tázací částice)
+être en train de|phr|to be (doing)|právě dělat
+être sur le point de|phr|to be about to|chystat se
+faire attention|phr|to pay attention|dávat pozor
+faire confiance|phr|to trust|důvěřovat
+faire exprès|phr|to do on purpose|dělat schválně
+faire face|phr|to face|čelit
+faire la queue|phr|to queue|stát frontu
+faire mal|phr|to hurt|ublížit, bolet
+faire partie de|phr|to be part of|patřit k
+faire peur|phr|to frighten|vyděsit
+faire semblant|phr|to pretend|předstírat
+faire signe|phr|to beckon, to signal|pokynout
+faire un tour|phr|to go for a walk|projít se
+il faut|phr|it is necessary; one must|je třeba, musí se
+il paraît que|phr|it seems that|prý
+il y a|phr|there is/are; ago|je, jsou; před
+il était une fois|phr|once upon a time|bylo nebylo
+jusqu'à ce que|phr|until|dokud ne
+le long de|phr|along|podél
+loin de|phr|far from|daleko od
+mettre au point|phr|to perfect|doladit
+n'importe quoi|phr|anything; nonsense|cokoli; nesmysl
+n'importe qui|phr|anybody|kdokoli
+n'importe où|phr|anywhere|kdekoli
+ne... que|phr|only|jen
+non plus|phr|neither|také ne
+nulle part|phr|nowhere|nikde
+par contre|phr|on the other hand|naproti tomu
+par cœur|phr|by heart|nazpaměť
+par exemple|phr|for example|například
+par hasard|phr|by chance|náhodou
+par ici|phr|this way|tudy
+par là|phr|that way|tamtudy
+par terre|phr|on the ground|na zemi
+pas du tout|phr|not at all|vůbec ne
+pas encore|phr|not yet|ještě ne
+pas mal de|phr|quite a lot of|docela dost
+peu à peu|phr|little by little|pomalu
+peu importe|phr|never mind, no matter|nezáleží na tom
+plus ou moins|phr|more or less|víceméně
+plus tard|phr|later|později
+pour que|phr|so that|aby
+prendre garde|phr|to beware|dát si pozor
+quand même|phr|all the same, still|stejně, přesto
+quant à|phr|as for|co se týče
+qu'est-ce que|phr|what|co
+qu'est-ce qui|phr|what (subject)|co
+quelle horreur|phr|how awful|to je hrůza
+quoi qu'il en soit|phr|be that as it may|ať je to jak chce
+sans doute|phr|probably|asi
+sur-le-champ|phr|at once|okamžitě
+tant mieux|phr|so much the better|tím lépe
+tant que|phr|as long as|dokud
+tout à fait|phr|quite, absolutely|zcela
+tout à l'heure|phr|a moment ago; shortly|před chvílí; za chvíli
+tout au long de|phr|throughout|po celou dobu
+tout de même|phr|all the same|přesto
+tout droit|phr|straight ahead|rovně
+tout le temps|phr|all the time|pořád
+y compris|phr|including|včetně
+coup d'œil|phr|glance|letmý pohled
+jeter un coup d'œil|phr|to glance|letmo pohlédnout
+hausser les épaules|phr|to shrug|pokrčit rameny
+hocher la tête|phr|to nod|kývnout
+secouer la tête|phr|to shake one's head|zavrtět hlavou
+froncer les sourcils|phr|to frown|svraštit obočí
+lever les yeux|phr|to look up|vzhlédnout
+baisser les yeux|phr|to look down|sklopit oči
+lever les yeux au ciel|phr|to roll one's eyes|obrátit oči v sloup
+se mordre la lèvre|phr|to bite one's lip|kousnout se do rtu
+retenir son souffle|phr|to hold one's breath|zadržet dech
+reprendre son souffle|phr|to catch one's breath|popadnout dech
+pousser un soupir|phr|to heave a sigh|povzdechnout si
+éclater de rire|phr|to burst out laughing|vybuchnout smíchy
+fondre en larmes|phr|to burst into tears|propuknout v pláč
+avoir les larmes aux yeux|phr|to have tears in one's eyes|mít slzy v očích
+rougir jusqu'aux oreilles|phr|to blush to the ears|zčervenat až po uši
+prendre la parole|phr|to speak up|ujmout se slova
+couper la parole|phr|to interrupt|skočit do řeči
+tenir parole|phr|to keep one's word|dodržet slovo
+perdre la tête|phr|to lose one's head|přijít o rozum
+se casser la tête|phr|to rack one's brains|lámat si hlavu
+avoir de la chance|phr|to be lucky|mít štěstí
+avoir raison|phr|to be right|mít pravdu
+avoir tort|phr|to be wrong|nemít pravdu
+mettre en colère|phr|to anger|rozzlobit
+se mettre en route|phr|to set off|vydat se na cestu
+se mettre à table|phr|to sit down to eat|sednout ke stolu
+prendre la fuite|phr|to flee|dát se na útěk
+prendre feu|phr|to catch fire|vzplanout
+mettre le feu|phr|to set fire|zapálit
+donner un coup|phr|to hit|udeřit
+tourner le dos|phr|to turn one's back|otočit se zády
+tendre la main|phr|to hold out one's hand|podat ruku
+serrer la main|phr|to shake hands|potřást rukou
+faire la grimace|phr|to make a face|zašklebit se
+faire de son mieux|phr|to do one's best|udělat maximum
+ne pas en revenir|phr|to be amazed|nemoci tomu uvěřit
+en avoir assez|phr|to be fed up|mít toho dost
+en avoir marre|phr|to be fed up|mít toho po krk
+s'en ficher|phr|not to care|kašlat na to
+s'en sortir|phr|to manage, to get out of|vyváznout, poradit si
+s'en vouloir|phr|to blame oneself|vyčítat si
+il vaut mieux|phr|it is better|je lepší
+il s'agit de|phr|it is about|jde o
+il reste|phr|there remains|zbývá
+il se peut que|phr|it may be that|je možné, že
+il est temps|phr|it's time|je čas
+quelle chance|phr|what luck|to je štěstí
+tant pis|phr|too bad|smůla
+ça ne fait rien|phr|it doesn't matter|nevadí
+pas question|phr|no way|ani nápad
+bien des|phr|many|mnoho
+la plupart|phr|most|většina
+plupart|f|la plupart: most|většina
+d'accord|phr|OK|dobře
+en effet|phr|indeed|skutečně
+c'est pourquoi|phr|that's why|proto
+ce n'est pas la peine|phr|it's not worth it|nemá cenu
+à bout de souffle|phr|out of breath|bez dechu
+à l'abri|phr|sheltered|v bezpečí
+à l'aube|phr|at dawn|za úsvitu
+à l'aise|phr|at ease|v pohodě
+à la hâte|phr|hastily|ve spěchu
+à la lueur de|phr|by the light of|ve světle
+à la rigueur|phr|if need be|v nejhorším
+à mesure que|phr|as|jak
+à perte de vue|phr|as far as the eye can see|kam oko dohlédne
+à pas de loup|phr|stealthily|kradmo
+à tue-tête|phr|at the top of one's voice|z plných plic
+à voix basse|phr|in a low voice|potichu
+au cas où|phr|in case|pro případ
+au fur et à mesure|phr|as one goes along|postupně
+au juste|phr|exactly|vlastně, přesně
+au pied de|phr|at the foot of|u paty
+au ralenti|phr|in slow motion|zpomaleně
+aux aguets|phr|on the lookout|ve střehu
+bouche bée|phr|open-mouthed|s otevřenou pusou
+coûte que coûte|phr|at all costs|za každou cenu
+de justesse|phr|narrowly|o fous
+de long en large|phr|up and down|sem a tam
+de près|phr|closely|zblízka
+de travers|phr|askew, wrong|nakřivo, špatně
+d'un bond|phr|in one leap|jedním skokem
+du bout des doigts|phr|with fingertips|konečky prstů
+en catimini|phr|on the sly|potají
+en cachette|phr|secretly|potají
+en douce|phr|on the quiet|potají
+en vue de|phr|with a view to|s cílem
+face à|phr|faced with|tváří v tvář
+hors de question|phr|out of the question|vyloučeno
+mot à mot|phr|word for word|slovo od slova
+nez à nez|phr|face to face|tváří v tvář
+petit à petit|phr|little by little|pomalu
+sain et sauf|phr|safe and sound|živý a zdravý
+sur la pointe des pieds|phr|on tiptoe|po špičkách
+tête baissée|phr|headlong|bezhlavě
+tôt ou tard|phr|sooner or later|dřív nebo později
+tout bas|phr|very quietly|tichounce
+tout haut|phr|out loud|nahlas
+tour à tour|phr|in turn|střídavě
+un à un|phr|one by one|jeden po druhém
+vis-à-vis|phr|opposite; towards|naproti; vůči
+volte-face|phr|about-turn|obrat
