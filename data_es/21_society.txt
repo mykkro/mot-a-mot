@@ -1,0 +1,185 @@
+abonado|m|subscriber|předplatitel
+acción|f|share; action|akcie; čin
+accionista|mf|shareholder|akcionář
+acreedor|m|creditor|věřitel
+activista|mf|activist|aktivista
+afiliado|m|member|člen
+agente inmobiliario|m|estate agent|realitní makléř
+ahorros|mpl|savings|úspory
+alcaldesa|f|mayor (f.)|starostka
+alquiler de coches|m|car hire|autopůjčovna
+amnistía|f|amnesty|amnestie
+apartado de correos|m|PO box|poštovní přihrádka
+aparcacoches|m|parking attendant|parkovací služba
+aplicación|f|app|aplikace
+arancel|m|tariff|clo
+archivo adjunto|m|attachment|příloha
+asalariado|m|wage earner|zaměstnanec
+asesor|m|adviser|poradce
+asistente|mf|assistant|asistent
+auditoría|f|audit|audit
+autónomo|m|self-employed person|OSVČ
+aval|m|guarantee|ručení
+ayuntamiento|m|city council|městský úřad
+banda ancha|f|broadband|širokopásmové připojení
+bancarrota|f|bankruptcy|bankrot
+beneficiario|m|beneficiary|příjemce
+bolsa de valores|f|stock exchange|burza
+buscador|m|search engine|vyhledávač
+cajero automático|m|cash machine|bankomat
+campaña electoral|f|election campaign|volební kampaň
+candidatura|f|candidacy|kandidatura
+capital|m|capital (money)|kapitál
+cárcel|f|jail|vězení
+cargo|m|post; charge|funkce; obvinění
+cartera|f|portfolio; wallet|portfolio; peněženka
+catastro|m|land registry|katastr
+censo|m|census|sčítání lidu
+cibercafé|m|internet café|internetová kavárna
+ciudadanía|f|citizenship|občanství
+cliente|m|client|klient
+cobro|m|payment|inkaso
+código postal|m|postcode|PSČ
+comercio electrónico|m|e-commerce|elektronický obchod
+comisario|m|police chief|komisař
+comisión|f|commission|komise; provize
+competencia|f|competition|konkurence
+comprador|m|buyer|kupující
+concejal|m|councillor|radní
+congreso|m|parliament|kongres
+consejo de ministros|m|cabinet|vláda
+consumidor|m|consumer|spotřebitel
+contraseña|f|password|heslo
+contrato de trabajo|m|employment contract|pracovní smlouva
+contribuyente|mf|taxpayer|poplatník
+cooperativa|f|cooperative|družstvo
+correo basura|m|spam|spam
+corrupción|f|corruption|korupce
+cotización|f|contribution; price|příspěvek; kurz
+crecimiento económico|m|economic growth|hospodářský růst
+cuenta corriente|f|current account|běžný účet
+cuota|f|fee; quota|poplatek; kvóta
+currículum|m|CV|životopis
+debate|m|debate|rozprava
+delincuencia|f|crime|zločinnost
+demanda|f|demand|poptávka
+denuncia|f|report|udání
+departamento|m|department|oddělení
+depósito|m|deposit|vklad
+derechos humanos|mpl|human rights|lidská práva
+desempleo|m|unemployment|nezaměstnanost
+despido|m|dismissal|propuštění
+deuda pública|f|public debt|státní dluh
+dictamen|m|report, opinion|posudek
+dimisión|f|resignation|rezignace
+diputada|f|MP (f.)|poslankyně
+dirección de correo|f|email address|e-mailová adresa
+divisa|f|currency|deviza
+donación|f|donation|dar
+embargo|m|embargo; seizure|embargo; exekuce
+empleado|m|clerk|úředník
+empresaria|f|businesswoman|podnikatelka
+encuesta|f|poll|průzkum
+escaño|m|seat (parliament)|křeslo
+estrategia|f|strategy|strategie
+evasión fiscal|f|tax evasion|daňový únik
+exportador|m|exporter|vývozce
+extradición|f|extradition|vydání
+factura|f|bill|účet
+fianza|f|bail; deposit|kauce
+fiscal|mf|prosecutor|prokurátor
+fondos|mpl|funds|prostředky
+franquicia|f|franchise|franšíza
+fraude|m|fraud|podvod
+frontera|f|border|hranice
+funcionario|m|civil servant|úředník
+ganancias|fpl|earnings|zisky
+gerente|m|manager|manažer
+gobernante|mf|ruler|vládce
+golpe de estado|m|coup|převrat
+hacienda|f|treasury; estate|státní pokladna; statek
+hipoteca|f|mortgage|hypotéka
+huelguista|mf|striker|stávkující
+impuesto sobre la renta|m|income tax|daň z příjmu
+incentivo|m|incentive|pobídka
+indemnización|f|compensation|odškodnění
+ingresos|mpl|income|příjmy
+inmigrante ilegal|mf|illegal immigrant|nelegální přistěhovalec
+interés|m|interest|úrok
+inversor|m|investor|investor
+jornada laboral|f|working day|pracovní den
+juicio|m|trial|soud
+jurisdicción|f|jurisdiction|pravomoc
+justicia|f|justice|justice
+ley|f|act, law|zákon
+libertad de expresión|f|freedom of speech|svoboda projevu
+licencia|f|licence|licence
+líder|mf|leader|vůdce
+lista de espera|f|waiting list|pořadník
+manifestante|mf|demonstrator|demonstrant
+marketing|m|marketing|marketing
+mayoría absoluta|f|absolute majority|absolutní většina
+mercado laboral|m|job market|trh práce
+ministerio|m|ministry|ministerstvo
+monopolio|m|monopoly|monopol
+multinacional|f|multinational|nadnárodní společnost
+negociante|mf|dealer|obchodník
+nómina|f|payroll|výplatní listina
+oferta de trabajo|f|job offer|pracovní nabídka
+oficina de empleo|f|job centre|úřad práce
+opositor|m|candidate (exam); opponent|uchazeč; odpůrce
+paro|m|unemployment|nezaměstnanost
+partido político|m|political party|politická strana
+pasaporte|m|passport|cestovní pas
+patrón|m|employer|zaměstnavatel
+pensión|f|pension|důchod
+personal|m|staff|personál
+petición|f|request, petition|žádost, petice
+plantilla|f|staff; template|zaměstnanci; šablona
+plazo|m|deadline|lhůta
+pobreza|f|poverty|chudoba
+poder judicial|m|judiciary|soudní moc
+político|m|politician|politik
+préstamo|m|loan|půjčka
+presupuesto|m|budget|rozpočet
+prisión preventiva|f|custody|vazba
+proceso|m|process; trial|proces
+producto|m|product|výrobek
+propaganda|f|propaganda|propaganda
+propiedad privada|f|private property|soukromé vlastnictví
+proveedor|m|supplier|dodavatel
+publicidad|f|advertising|reklama
+recaudación|f|collection|výběr
+recibo|m|receipt|potvrzení
+red social|f|social network|sociální síť
+referéndum|m|referendum|referendum
+refugiado político|m|political refugee|politický uprchlík
+régimen|m|regime|režim
+rescate|m|bailout|záchrana
+residente|mf|resident|obyvatel
+salario mínimo|m|minimum wage|minimální mzda
+sanidad|f|health care|zdravotnictví
+seguridad social|f|social security|sociální zabezpečení
+senador|m|senator|senátor
+sentencia|f|sentence, ruling|rozsudek
+servicio militar|m|military service|vojenská služba
+sindicato|m|trade union|odborový svaz
+sociedad anónima|f|public limited company|akciová společnost
+soborno|m|bribe|úplatek
+subsidio|m|benefit|podpora
+sucursal|f|branch|filiálka
+sueldo|m|pay|plat
+tasa|f|rate; fee|míra; poplatek
+tasa de paro|f|unemployment rate|míra nezaměstnanosti
+tesorero|m|treasurer|pokladník
+testigo|m|witness|svědek
+tienda online|f|online shop|e-shop
+trámite|m|procedure|úřední postup
+transferencia|f|transfer|převod
+tribunal supremo|m|supreme court|nejvyšší soud
+usuario|m|user|uživatel
+vendedor ambulante|m|street vendor|pouliční prodavač
+ventaja|f|advantage|výhoda
+vicepresidente|m|vice-president|viceprezident
+votante|mf|voter|volič
+voto|m|vote|hlas
