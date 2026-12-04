@@ -1,0 +1,110 @@
+a lo largo de|phr|along, throughout|podél, během
+a menos que|phr|unless|pokud ne
+a partir de|phr|from (time)|od
+a punto de|phr|about to|na pokraji
+a solas|phr|alone|o samotě
+a la derecha|phr|on the right|vpravo
+a la izquierda|phr|on the left|vlevo
+a la vez|phr|at the same time|zároveň
+a pie|phr|on foot|pěšky
+a tiempo|phr|on time|včas
+al final|phr|in the end|nakonec
+al principio|phr|at first|zpočátku
+al revés|phr|the other way round|naopak, naruby
+así que|phr|so|takže
+con cuidado|phr|carefully|opatrně
+con tal de que|phr|provided that|za předpokladu, že
+dar las gracias|phr|to thank|poděkovat
+dar un paseo|phr|to go for a walk|jít na procházku
+dar miedo|phr|to scare|nahánět strach
+darse cuenta|phr|to realize|uvědomit si
+darse prisa|phr|to hurry|pospíšit si
+de acuerdo|phr|agreed, OK|souhlasím, dobře
+de pronto|phr|suddenly|najednou
+de todos modos|phr|anyway|stejně
+de verdad|phr|really|opravdu
+echar de menos|phr|to miss (someone)|stýskat se
+en cambio|phr|on the other hand|naproti tomu
+en cuanto|phr|as soon as|jakmile
+en lugar de|phr|instead of|místo
+en medio de|phr|in the middle of|uprostřed
+en serio|phr|seriously|vážně
+es decir|phr|that is to say|to jest
+estar a punto de|phr|to be about to|chystat se
+hace falta|phr|it's necessary|je potřeba
+hacer caso|phr|to pay attention|dbát
+hacer daño|phr|to hurt|ublížit
+hacer falta|phr|to be needed|být potřeba
+hacer frío|phr|to be cold (weather)|být zima
+hacer calor|phr|to be hot (weather)|být horko
+hay que|phr|one must|je třeba
+ir de compras|phr|to go shopping|jít nakupovat
+lo antes posible|phr|as soon as possible|co nejdříve
+lo que|phr|what (that which)|co
+llevar a cabo|phr|to carry out|uskutečnit
+más o menos|phr|more or less|víceméně
+ni siquiera|phr|not even|ani
+no obstante|phr|nevertheless|nicméně
+para que|phr|so that|aby
+pasarlo bien|phr|to have a good time|užít si
+perder el tiempo|phr|to waste time|ztrácet čas
+poner en marcha|phr|to start|spustit
+ponerse de pie|phr|to stand up|postavit se
+por cierto|phr|by the way|mimochodem
+por eso|phr|that's why|proto
+por ejemplo|phr|for example|například
+por lo tanto|phr|therefore|proto
+por si acaso|phr|just in case|pro jistotu
+qué tal|phr|how are you; how about|jak se máš; co třeba
+sin duda|phr|undoubtedly|nepochybně
+tener cuidado|phr|to be careful|dávat pozor
+tener en cuenta|phr|to take into account|vzít v úvahu
+tener ganas de|phr|to feel like|mít chuť
+tener hambre|phr|to be hungry|mít hlad
+tener sed|phr|to be thirsty|mít žízeň
+tener miedo|phr|to be afraid|bát se
+tener prisa|phr|to be in a hurry|spěchat
+tener razón|phr|to be right|mít pravdu
+tener sueño|phr|to be sleepy|být ospalý
+tener suerte|phr|to be lucky|mít štěstí
+tener que|phr|to have to|muset
+tener lugar|phr|to take place|konat se
+tomar el pelo|phr|to pull someone's leg|dělat si legraci
+valer la pena|phr|to be worth it|stát za to
+ya que|phr|since|protože
+¿qué pasa?|phr|what's happening?|co se děje?
+¿qué tal?|phr|how's it going?|jak to jde?
+¿cómo estás?|phr|how are you?|jak se máš?
+mucho gusto|phr|pleased to meet you|těší mě
+encantado de conocerte|phr|pleased to meet you|rád tě poznávám
+hasta luego|phr|see you later|na viděnou
+hasta mañana|phr|see you tomorrow|zítra na viděnou
+hasta pronto|phr|see you soon|brzy na viděnou
+buen provecho|phr|enjoy your meal|dobrou chuť
+buena suerte|phr|good luck|hodně štěstí
+feliz cumpleaños|phr|happy birthday|všechno nejlepší
+no pasa nada|phr|no problem, it's fine|to nic, nevadí
+me da igual|phr|I don't mind|je mi to jedno
+¡qué va!|phr|no way!|ale kdepak!
+¡ojalá!|phr|I hope so!, if only|kéž by
+ojalá|int|hopefully, if only|kéž by
+encogerse de hombros|phr|to shrug|pokrčit rameny
+fruncir el ceño|phr|to frown|svraštit čelo
+asentir con la cabeza|phr|to nod|přikývnout
+negar con la cabeza|phr|to shake one's head|zavrtět hlavou
+echarse a reír|phr|to burst out laughing|rozesmát se
+echarse a llorar|phr|to burst into tears|rozplakat se
+contener la respiración|phr|to hold one's breath|zadržet dech
+poner los ojos en blanco|phr|to roll one's eyes|obrátit oči v sloup
+a escondidas|phr|secretly|potají
+en voz baja|phr|quietly|potichu
+en voz alta|phr|aloud|nahlas
+a toda prisa|phr|in a great hurry|ve velkém spěchu
+sano y salvo|phr|safe and sound|živý a zdravý
+tarde o temprano|phr|sooner or later|dřív nebo později
+uno por uno|phr|one by one|jeden po druhém
+cara a cara|phr|face to face|tváří v tvář
+de puntillas|phr|on tiptoe|po špičkách
+de rodillas|phr|on one's knees|na kolenou
+boca abajo|phr|face down|obličejem dolů
+boca arriba|phr|face up|na zádech

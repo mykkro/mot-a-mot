@@ -1,0 +1,541 @@
+abeja|f|bee|včela
+abogado|m|lawyer|advokát
+abrazo|m|hug|objetí
+abrigo|m|coat|kabát
+accidente|m|accident|nehoda
+aceite|m|oil|olej
+acero|m|steel|ocel
+acuerdo|m|agreement|dohoda
+adolescente|mf|teenager|dospívající
+aeropuerto|m|airport|letiště
+afecto|m|affection|náklonnost
+agencia|f|agency|agentura
+agosto|m|August|srpen
+aguja|f|needle|jehla
+águila|f|eagle|orel
+ajo|m|garlic|česnek
+ala|f|wing|křídlo
+alcalde|m|mayor|starosta
+alegría|f|joy|radost
+alfombra|f|carpet|koberec
+algodón|m|cotton|bavlna
+almohada|f|pillow|polštář
+almuerzo|m|lunch|oběd
+alumno|m|pupil|žák
+amanecer|m|dawn|úsvit
+ambiente|m|atmosphere|atmosféra
+amistad|f|friendship|přátelství
+animal|m|animal|zvíře
+anillo|m|ring|prsten
+ánimo|m|spirit, mood|nálada, odvaha
+anuncio|m|advertisement|inzerát
+apartamento|m|flat|byt
+apellido|m|surname|příjmení
+araña|f|spider|pavouk
+arena|f|sand|písek
+arma|f|weapon|zbraň
+armario|m|wardrobe|skříň
+arroz|m|rice|rýže
+arte|m|art|umění
+artículo|m|article|článek
+asiento|m|seat|sedadlo
+asunto|m|matter|záležitost
+ataque|m|attack|útok
+atención|f|attention|pozornost
+autobús|m|bus|autobus
+autor|m|author|autor
+ave|f|bird|pták
+avión|m|plane|letadlo
+ayuda|f|help|pomoc
+azúcar|m|sugar|cukr
+baño|m|bath; bathroom|koupel; koupelna
+balcón|m|balcony|balkón
+banco|m|bank; bench|banka; lavička
+bandera|f|flag|vlajka
+barba|f|beard|vousy
+barco|m|boat, ship|loď
+barrio|m|neighbourhood|čtvrť
+base|f|base|základ
+batalla|f|battle|bitva
+bebé|m|baby|miminko
+belleza|f|beauty|krása
+beso|m|kiss|polibek
+biblioteca|f|library|knihovna
+bicicleta|f|bicycle|kolo
+billete|m|ticket; banknote|lístek; bankovka
+boda|f|wedding|svatba
+bolsa|f|bag|taška
+bolsillo|m|pocket|kapsa
+bolso|m|handbag|kabelka
+bomba|f|bomb|bomba
+bombero|m|firefighter|hasič
+borde|m|edge|okraj
+bota|f|boot|bota
+botella|f|bottle|láhev
+botón|m|button|knoflík
+brazo|m|arm|paže
+broma|f|joke|vtip
+bruja|f|witch|čarodějnice
+brujo|m|wizard, sorcerer|čaroděj
+bruma|f|mist|opar
+burro|m|donkey|osel
+caballo|m|horse|kůň
+cabello|m|hair|vlasy
+cabo|m|end; cape|konec; mys
+cadena|f|chain|řetěz
+café|m|coffee; café|káva; kavárna
+caja|f|box; till|krabice; pokladna
+calidad|f|quality|kvalita
+calle|f|street|ulice
+calor|m|heat|teplo, horko
+cama|f|bed|postel
+cámara|f|camera; chamber|fotoaparát; komora
+camarero|m|waiter|číšník
+cambio|m|change|změna
+camino|m|road, path|cesta
+camión|m|lorry|nákladní auto
+camisa|f|shirt|košile
+campo|m|field; countryside|pole; venkov
+canción|f|song|píseň
+cantidad|f|quantity|množství
+capa|f|cloak; layer|plášť; vrstva
+capital|f|capital (city)|hlavní město
+capitán|m|captain|kapitán
+capítulo|m|chapter|kapitola
+cara|f|face|tvář
+carácter|m|character|povaha
+cárcel|f|prison|vězení
+carne|f|meat|maso
+carrera|f|race; career; degree|závod; kariéra; studium
+carretera|f|road|silnice
+carro|m|cart; car (Am.)|vůz; auto
+casa|f|house|dům
+castillo|m|castle|hrad, zámek
+causa|f|cause|příčina
+centro|m|centre|střed, centrum
+cerdo|m|pig; pork|prase; vepřové
+cerebro|m|brain|mozek
+cerveza|f|beer|pivo
+chaqueta|f|jacket|bunda, sako
+chiste|m|joke|vtip
+chocolate|m|chocolate|čokoláda
+ciencia|f|science|věda
+cine|m|cinema|kino
+cinturón|m|belt|pásek
+cita|f|appointment, date|schůzka
+clase|f|class|třída, hodina
+clave|f|key, code|klíč, kód
+cliente|mf|customer|zákazník
+clima|m|climate|podnebí
+coche|m|car|auto
+cocinero|m|cook|kuchař
+colegio|m|school|škola
+color|m|colour|barva
+comida|f|food; meal|jídlo
+comienzo|m|beginning|začátek
+compañero|m|companion, colleague|společník, kolega
+compañía|f|company|společnost
+compra|f|purchase, shopping|nákup
+conciencia|f|conscience; awareness|svědomí; vědomí
+conejo|m|rabbit|králík
+confianza|f|trust|důvěra
+conocimiento|m|knowledge|znalost
+consejo|m|advice; council|rada
+contrario|m|opposite|opak
+copa|f|glass (wine); cup|sklenka; pohár
+corona|f|crown|koruna
+correo|m|mail|pošta
+cortina|f|curtain|záclona
+costumbre|f|custom, habit|zvyk
+crimen|m|crime|zločin
+cristal|m|glass, crystal|sklo, křišťál
+cuaderno|m|notebook|sešit
+cuadro|m|picture, painting|obraz
+cuchara|f|spoon|lžíce
+cuchillo|m|knife|nůž
+cuello|m|neck; collar|krk; límec
+cuenta|f|bill; account|účet
+cuento|m|story, tale|pohádka, povídka
+cuerda|f|rope|provaz
+cueva|f|cave|jeskyně
+cuidado|m|care; ¡cuidado!: careful!|péče; pozor!
+culpa|f|fault, blame|vina
+cultura|f|culture|kultura
+cumpleaños|m|birthday|narozeniny
+curso|m|course; school year|kurz; školní rok
+danza|f|dance|tanec
+daño|m|damage, harm|škoda, újma
+dato|m|piece of information|údaj
+deber|m|duty; homework|povinnost; úkol
+decisión|f|decision|rozhodnutí
+dedo|m|finger|prst
+demonio|m|demon|démon
+deporte|m|sport|sport
+derecho|m|right; law|právo
+desayuno|m|breakfast|snídaně
+deseo|m|wish, desire|přání, touha
+despacho|m|office|kancelář
+destino|m|destiny; destination|osud; cíl
+detalle|m|detail|detail
+deuda|f|debt|dluh
+diablo|m|devil|ďábel
+diente|m|tooth|zub
+dios|m|god|bůh
+dirección|f|direction; address|směr; adresa
+director|m|director, head teacher|ředitel
+disco|m|record, disc|deska, disk
+discurso|m|speech|projev
+dolor|m|pain|bolest
+dragón|m|dragon|drak
+ducha|f|shower|sprcha
+dueño|m|owner|majitel
+duda|f|doubt|pochybnost
+edad|f|age|věk
+edificio|m|building|budova
+ejemplo|m|example|příklad
+ejército|m|army|armáda
+elección|f|election; choice|volby; volba
+empleo|m|job|zaměstnání
+empresa|f|company|firma
+enemigo|m|enemy|nepřítel
+energía|f|energy|energie
+enfermedad|f|illness|nemoc
+enfermera|f|nurse|zdravotní sestra
+entrada|f|entrance; ticket|vchod; vstupenka
+época|f|era, time|doba, období
+equipo|m|team; equipment|tým; vybavení
+error|m|mistake|chyba
+escalera|f|stairs; ladder|schodiště; žebřík
+escena|f|scene|scéna
+escoba|f|broom|koště
+escritorio|m|desk|psací stůl
+espacio|m|space|prostor
+espada|f|sword|meč
+espalda|f|back|záda
+espejo|m|mirror|zrcadlo
+esperanza|f|hope|naděje
+espíritu|m|spirit|duch
+esquina|f|corner|roh
+estación|f|station; season|stanice; roční období
+estado|m|state|stát, stav
+estómago|m|stomach|žaludek
+estudiante|mf|student|student
+éxito|m|success|úspěch
+experiencia|f|experience|zkušenost
+explicación|f|explanation|vysvětlení
+falda|f|skirt|sukně
+fantasma|m|ghost|duch
+favor|m|favour|laskavost
+fiebre|f|fever|horečka
+fiesta|f|party, holiday|oslava, svátek
+fila|f|row, queue|řada, fronta
+fin|m|end|konec
+final|m|end, final|konec, finále
+flecha|f|arrow|šíp
+fondo|m|bottom, back|dno, pozadí
+foto|f|photo|fotka
+frase|f|sentence, phrase|věta
+frente|f|forehead; front (m.)|čelo; fronta
+fresa|f|strawberry|jahoda
+frontera|f|border|hranice
+fruta|f|fruit|ovoce
+fuente|f|fountain; source|fontána; zdroj
+fuerza|f|strength, force|síla
+futuro|m|future|budoucnost
+gafas|fpl|glasses|brýle
+gallina|f|hen|slepice
+gana|f|desire; tener ganas: to feel like|chuť
+garganta|f|throat|hrdlo
+gato|m|cat|kočka
+gesto|m|gesture|gesto
+gigante|m|giant|obr
+gobierno|m|government|vláda
+golpe|m|blow, knock|rána, úder
+gorra|f|cap|čepice
+gota|f|drop|kapka
+grito|m|shout|výkřik
+guante|m|glove|rukavice
+guardia|mf|guard|stráž
+guerra|f|war|válka
+guitarra|f|guitar|kytara
+gusto|m|taste; pleasure|chuť; potěšení
+habitante|mf|inhabitant|obyvatel
+hambre|f|hunger|hlad
+hechizo|m|spell|kouzlo
+herida|f|wound|zranění
+hermano|m|brother|bratr
+hielo|m|ice|led
+hierba|f|grass; herb|tráva; bylina
+hierro|m|iron|železo
+hoja|f|leaf; sheet|list
+hombro|m|shoulder|rameno
+honor|m|honour|čest
+hospital|m|hospital|nemocnice
+hotel|m|hotel|hotel
+hueso|m|bone|kost
+huevo|m|egg|vejce
+humo|m|smoke|kouř
+iglesia|f|church|kostel
+imagen|f|image|obraz
+impresión|f|impression|dojem
+interés|m|interest|zájem
+invierno|m|winter|zima
+isla|f|island|ostrov
+jabón|m|soap|mýdlo
+jardín|m|garden|zahrada
+jefe|m|boss|šéf
+juego|m|game|hra
+juez|m|judge|soudce
+jugador|m|player|hráč
+juguete|m|toy|hračka
+labio|m|lip|ret
+lado|m|side|strana
+ladrón|m|thief|zloděj
+lago|m|lake|jezero
+lágrima|f|tear|slza
+lámpara|f|lamp|lampa
+lana|f|wool|vlna
+lápiz|m|pencil|tužka
+leche|f|milk|mléko
+lección|f|lesson|lekce
+lechuza|f|owl (barn owl)|sova
+lector|m|reader|čtenář
+lectura|f|reading|čtení
+leña|f|firewood|dříví
+león|m|lion|lev
+letra|f|letter (of alphabet); lyrics|písmeno; text
+ley|f|law|zákon
+leyenda|f|legend|legenda
+libertad|f|freedom|svoboda
+límite|m|limit|hranice
+limón|m|lemon|citron
+línea|f|line|čára, linka
+lista|f|list|seznam
+llama|f|flame|plamen
+llave|f|key|klíč
+lluvia|f|rain|déšť
+lobo|m|wolf|vlk
+loco|m|madman; crazy (adj.)|blázen; šílený
+lucha|f|fight|boj
+madera|f|wood|dřevo
+maestro|m|teacher; master|učitel; mistr
+magia|f|magic|magie, kouzla
+mago|m|wizard, magician|kouzelník
+maleta|f|suitcase|kufr
+manzana|f|apple; block|jablko; blok
+mapa|m|map|mapa
+máquina|f|machine|stroj
+marca|f|mark; brand|značka
+mascota|f|pet|domácí mazlíček
+medicina|f|medicine|lék, medicína
+médico|m|doctor|lékař
+memoria|f|memory|paměť
+mensaje|m|message|zpráva
+mercado|m|market|trh
+mesa|f|table|stůl
+metal|m|metal|kov
+miedo|m|fear|strach
+miembro|m|member|člen
+mirada|f|look, gaze|pohled
+misterio|m|mystery|záhada
+moneda|f|coin; currency|mince; měna
+mono|m|monkey|opice
+monstruo|m|monster|netvor
+mosca|f|fly|moucha
+motivo|m|reason, motive|důvod
+moto|f|motorbike|motorka
+movimiento|m|movement|pohyb
+muchacho|m|boy, lad|chlapec
+muchacha|f|girl|dívka
+mueble|m|piece of furniture|nábytek
+muro|m|wall|zeď
+música|f|music|hudba
+nación|f|nation|národ
+naturaleza|f|nature|příroda
+nave|f|ship|loď
+necesidad|f|need|potřeba
+negocio|m|business|obchod
+nieve|f|snow|sníh
+nivel|m|level|úroveň
+noticia|f|news|zpráva
+nube|f|cloud|mrak
+número|m|number|číslo
+objeto|m|object|předmět
+obra|f|work|dílo
+océano|m|ocean|oceán
+oficina|f|office|kancelář
+oído|m|ear; hearing|ucho; sluch
+olor|m|smell|vůně, zápach
+opinión|f|opinion|názor
+oportunidad|f|opportunity|příležitost
+orden|m|order (arrangement); f: order (command)|pořádek; rozkaz
+oro|m|gold|zlato
+oscuridad|f|darkness|tma
+oso|m|bear|medvěd
+oveja|f|sheep|ovce
+padre|m|father|otec
+pájaro|m|bird|pták
+palacio|m|palace|palác
+pan|m|bread|chléb
+pantalla|f|screen|obrazovka
+pantalones|mpl|trousers|kalhoty
+pañuelo|m|handkerchief|kapesník
+papá|m|dad|táta
+paraguas|m|umbrella|deštník
+pared|f|wall|zeď
+pareja|f|couple; partner|pár; partner
+parque|m|park|park
+pasado|m|past|minulost
+pasillo|m|corridor|chodba
+paso|m|step|krok
+pastel|m|cake|dort
+patio|m|courtyard|dvůr
+pecho|m|chest|hruď
+pedazo|m|piece|kus
+película|f|film|film
+peligro|m|danger|nebezpečí
+pelota|f|ball|míč
+pena|f|sorrow; penalty; ¡qué pena!: what a pity|žal; trest; jaká škoda
+pensamiento|m|thought|myšlenka
+periódico|m|newspaper|noviny
+perro|m|dog|pes
+personaje|m|character|postava
+pescado|m|fish (food)|ryba
+pez|m|fish|ryba
+piedra|f|stone|kámen
+piel|f|skin|kůže
+pintura|f|painting; paint|malba; barva
+piso|m|floor; flat|patro; byt
+planta|f|plant; floor|rostlina; patro
+plato|m|plate; dish|talíř; jídlo
+playa|f|beach|pláž
+plaza|f|square|náměstí
+pluma|f|feather; pen|pero
+población|f|population|obyvatelstvo
+poder|m|power|moc
+poema|m|poem|báseň
+policía|f|police; m: police officer|policie; policista
+política|f|politics|politika
+pollo|m|chicken|kuře
+polvo|m|dust|prach
+postre|m|dessert|dezert
+precio|m|price|cena
+premio|m|prize|cena
+presente|m|present|přítomnost
+presidente|m|president|prezident
+primo|m|cousin|bratranec
+prisa|f|hurry|spěch
+prisión|f|prison|vězení
+profesor|m|teacher|učitel
+programa|m|programme|program
+promesa|f|promise|slib
+prueba|f|test; proof|zkouška; důkaz
+puente|m|bridge|most
+puerto|m|port|přístav
+punto|m|point; dot|bod; tečka
+queso|m|cheese|sýr
+rabia|f|rage|vztek
+radio|f|radio|rádio
+rama|f|branch|větev
+rata|f|rat|krysa
+rato|m|while|chvíle
+ratón|m|mouse|myš
+rayo|m|ray; lightning|paprsek; blesk
+recuerdo|m|memory; souvenir|vzpomínka; suvenýr
+red|f|net; network|síť
+regalo|m|gift|dárek
+regla|f|rule; ruler|pravidlo; pravítko
+reino|m|kingdom|království
+reloj|m|clock, watch|hodiny, hodinky
+resto|m|rest|zbytek
+resultado|m|result|výsledek
+reunión|f|meeting|schůze
+revista|f|magazine|časopis
+riesgo|m|risk|riziko
+risa|f|laughter|smích
+roca|f|rock|skála
+rodilla|f|knee|koleno
+ropa|f|clothes|oblečení
+rueda|f|wheel|kolo
+ruido|m|noise|hluk
+sabor|m|taste, flavour|chuť
+sal|f|salt|sůl
+sala|f|room, hall|sál, místnost
+salida|f|exit|východ
+salud|f|health|zdraví
+sangre|f|blood|krev
+secreto|m|secret|tajemství
+sed|f|thirst|žízeň
+seda|f|silk|hedvábí
+señal|f|sign, signal|znamení, signál
+sentido|m|sense, meaning|smysl, význam
+sentimiento|m|feeling|cit
+serpiente|f|snake|had
+servicio|m|service; toilet|služba; záchod
+siglo|m|century|století
+silencio|m|silence|ticho
+sistema|m|system|systém
+situación|f|situation|situace
+sobre|m|envelope|obálka
+sociedad|f|society|společnost
+soldado|m|soldier|voják
+sombrero|m|hat|klobouk
+sonido|m|sound|zvuk
+sonrisa|f|smile|úsměv
+sopa|f|soup|polévka
+sorpresa|f|surprise|překvapení
+sótano|m|basement|sklep
+sueldo|m|salary|plat
+suelo|m|floor, ground|podlaha, zem
+sueño|m|dream; sleep|sen; spánek
+suerte|f|luck|štěstí
+taza|f|cup|šálek
+té|m|tea|čaj
+techo|m|ceiling; roof|strop; střecha
+teléfono|m|telephone|telefon
+televisión|f|television|televize
+tema|m|topic, theme|téma
+templo|m|temple|chrám
+tenedor|m|fork|vidlička
+tesoro|m|treasure|poklad
+tienda|f|shop; tent|obchod; stan
+tijeras|fpl|scissors|nůžky
+tinta|f|ink|inkoust
+tipo|m|type; guy|typ; chlap
+toalla|f|towel|ručník
+torre|f|tower|věž
+tormenta|f|storm|bouře
+trabajador|m|worker|pracovník
+traje|m|suit|oblek
+tren|m|train|vlak
+tristeza|f|sadness|smutek
+trozo|m|piece|kousek
+tumba|f|grave|hrob
+túnica|f|robe, tunic|hábit, tunika
+universidad|f|university|univerzita
+vaca|f|cow|kráva
+vacaciones|fpl|holidays|prázdniny, dovolená
+valor|m|value; courage|hodnota; odvaha
+varita|f|wand|hůlka
+vaso|m|glass|sklenice
+vecino|m|neighbour|soused
+vela|f|candle; sail|svíčka; plachta
+velocidad|f|speed|rychlost
+vena|f|vein|žíla
+venganza|f|revenge|pomsta
+viaje|m|trip, journey|cesta
+víctima|f|victim|oběť
+victoria|f|victory|vítězství
+vidrio|m|glass|sklo
+viento|m|wind|vítr
+vientre|m|belly|břicho
+vino|m|wine|víno
+visita|f|visit|návštěva
+vista|f|view; sight|výhled; zrak
+viuda|f|widow|vdova
+voluntad|f|will|vůle
+vuelo|m|flight|let
+vuelta|f|turn; return|otočka; návrat
+zapato|m|shoe|bota
+zona|f|zone|oblast
+zorro|m|fox|liška

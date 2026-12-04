@@ -7,11 +7,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: a quiet reading companion beside a French novel; fast, calm, no chrome.
+/* VOICE: a quiet reading companion beside a novel; fast, calm, no chrome.
    IDEA: a pocket bilingual dictionary page — bold headword, gender tag, two gloss lines.
    PICTURE: the search field and the live dictionary entries themselves.
-   COLOUR and TYPE: white paper, ink blue-black, French blue for EN, Czech red for CS; Literata headwords, Inter UI.
-   LAYOUT: one centred 720px column; input sticky on top; results flow below. */
+   COLOUR and TYPE: white paper, ink blue-black, blue for EN, red for CS; Literata headwords, Inter UI.
+   LAYOUT: one centred 720px column; language switch and input sticky on top; results flow below. */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#10131a);--ink:light-dark(#141824,#e9ecf3);--mute:light-dark(#5f6677,#9aa2b4);--line:light-dark(#e4e6ec,#262b38);--card:light-dark(#f6f7fa,#171b25);--blue:light-dark(#1f4fbf,#8fb0ff);--red:light-dark(#c42a36,#ff8d96);--hl:light-dark(#fff1c2,#3a3216)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -22,10 +22,14 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-u
 </head>
 <body>
 <style>
-header{padding:22px 0 6px}
+header{padding:22px 0 6px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
 h1{font:700 30px/1.05 Literata,Georgia,serif;margin:0;letter-spacing:-.01em}
 h1 span{color:var(--red)}
 .sub{color:var(--mute);font-size:14px;margin:6px 0 0}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:12px;padding:3px;background:var(--card)}
+.seg button{min-height:38px;padding:0 14px;border:0;border-radius:9px;background:transparent;color:var(--mute);font:600 14px Inter,sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line)}
 .field{display:flex;gap:8px;align-items:center}
 #q{flex:1;font:500 20px/1.3 Inter,sans-serif;padding:13px 14px;border:2px solid var(--ink);border-radius:12px;background:var(--bg);color:var(--ink);outline:none}
@@ -39,12 +43,18 @@ h1 span{color:var(--red)}
 </style>
 <div class="wrap">
 <header>
-  <h1>Mot <span>à</span> mot</h1>
-  <p class="sub" id="status">Loading dictionary…</p>
+  <div>
+    <h1>Mot <span>à</span> mot</h1>
+    <p class="sub" id="status">Loading dictionary…</p>
+  </div>
+  <div class="seg" role="group" aria-label="Dictionary language">
+    <button id="lfr" aria-pressed="true">Français</button>
+    <button id="les" aria-pressed="false">Español</button>
+  </div>
 </header>
 <div class="bar">
   <div class="field">
-    <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type a word or paste a sentence" aria-label="French word or sentence" disabled>
+    <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type a word or paste a sentence" aria-label="Word or sentence" disabled>
     <button class="btn" id="clear" aria-label="Clear">✕</button>
   </div>
   <div class="langs">Show:
@@ -79,7 +89,7 @@ mark{background:var(--hl);color:inherit;border-radius:3px}
 .foot{color:var(--mute);font-size:13px;margin-top:28px}
 </style>
 <main id="out" aria-live="polite"></main>
-<p class="foot" id="foot"></p>
+<p class="foot">Dictionaries written for this app; glosses give the most common meanings, not every sense. Pronunciation uses your device’s voice for the language.</p>
 </div>
 
 <script>
@@ -90,24 +100,27 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const strip=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/œ/g,'oe').replace(/æ/g,'ae');
 const norm=s=>s.toLowerCase().replace(/[’‘`´]/g,"'").trim();
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-
-let D=[],exact=new Map(),loose=new Map(),keys=[],irr=new Map();
 const POS={m:'masc.',f:'fem.',mf:'m./f.',mpl:'m. pl.',fpl:'f. pl.',v:'verb',adj:'adj.',adv:'adv.',prep:'prep.',conj:'conj.',pron:'pron.',det:'det.',num:'num.',int:'interj.',hp:'Harry Potter',phr:'phrase'};
+function add(map,k,v){let a=map.get(k);if(!a)map.set(k,a=[]);if(!a.includes(v))a.push(v)}
 
-function add(map,k,i){let a=map.get(k);if(!a)map.set(k,a=[]);if(!a.includes(i))a.push(i)}
-function index(){
-  D.forEach((e,i)=>{
-    const h=norm(e[0]);
-    add(exact,h,i);
-    const bare=h.replace(/^(se |s')/,'');
-    if(bare!==h&&e[1]==='v')add(exact,bare,i);
-    add(loose,strip(h),i);if(bare!==h)add(loose,strip(bare),i);
+/* ================= shared dictionary state, one per language ================= */
+function makeDict(entries,reflexive){
+  const d={D:entries,exact:new Map(),loose:new Map(),keys:[],irr:new Map()};
+  entries.forEach((e,i)=>{
+    const h=norm(e[0]);add(d.exact,h,i);add(d.loose,strip(h),i);
+    if(e[1]==='v'){const b=reflexive(h);if(b!==h){add(d.exact,b,i);add(d.loose,strip(b),i)}}
   });
-  keys=[...loose.keys()].sort();
+  d.keys=[...d.loose.keys()].sort();
+  d.has=w=>d.exact.has(w);
+  d.isVerb=w=>(d.exact.get(w)||[]).some(i=>d.D[i][1]==='v');
+  d.func=w=>(d.exact.get(w)||[]).some(i=>/^(pron|det|prep|conj|num|int)$/.test(d.D[i][1]));
+  return d;
 }
 
-/* ---------- irregular verbs: suffix patterns, applied to every verb in the dictionary that ends with them ---------- */
-const IRR={
+/* ================= FRENCH ================= */
+const FR={};
+FR.reflexive=h=>h.replace(/^(se |s')/,'');
+FR.IRR={
  'être':['suis,es,est,sommes,êtes,sont','ét','ser','fut','été','sois,sois,soit,soyons,soyez,soient','étant'],
  'avoir':['ai,as,a,avons,avez,ont','av','aur','eut','eu','aie,aies,ait,ayons,ayez,aient','ayant'],
  'aller':['vais,vas,va,allons,allez,vont','all','ir','alla','allé','aill/all'],
@@ -171,99 +184,212 @@ const IRR={
  'envoyer':['envoie,envoies,envoie,envoyons,envoyez,envoient','envoy','enverr','envoya','envoyé','envoi/envoy'],
  'maudire':['maudis,maudis,maudit,maudissons,maudissez,maudissent','maudiss','maudir','maudit','maudit','maudiss'],
 };
-function circ(s){return s.replace(/([aeiouâîû])(?!.*[aeiou])/,m=>({a:'â',i:'î',u:'û',e:'ê'}[m]||m))}
-function forms(sp){
+FR.EXACT_ONLY=new Set();
+function frCirc(s){return s.replace(/([aeiouâîû])(?!.*[aeiou])/,m=>({a:'â',i:'î',u:'û',e:'ê'}[m]||m))}
+FR.forms=sp=>{
   const [pr,im,fu,ps,pp,sj,ex]=sp,f=[];
   f.push(...pr.split(','));
   ['ais','ais','ait','ions','iez','aient','ant'].forEach(e=>f.push(im+e));
   ['ai','as','a','ons','ez','ont','ais','ait','ions','iez','aient'].forEach(e=>f.push(fu+e));
   if(ps.endsWith('a')){const b=ps.slice(0,-1);['ai','as','a','âmes','âtes','èrent','asse','assent','ât'].forEach(e=>f.push(b+e))}
-  else{const b=ps.slice(0,-1);f.push(b+'s',b+'t',circ(b)+'mes',circ(b)+'tes',(ps.endsWith('int')?b.slice(0,-1)+'n':b)+'rent',b+'sse',b+'ssent',circ(b)+'t')}
+  else{const b=ps.slice(0,-1);f.push(b+'s',b+'t',frCirc(b)+'mes',frCirc(b)+'tes',(ps.endsWith('int')?b.slice(0,-1)+'n':b)+'rent',b+'sse',b+'ssent',frCirc(b)+'t')}
   f.push(pp,pp+'e',pp.endsWith('s')?pp:pp+'s',pp+'es');
   if(sj.includes(','))f.push(...sj.split(','));
   else{const [a,b=a]=sj.split('/');['e','es','ent'].forEach(e=>f.push(a+e));['ions','iez'].forEach(e=>f.push(b+e))}
   if(ex)f.push(...ex.split(','));
   return f;
-}
-function buildIrr(){
-  const sufs=Object.keys(IRR).sort((a,b)=>b.length-a.length);
-  const verbs=new Set(D.filter(e=>e[1]==='v').map(e=>norm(e[0]).replace(/^(se |s')/,'')));
-  Object.keys(IRR).forEach(v=>verbs.add(v));
-  for(const v of verbs){
-    if(v.includes(' '))continue;
-    const s=sufs.find(s=>v.endsWith(s));if(!s)continue;
-    const pre=v.slice(0,v.length-s.length);
-    for(const fm of forms(IRR[s])){const w=pre+fm;add(irr,w,v)}
-  }
-}
-
-/* ---------- regular inflection rules ---------- */
-const ER='e es ent ons ez ais ait ions iez aient ai as a âmes âtes èrent erai eras era erons erez eront erais erait erions eriez eraient asse asses ât assions assiez assent é ée és ées ant'.split(' ');
-const IR='is it issons issez issent issais issait issions issiez issaient irai iras ira irons irez iront irais irait irions iriez iraient îmes îtes irent isse isses ît issions issiez i ie ies issant'.split(' ');
-const RE='s t ons ez ent ais ait ions iez aient is it îmes îtes irent rai ras ra rons rez ront rais rait rions riez raient e es u ue us ues ant isse'.split(' ').concat(['']);
-const NOM=[[/eaux$/,'eau'],[/aux$/,'al'],[/aux$/,'ail'],[/eux$/,'eu'],[/oux$/,'ou'],[/x$/,''],[/s$/,''],[/es$/,''],[/e$/,''],[/euses?$/,'eur'],[/euses?$/,'eux'],[/trices?$/,'teur'],[/ives?$/,'if'],[/elles?$/,'el'],[/elles?$/,'eau'],[/ennes?$/,'en'],[/onnes?$/,'on'],[/ères?$/,'er'],[/ètes?$/,'et'],[/ettes?$/,'et'],[/sses?$/,'s'],[/sses?$/,'x'],[/ées?$/,'é'],[/és$/,'é'],[/ches?$/,'c'],[/ques?$/,'c'],[/gues?$/,'g'],[/olles?$/,'ou'],[/eilles?$/,'eux'],[/ces?$/,'x'],[/ignes?$/,'in'],[/ites?$/,'i'],[/illes?$/,'il']];
-const ADJX={'sèche':'sec','sèches':'sec','fraîche':'frais','fraîches':'frais','vieille':'vieux','vieilles':'vieux','vieil':'vieux','bel':'beau','nouvel':'nouveau','fol':'fou','mol':'mou','yeux':'œil','cieux':'ciel','aïeux':'aïeul','messieurs':'monsieur','mesdames':'madame','mesdemoiselles':'mademoiselle','bonshommes':'bonhomme','gentilshommes':'gentilhomme','œufs':'œuf','bœufs':'bœuf','os':'os','au':'à','aux':'à','du':'de','des':'de'};
-function stemVariants(s){
-  const v=new Set([s]);
-  v.add(s.replace(/ç$/,'c'));v.add(s.replace(/ge$/,'g'));
-  v.add(s.replace(/è([^aeiouéèê]*)$/,'e$1'));v.add(s.replace(/è([^aeiouéèê]*)$/,'é$1'));
-  v.add(s.replace(/([lt])\1$/,'$1'));v.add(s.replace(/i$/,'y'));v.add(s.replace(/ie$/,'y'));
-  return v;
-}
-function has(w){return exact.has(w)}
-function lemmasOf(w){
-  const out=new Map();const put=(l,t)=>{if(l&&has(l)&&!out.has(l))out.set(l,t)};
-  if(has(w))put(w,'');
-  if(ADJX[w])put(ADJX[w],'form');
-  const func=(exact.get(w)||[]).some(i=>/^(pron|det|prep|conj|num|int)$/.test(D[i][1]));
-  if(func)return out;
-  (irr.get(w)||[]).forEach(l=>put(l,'verb form'));
-  if(!irr.has(w)){
-  const vr=(ends,inf)=>{for(const e of ends){if(e&&!w.endsWith(e))continue;const s=w.slice(0,w.length-e.length);if(s.length<1)continue;for(const st of stemVariants(s)){const l=st+inf;if(exact.get(l)?.some(i=>D[i][1]==='v'))put(l,'verb form')}}};
-  vr(ER,'er');vr(IR,'ir');vr(RE,'re');}
-  if(!has(w))for(const [re,rep] of NOM){if(re.test(w)){const l=w.replace(re,rep);if(l.length>1)put(l,'form')}}
-  if(!out.size){const s=strip(w);(loose.get(s)||[]).forEach(i=>put(norm(D[i][0]).replace(/^(se |s')/,''),'spelling'))}
-  return out;
-}
-
-/* ---------- tokenizing ---------- */
-const ELI=/^(l|d|j|m|t|s|c|n|qu|jusqu|lorsqu|puisqu|presqu|quoiqu)'(.+)$/;
-function tokens(text){
+};
+FR.ENDS=[
+ ['er','e es ent ons ez ais ait ions iez aient ai as a âmes âtes èrent erai eras era erons erez eront erais erait erions eriez eraient asse asses ât assions assiez assent é ée és ées ant'.split(' ')],
+ ['ir','is it issons issez issent issais issait issions issiez issaient irai iras ira irons irez iront irais irait irions iriez iraient îmes îtes irent isse isses ît issions issiez i ie ies issant'.split(' ')],
+ ['re','s t ons ez ent ais ait ions iez aient is it îmes îtes irent rai ras ra rons rez ront rais rait rions riez raient e es u ue us ues ant isse'.split(' ').concat([''])]];
+FR.stems=s=>{const v=new Set([s]);v.add(s.replace(/ç$/,'c'));v.add(s.replace(/ge$/,'g'));v.add(s.replace(/è([^aeiouéèê]*)$/,'e$1'));v.add(s.replace(/è([^aeiouéèê]*)$/,'é$1'));v.add(s.replace(/([lt])\1$/,'$1'));v.add(s.replace(/i$/,'y'));v.add(s.replace(/ie$/,'y'));return v};
+FR.NOM=[[/eaux$/,'eau'],[/aux$/,'al'],[/aux$/,'ail'],[/eux$/,'eu'],[/oux$/,'ou'],[/x$/,''],[/s$/,''],[/es$/,''],[/e$/,''],[/euses?$/,'eur'],[/euses?$/,'eux'],[/trices?$/,'teur'],[/ives?$/,'if'],[/elles?$/,'el'],[/elles?$/,'eau'],[/ennes?$/,'en'],[/onnes?$/,'on'],[/ères?$/,'er'],[/ètes?$/,'et'],[/ettes?$/,'et'],[/sses?$/,'s'],[/sses?$/,'x'],[/ées?$/,'é'],[/és$/,'é'],[/ches?$/,'c'],[/ques?$/,'c'],[/gues?$/,'g'],[/olles?$/,'ou'],[/eilles?$/,'eux'],[/ces?$/,'x'],[/ignes?$/,'in'],[/ites?$/,'i'],[/illes?$/,'il']];
+FR.X={'sèche':'sec','sèches':'sec','fraîche':'frais','fraîches':'frais','vieille':'vieux','vieilles':'vieux','vieil':'vieux','bel':'beau','nouvel':'nouveau','fol':'fou','mol':'mou','yeux':'œil','cieux':'ciel','aïeux':'aïeul','messieurs':'monsieur','mesdames':'madame','mesdemoiselles':'mademoiselle','œufs':'œuf','bœufs':'bœuf'};
+FR.ELI=/^(l|d|j|m|t|s|c|n|qu|jusqu|lorsqu|puisqu|presqu|quoiqu)'(.+)$/;
+FR.tokens=(text,d)=>{
   const t=norm(text).replace(/[«»“”"()\[\]{}.,;:!?…—–]/g,' ');
-  const raw=t.match(/[\p{L}0-9]+(?:['-][\p{L}0-9]*)*/gu)||[];
-  const res=[];
+  const raw=t.match(/[\p{L}0-9]+(?:['-][\p{L}0-9]*)*/gu)||[];const res=[];
   for(let w of raw){
     w=w.replace(/^[-']+|[-']+$/g,'');if(!w)continue;
-    if(has(w)||irr.has(w)){res.push(w);continue}
-    const m=w.match(ELI);
-    if(m){res.push(m[1]+"'");w=m[2];if(has(w)||irr.has(w)){res.push(w);continue}}
+    if(d.has(w)||d.irr.has(w)){res.push(w);continue}
+    const m=w.match(FR.ELI);
+    if(m){res.push(m[1]+"'");w=m[2];if(d.has(w)||d.irr.has(w)){res.push(w);continue}}
     if(w.includes('-')){for(const p of w.split('-'))if(p&&p!=='t')res.push(p)}else res.push(w);
   }
   return res;
+};
+FR.extra=()=>{};
+
+/* ================= SPANISH ================= */
+const ES={};
+ES.reflexive=h=>h.length>4?h.replace(/se$/,''):h;
+/* [present 6 | preterite: strong stem, 'list:6 forms' or 'reg' | future stem | subjunctive: stem, 'a/b' stems or 6 forms | participle | gerund | extra forms] */
+ES.IRR={
+ 'ser':['soy,eres,es,somos,sois,son','list:fui,fuiste,fue,fuimos,fuisteis,fueron','ser','sea,seas,sea,seamos,seáis,sean','sido','siendo','era,eras,éramos,erais,eran,sé,sed'],
+ 'ir':['voy,vas,va,vamos,vais,van','list:fui,fuiste,fue,fuimos,fuisteis,fueron','ir','vaya,vayas,vaya,vayamos,vayáis,vayan','ido','yendo','iba,ibas,íbamos,ibais,iban,ve,id,idos,vete'],
+ 'estar':['estoy,estás,está,estamos,estáis,están','estuv','estar','esté,estés,esté,estemos,estéis,estén','estado','estando','estaba,estabas,estábamos,estaban'],
+ 'haber':['he,has,ha,hemos,habéis,han','hub','habr','haya,hayas,haya,hayamos,hayáis,hayan','habido','habiendo','hay,había,habías,habíamos,habían'],
+ 'tener':['tengo,tienes,tiene,tenemos,tenéis,tienen','tuv','tendr','teng','tenido','teniendo','ten'],
+ 'hacer':['hago,haces,hace,hacemos,hacéis,hacen','list:hice,hiciste,hizo,hicimos,hicisteis,hicieron','har','hag','hecho','haciendo','haz'],
+ 'decir':['digo,dices,dice,decimos,decís,dicen','dij','dir','dig','dicho','diciendo','di'],
+ 'poder':['puedo,puedes,puede,podemos,podéis,pueden','pud','podr','pued/pod','podido','pudiendo',''],
+ 'querer':['quiero,quieres,quiere,queremos,queréis,quieren','quis','querr','quier/quer','querido','queriendo',''],
+ 'saber':['sé,sabes,sabe,sabemos,sabéis,saben','sup','sabr','sep','sabido','sabiendo',''],
+ 'caber':['quepo,cabes,cabe,cabemos,cabéis,caben','cup','cabr','quep','cabido','cabiendo',''],
+ 'ver':['veo,ves,ve,vemos,veis,ven','list:vi,viste,vio,vimos,visteis,vieron','ver','ve','visto','viendo','veía,veías,veíamos,veíais,veían'],
+ 'prever':['preveo,prevés,prevé,prevemos,prevéis,prevén','list:previ,previste,previó,previmos,previsteis,previeron','prever','preve','previsto','previendo',''],
+ 'dar':['doy,das,da,damos,dais,dan','list:di,diste,dio,dimos,disteis,dieron','dar','dé,des,dé,demos,deis,den','dado','dando',''],
+ 'venir':['vengo,vienes,viene,venimos,venís,vienen','vin','vendr','veng','venido','viniendo','ven'],
+ 'poner':['pongo,pones,pone,ponemos,ponéis,ponen','pus','pondr','pong','puesto','poniendo','pon'],
+ 'salir':['salgo,sales,sale,salimos,salís,salen','reg','saldr','salg','salido','saliendo','sal'],
+ 'valer':['valgo,vales,vale,valemos,valéis,valen','reg','valdr','valg','valido','valiendo',''],
+ 'traer':['traigo,traes,trae,traemos,traéis,traen','traj','traer','traig','traído','trayendo',''],
+ 'caer':['caigo,caes,cae,caemos,caéis,caen','list:caí,caíste,cayó,caímos,caísteis,cayeron','caer','caig','caído','cayendo',''],
+ 'oír':['oigo,oyes,oye,oímos,oís,oyen','list:oí,oíste,oyó,oímos,oísteis,oyeron','oir','oig','oído','oyendo','oía,oías,oíamos,oían'],
+ 'reír':['río,ríes,ríe,reímos,reís,ríen','list:reí,reíste,rió,reímos,reísteis,rieron','reir','rí','reído','riendo','rio,reía,reías,reían,frito'],
+ 'andar':['ando,andas,anda,andamos,andáis,andan','anduv','andar','ande,andes,ande,andemos,andéis,anden','andado','andando',''],
+ 'ducir':['duzco,duces,duce,ducimos,ducís,ducen','duj','ducir','duzc','ducido','duciendo',''],
+ 'uir':['uyo,uyes,uye,uimos,uís,uyen','list:uí,uiste,uyó,uimos,uisteis,uyeron','uir','uy','uido','uyendo',''],
+ 'seguir':['sigo,sigues,sigue,seguimos,seguís,siguen','list:seguí,seguiste,siguió,seguimos,seguisteis,siguieron','seguir','sig','seguido','siguiendo',''],
+ 'nguir':['ngo,ngues,ngue,nguimos,nguís,nguen','reg','nguir','ng','nguido','nguiendo',''],
+ 'morir':['muero,mueres,muere,morimos,morís,mueren','list:morí,moriste,murió,morimos,moristeis,murieron','morir','muer/mur','muerto','muriendo',''],
+ 'dormir':['duermo,duermes,duerme,dormimos,dormís,duermen','list:dormí,dormiste,durmió,dormimos,dormisteis,durmieron','dormir','duerm/durm','dormido','durmiendo',''],
+ 'leer':['leo,lees,lee,leemos,leéis,leen','list:leí,leíste,leyó,leímos,leísteis,leyeron','leer','le','leído','leyendo',''],
+ 'creer':['creo,crees,cree,creemos,creéis,creen','list:creí,creíste,creyó,creímos,creísteis,creyeron','creer','cre','creído','creyendo',''],
+ 'volver':['vuelvo,vuelves,vuelve,volvemos,volvéis,vuelven','reg','volver','vuelv/volv','vuelto','volviendo',''],
+ 'solver':['suelvo,suelves,suelve,solvemos,solvéis,suelven','reg','solver','suelv/solv','suelto','solviendo',''],
+ 'scribir':['scribo,scribes,scribe,scribimos,scribís,scriben','reg','scribir','scrib','scrito','scribiendo',''],
+ 'brir':['bro,bres,bre,brimos,brís,bren','reg','brir','br','bierto','briendo',''],
+ 'romper':['rompo,rompes,rompe,rompemos,rompéis,rompen','reg','romper','romp','roto','rompiendo',''],
+ 'freír':['frío,fríes,fríe,freímos,freís,fríen','list:freí,freíste,frió,freímos,freísteis,frieron','freir','frí','frito','friendo',''],
+ 'imprimir':['imprimo,imprimes,imprime,imprimimos,imprimís,imprimen','reg','imprimir','imprim','impreso','imprimiendo','imprimido'],
+};
+ES.EXACT_ONLY=new Set(['ser','ir','ver','dar','andar','haber']);
+const esAcc=s=>s.replace(/([aeiou])(?!.*[aeiou])/,m=>({a:'á',e:'é',i:'í',o:'ó',u:'ú'}[m]));
+ES.forms=sp=>{
+  const [pr,ps,fu,sj,pp,ge,ex]=sp,f=[];
+  f.push(...pr.split(','));
+  let pret=null;
+  if(ps.startsWith('list:'))pret=ps.slice(5).split(',');
+  else if(ps!=='reg'){const S=ps;pret=[S+'e',S+'iste',S+'o',S+'imos',S+'isteis',S+(S.endsWith('j')?'eron':'ieron')]}
+  if(pret){f.push(...pret);const b=pret[5].slice(0,-3);
+    ['ra','ras','rais','ran','se','ses','seis','sen'].forEach(e=>f.push(b+e));f.push(esAcc(b)+'ramos',esAcc(b)+'semos')}
+  ['é','ás','á','emos','éis','án','ía','ías','íamos','íais','ían'].forEach(e=>f.push(fu+e));
+  if(sj.includes(','))f.push(...sj.split(','));
+  else{const [a,b=a]=sj.split('/');['a','as','an'].forEach(e=>f.push(a+e));['amos','áis'].forEach(e=>f.push(b+e))}
+  f.push(pp,pp.replace(/o$/,'a'),pp.replace(/o$/,'os'),pp.replace(/o$/,'as'),ge);
+  if(ex)f.push(...ex.split(','));
+  return f;
+};
+const ER_IR='o es e emos éis en ía ías íamos íais ían í iste ió imos isteis ieron iera ieras iéramos ierais ieran iese ieses iésemos ieseis iesen a as amos áis an iendo ido ida idos idas yó yeron yendo yera yeran ís'.split(' ');
+ES.ENDS=[
+ ['ar','o as a amos áis an aba abas ábamos abais aban é aste ó asteis aron aré arás ará aremos aréis arán aría arías aríamos aríais arían e es emos éis en ara aras áramos arais aran ase ases ásemos aseis asen ando ado ada ados adas ad'.split(' ')],
+ ['er',ER_IR.concat('eré erás erá eremos eréis erán ería erías eríamos eríais erían ed'.split(' '))],
+ ['ir',ER_IR.concat('iré irás irá iremos iréis irán iría irías iríamos iríais irían id'.split(' '))]];
+const ESTR=[[/ie([^aeiou]*)$/,'e$1'],[/ue([^aeiou]*)$/,'o$1'],[/ue([^aeiou]*)$/,'u$1'],[/i([^aeiou]*)$/,'e$1'],[/u([^aeiou]*)$/,'o$1'],[/zc$/,'c'],[/z$/,'c'],[/c$/,'z'],[/qu$/,'c'],[/gu$/,'g'],[/gü$/,'gu'],[/g$/,'gu'],[/j$/,'g'],[/í/,'i'],[/ú/,'u']];
+ES.stems=s=>{const v=new Set([s]);for(let r=0;r<2;r++){for(const x of [...v])for(const [re,rep] of ESTR){const y=x.replace(re,rep);if(y)v.add(y)}}return v};
+ES.NOM=[[/ces$/,'z'],[/es$/,''],[/s$/,''],[/a$/,'o'],[/as$/,'o'],[/os$/,'o'],[/oras?$/,'or'],[/ones$/,'ón'],[/onas?$/,'ón'],[/esas?$/,'és'],[/eses$/,'és'],[/ísim[oa]s?$/,'o'],[/ísim[oa]s?$/,'e'],[/cit[oa]s?$/,''],[/it[oa]s?$/,'o'],[/it[oa]s?$/,'a'],[/ill[oa]s?$/,'o'],[/ill[oa]s?$/,'a']];
+ES.X={'del':'de','al':'a','buen':'bueno','mal':'malo','gran':'grande','primer':'primero','tercer':'tercero','algún':'alguno','ningún':'ninguno','cien':'ciento'};
+ES.CLITIC=/(me|te|se|nos|os|lo|la|los|las|le|les)$/;
+ES.tokens=(text,d)=>{
+  const t=norm(text).replace(/[«»“”"()\[\]{}.,;:!?¿¡…—–]/g,' ');
+  return (t.match(/[\p{L}0-9]+(?:-[\p{L}0-9]+)*/gu)||[]).flatMap(w=>d.has(w)||w.indexOf('-')<0?[w]:w.split('-'));
+};
+/* attached pronouns: dímelo → di, mirándola → mirando, levantarse → levantar */
+ES.extra=(w,d,put,base)=>{
+  let s=w;
+  for(let k=0;k<2;k++){
+    const m=s.match(ES.CLITIC);if(!m||s.length-m[1].length<2)break;
+    s=s.slice(0,-m[1].length);
+    for(const c of new Set([s,strip(s)])){
+      if(d.isVerb(c)){put(c,'verb form');continue}
+      for(const [l] of base(c,true))if(d.isVerb(l))put(l,'verb form');
+    }
+  }
+};
+
+/* ================= generic lemmatizer, driven by the language module ================= */
+function buildIrr(L,d){
+  const sufs=Object.keys(L.IRR).sort((a,b)=>b.length-a.length);
+  const verbs=new Set(d.D.filter(e=>e[1]==='v').map(e=>L.reflexive(norm(e[0]))));
+  Object.keys(L.IRR).forEach(v=>verbs.add(v));
+  for(const v of verbs){
+    if(v.includes(' '))continue;
+    const s=sufs.find(s=>v.endsWith(s)&&(!L.EXACT_ONLY.has(s)||v===s));if(!s)continue;
+    const pre=v.slice(0,v.length-s.length);
+    for(const fm of L.forms(L.IRR[s]))if(fm)add(d.irr,pre+fm,v);
+  }
+}
+function lemmasOf(L,d,w,noExtra){
+  const out=new Map();const put=(l,t)=>{if(l&&d.has(l)&&!out.has(l))out.set(l,t)};
+  if(d.has(w))put(w,'');
+  if(L.X[w])put(L.X[w],'form');
+  if(d.func(w))return out;
+  (d.irr.get(w)||[]).forEach(l=>put(l,'verb form'));
+  if(!d.irr.has(w)){
+    for(const [inf,ends] of L.ENDS)for(const e of ends){
+      if(e&&!w.endsWith(e))continue;const s=w.slice(0,w.length-e.length);if(!s)continue;
+      for(const st of L.stems(s)){const l=st+inf;if(d.isVerb(l))put(l,'verb form')}
+    }
+  }
+  if(!d.has(w))for(const [re,rep] of L.NOM){if(re.test(w)){const l=w.replace(re,rep);if(l.length>1){put(l,'form');if(!d.has(l))(d.loose.get(strip(l))||[]).forEach(i=>put(norm(d.D[i][0]),'form'))}}}
+  if(!noExtra&&!out.size)L.extra(w,d,put,(c,ne)=>lemmasOf(L,d,c,ne));
+  if(!out.size&&!noExtra){(d.loose.get(strip(w))||[]).forEach(i=>put(L.reflexive(norm(d.D[i][0])),'spelling'))}
+  return out;
 }
 
-/* ---------- rendering ---------- */
+/* ================= languages, loading, rendering ================= */
+const LANGS={
+  fr:{L:FR,file:'dict.json',name:'French',voice:'fr-FR',ex:["était","s'approcha","baguettes","qu'elle","Poudlard","yeux","murmura-t-il","balai"],
+      hint:'Type any French word — conjugated verbs, plurals and feminine forms are traced back to the dictionary form. Paste a whole sentence to gloss every word. No match? Your query is also searched in the English and Czech translations.'},
+  es:{L:ES,file:'dict-es.json',name:'Spanish',voice:'es-ES',ex:["estaba","dijeron","mirándola","tuvieron","felices","pueden","hizo","dímelo"],
+      hint:'Type any Spanish word — conjugated verbs (also with attached pronouns, like dímelo), plurals and feminine forms are traced back to the dictionary form. Paste a whole sentence to gloss every word. No match? Your query is also searched in the English and Czech translations.'}
+};
+let cur=null,dict=null;
+const cache={};
+async function load(code){
+  if(cache[code])return cache[code];
+  const res=await fetch(LANGS[code].file);
+  const reader=res.body.getReader();const chunks=[];let got=0;
+  for(;;){const {done,value}=await reader.read();if(done)break;chunks.push(value);got+=value.length;statusEl.textContent=`Loading ${LANGS[code].name} dictionary… ${Math.round(got/1024)} KB`}
+  const data=JSON.parse(new TextDecoder().decode(await new Blob(chunks).arrayBuffer()));
+  const d=makeDict(data,LANGS[code].L.reflexive);buildIrr(LANGS[code].L,d);
+  return cache[code]=d;
+}
+async function setLang(code,keepQuery){
+  if(!LANGS[code])code='fr';
+  $('#lfr').setAttribute('aria-pressed',code==='fr');$('#les').setAttribute('aria-pressed',code==='es');
+  document.documentElement.lang=code;store.set('mam-lang',code);
+  if(location.hash.slice(1)!==code){try{history.replaceState(null,'','#'+code)}catch(e){}}
+  q.disabled=true;
+  try{dict=await load(code);cur=code}catch(e){statusEl.textContent='Could not load the dictionary. Reload the page to try again.';return}
+  statusEl.textContent=`${LANGS[code].name} → English · Czech — ${dict.D.length.toLocaleString('en')} entries`;
+  q.placeholder=`Type a ${LANGS[code].name} word or paste a sentence`;
+  q.disabled=false;if(!keepQuery)q.value='';render();q.focus();
+}
+
 const spk=`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>`;
 const canSpeak='speechSynthesis' in window;
 function entryHTML(i,mark){
-  const [h,p,en,cs]=D[i];
+  const [h,p,en,cs]=dict.D[i];
   const hi=s=>mark?esc(s).replace(new RegExp('('+mark.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark>$1</mark>'):esc(s);
   return `<div class="ent"><div class="hw"><strong>${esc(h)}</strong><span class="pos ${esc(p)}">${esc(POS[p]||p)}</span>${canSpeak?`<button class="say" data-say="${esc(h)}" aria-label="Pronounce ${esc(h)}">${spk}</button>`:''}</div>
   <div class="gl"><span class="k en">EN</span><span class="en">${hi(en)}</span><span class="k cs">CS</span><span class="cs">${hi(cs)}</span></div></div>`;
 }
-function entriesFor(l){const s=new Set(exact.get(l)||[]);return [...s]}
+const entriesFor=l=>[...new Set(dict.exact.get(l)||[])];
 function prefix(p,n=14){
-  p=strip(p);let lo=0,hi=keys.length;while(lo<hi){const m=(lo+hi)>>1;keys[m]<p?lo=m+1:hi=m}
-  const r=[];for(let i=lo;i<keys.length&&keys[i].startsWith(p)&&r.length<n;i++)r.push(D[loose.get(keys[i])[0]][0]);return r;
+  p=strip(p);const k=dict.keys;let lo=0,hi=k.length;while(lo<hi){const m=(lo+hi)>>1;k[m]<p?lo=m+1:hi=m}
+  const r=[];for(let i=lo;i<k.length&&k[i].startsWith(p)&&r.length<n;i++)r.push(dict.D[dict.loose.get(k[i])[0]][0]);return r;
 }
 function reverse(qs){
   const s=strip(qs.toLowerCase());if(s.length<2)return[];
   const re=new RegExp('(^|[^a-z])'+s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'($|[^a-z])');
-  /* glosses are compared without accents, so "kost" also finds "kosť"-style variants */
-  const r=[];for(let i=0;i<D.length&&r.length<40;i++){if(re.test(strip((D[i][2]+' | '+D[i][3]).toLowerCase())))r.push(i)}return r;
+  const r=[];for(let i=0;i<dict.D.length&&r.length<40;i++){if(re.test(strip((dict.D[i][2]+' | '+dict.D[i][3]).toLowerCase())))r.push(i)}return r;
 }
+const lem=w=>lemmasOf(LANGS[cur].L,dict,w);
 function tokBlock(w,showHead){
-  const L=lemmasOf(w);let h='';
+  const L=lem(w);let h='';
   if(!L.size)return `<div class="tok"><div class="tokhead"><b>${esc(w)}</b></div><p class="miss">Not in the dictionary.</p></div>`;
   for(const [l,how] of L){
     const head=how?`<b>${esc(w)}</b> → ${how==='verb form'?'form of':how==='spelling'?'did you mean':'from'} <b>${esc(l)}</b>`:(showHead?`<b>${esc(w)}</b>`:'');
@@ -271,25 +397,25 @@ function tokBlock(w,showHead){
   }
   return h;
 }
-const EX=["était","s'approcha","baguettes","qu'elle","Poudlard","yeux","murmura-t-il","balai"];
 function render(){
-  const v=q.value;const qn=norm(v);
+  if(!dict)return;
+  const v=q.value,qn=norm(v),Lg=LANGS[cur];
   if(!qn){
-    const rec=store.get('mam-recent',[]);
-    out.innerHTML=`<p class="hint">Type any French word — conjugated verbs, plurals and feminine forms are traced back to the dictionary form. Paste a whole sentence to gloss every word. No match? Your query is also searched in the English and Czech translations.</p>
+    const rec=store.get('mam-recent-'+cur,[]);
+    out.innerHTML=`<p class="hint">${esc(Lg.hint)}</p>
     ${rec.length?`<div class="sec">Recent</div><div class="chips">${rec.map(w=>`<button class="chip" data-w="${esc(w)}">${esc(w)}</button>`).join('')}</div>`:''}
-    <div class="sec">Try</div><div class="chips">${EX.map(w=>`<button class="chip" data-w="${esc(w)}">${esc(w)}</button>`).join('')}</div>`;
+    <div class="sec">Try</div><div class="chips">${Lg.ex.map(w=>`<button class="chip" data-w="${esc(w)}">${esc(w)}</button>`).join('')}</div>`;
     return;
   }
   let h='';
-  if(has(qn)&&qn.includes(' ')){h+=`<div class="tok">${entriesFor(qn).map(i=>entryHTML(i)).join('')}</div>`}
-  const T=tokens(v);
-  if(T.length>1&&!has(qn)){h+=T.map(w=>tokBlock(w,true)).join('')}
-  else if(T.length===1||has(qn)){
-    const w=has(qn)?qn:T[0];
-    if(!(has(qn)&&qn.includes(' ')))h+=tokBlock(w,false);
-    const L=lemmasOf(w);
-    if(!L.size){const r=reverse(qn);if(r.length)h+=`<div class="sec">“${esc(v.trim())}” in translations</div>`+r.map(i=>`<div class="tok">${entryHTML(i,strip(qn))}</div>`).join('')}
+  const phrase=dict.has(qn)&&qn.includes(' ');
+  if(phrase)h+=`<div class="tok">${entriesFor(qn).map(i=>entryHTML(i)).join('')}</div>`;
+  const T=Lg.L.tokens(v,dict);
+  if(T.length>1&&!dict.has(qn))h+=T.map(w=>tokBlock(w,true)).join('');
+  else if(T.length===1||dict.has(qn)){
+    const w=dict.has(qn)?qn:T[0];
+    if(!phrase)h+=tokBlock(w,false);
+    if(!lem(w).size){const r=reverse(qn);if(r.length)h+=`<div class="sec">“${esc(v.trim())}” in translations</div>`+r.map(i=>`<div class="tok">${entryHTML(i,strip(qn))}</div>`).join('')}
     const P=prefix(w).filter(x=>norm(x)!==w);
     if(P.length)h+=`<div class="sec">Starting with “${esc(w)}”</div><div class="chips">${P.map(x=>`<button class="chip" data-w="${esc(x)}">${esc(x)}</button>`).join('')}</div>`;
   }
@@ -297,29 +423,21 @@ function render(){
 }
 let tm,rt;
 q.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(render,90);clearTimeout(rt);rt=setTimeout(remember,1500)});
-function remember(){const w=norm(q.value);if(!w||w.length>40||tokens(w).length>2)return;const r=store.get('mam-recent',[]).filter(x=>x!==w);r.unshift(w);store.set('mam-recent',r.slice(0,12))}
+function remember(){const w=norm(q.value);if(!w||!cur||w.length>40||w.split(/\s+/).length>2)return;const k='mam-recent-'+cur;const r=store.get(k,[]).filter(x=>x!==w);r.unshift(w);store.set(k,r.slice(0,12))}
 $('#clear').onclick=()=>{q.value='';render();q.focus()};
+$('#lfr').onclick=()=>{if(cur!=='fr')setLang('fr')};
+$('#les').onclick=()=>{if(cur!=='es')setLang('es')};
+window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(LANGS[h]&&h!==cur)setLang(h)});
 document.addEventListener('click',e=>{
   const c=e.target.closest('[data-w]');if(c){q.value=c.dataset.w;render();remember();window.scrollTo({top:0});return}
-  const s=e.target.closest('[data-say]');if(s&&canSpeak){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s.dataset.say);u.lang='fr-FR';speechSynthesis.speak(u)}catch(err){}}
+  const s=e.target.closest('[data-say]');if(s&&canSpeak){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s.dataset.say);u.lang=LANGS[cur].voice;speechSynthesis.speak(u)}catch(err){}}
 });
-function setLang(){const en=store.get('mam-en',true),cs=store.get('mam-cs',true);$('#tEn').setAttribute('aria-pressed',en);$('#tCs').setAttribute('aria-pressed',cs);document.body.classList.toggle('noen',!en);document.body.classList.toggle('nocs',!cs)}
-$('#tEn').onclick=()=>{const en=!store.get('mam-en',true);if(!en&&!store.get('mam-cs',true))store.set('mam-cs',true);store.set('mam-en',en);setLang()};
-$('#tCs').onclick=()=>{const cs=!store.get('mam-cs',true);if(!cs&&!store.get('mam-en',true))store.set('mam-en',true);store.set('mam-cs',cs);setLang()};
-setLang();
-
-(async()=>{
-  try{
-    const res=await fetch('dict.json');
-    const reader=res.body.getReader();const chunks=[];let got=0;
-    for(;;){const {done,value}=await reader.read();if(done)break;chunks.push(value);got+=value.length;statusEl.textContent=`Loading dictionary… ${Math.round(got/1024)} KB`}
-    const txt=new TextDecoder().decode(await new Blob(chunks).arrayBuffer());
-    D=JSON.parse(txt);index();buildIrr();
-    statusEl.textContent=`French → English · Czech — ${D.length.toLocaleString('en')} entries`;
-    $('#foot').textContent='Dictionary written for this app; glosses give the most common meanings, not every sense. Pronunciation uses your device’s French voice.';
-    q.disabled=false;render();q.focus();
-  }catch(err){statusEl.textContent='Could not load the dictionary. Reload the page to try again.'}
-})();
+function setShow(){const en=store.get('mam-en',true),cs=store.get('mam-cs',true);$('#tEn').setAttribute('aria-pressed',en);$('#tCs').setAttribute('aria-pressed',cs);document.body.classList.toggle('noen',!en);document.body.classList.toggle('nocs',!cs)}
+$('#tEn').onclick=()=>{const en=!store.get('mam-en',true);if(!en&&!store.get('mam-cs',true))store.set('mam-cs',true);store.set('mam-en',en);setShow()};
+$('#tCs').onclick=()=>{const cs=!store.get('mam-cs',true);if(!cs&&!store.get('mam-en',true))store.set('mam-en',true);store.set('mam-cs',cs);setShow()};
+setShow();
+const start=location.hash.slice(1);
+setLang(LANGS[start]?start:store.get('mam-lang','fr'));
 }
 </script>
 </body>

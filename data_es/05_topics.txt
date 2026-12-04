@@ -1,0 +1,329 @@
+aguacate|m|avocado|avokádo
+albaricoque|m|apricot|meruňka
+alcachofa|f|artichoke|artyčok
+almendra|f|almond|mandle
+atún|m|tuna|tuňák
+bacalao|m|cod|treska
+berenjena|f|aubergine|lilek
+bizcocho|m|sponge cake|piškot
+bocadillo|m|sandwich|bageta, sendvič
+calabaza|f|pumpkin|dýně
+caramelo|m|sweet|bonbon
+cebolla|f|onion|cibule
+cena|f|dinner|večeře
+cereza|f|cherry|třešeň
+champiñón|m|mushroom|žampion
+chorizo|m|spicy sausage|chorizo
+ciruela|f|plum|švestka
+col|f|cabbage|zelí
+coliflor|f|cauliflower|květák
+cordero|m|lamb|jehně
+crema|f|cream|krém, smetana
+espinacas|fpl|spinach|špenát
+filete|m|steak, fillet|steak, filé
+galleta|f|biscuit|sušenka
+gamba|f|prawn|kreveta
+guisante|m|pea|hrášek
+harina|f|flour|mouka
+helado|m|ice cream|zmrzlina
+hamburguesa|f|hamburger|hamburger
+jamón|m|ham|šunka
+judía|f|bean|fazole
+langosta|f|lobster|humr
+lechuga|f|lettuce|salát
+legumbre|f|pulse, legume|luštěnina
+lenteja|f|lentil|čočka
+maíz|m|maize|kukuřice
+mantequilla|f|butter|máslo
+marisco|m|seafood|mořské plody
+melocotón|m|peach|broskev
+melón|m|melon|meloun
+merienda|f|afternoon snack|svačina
+mermelada|f|jam|marmeláda
+miel|f|honey|med
+naranja|f|orange|pomeranč
+nata|f|cream|smetana
+nuez|f|walnut|vlašský ořech
+paella|f|paella|paella
+patata|f|potato|brambora
+papa|f|potato (Am.)|brambora
+pepino|m|cucumber|okurka
+pera|f|pear|hruška
+perejil|m|parsley|petržel
+pimienta|f|pepper (spice)|pepř
+pimiento|m|pepper (vegetable)|paprika
+piña|f|pineapple; pine cone|ananas; šiška
+plátano|m|banana|banán
+pulpo|m|octopus|chobotnice
+queso|m|cheese|sýr
+salchicha|f|sausage|párek
+salmón|m|salmon|losos
+salsa|f|sauce|omáčka
+sandía|f|watermelon|meloun (vodní)
+ternera|f|veal; beef|telecí
+tomate|m|tomato|rajče
+tortilla|f|omelette; tortilla|omeleta; tortilla
+tostada|f|toast|topinka
+uva|f|grape|hrozen
+vinagre|m|vinegar|ocet
+zanahoria|f|carrot|mrkev
+zumo|m|juice|džus
+jugo|m|juice (Am.)|šťáva
+refresco|m|soft drink|limonáda
+ascensor|m|lift|výtah
+aspiradora|f|vacuum cleaner|vysavač
+bañera|f|bathtub|vana
+basura|f|rubbish|odpadky
+buzón|m|letterbox|poštovní schránka
+cajón|m|drawer|šuplík
+calefacción|f|heating|topení
+cortina|f|curtain|závěs
+despertador|m|alarm clock|budík
+enchufe|m|socket|zásuvka
+escalón|m|step|schod
+estantería|f|bookcase|knihovna (police)
+estante|m|shelf|police
+fregadero|m|sink|dřez
+frigorífico|m|fridge|lednice
+grifo|m|tap|kohoutek
+horno|m|oven|trouba
+interruptor|m|switch|vypínač
+jardín|m|garden|zahrada
+lavabo|m|washbasin|umyvadlo
+lavadora|f|washing machine|pračka
+lavavajillas|m|dishwasher|myčka
+manta|f|blanket|deka
+mueble|m|furniture|nábytek
+nevera|f|fridge|lednice
+pasillo|m|hallway|chodba
+salón|m|living room|obývák
+sábana|f|sheet|prostěradlo
+sillón|m|armchair|křeslo
+sofá|m|sofa|pohovka
+tejado|m|roof|střecha
+timbre|m|doorbell|zvonek
+valla|f|fence|plot
+alfiler|m|pin|špendlík
+abrigo|m|coat|kabát
+blusa|f|blouse|halenka
+bufanda|f|scarf|šála
+calcetín|m|sock|ponožka
+calzoncillos|mpl|underpants|spodky
+camiseta|f|T-shirt|tričko
+cazadora|f|jacket|bunda
+chaleco|m|waistcoat|vesta
+cordón|m|shoelace|tkanička
+corbata|f|tie|kravata
+gorro|m|woolly hat|čepice
+impermeable|m|raincoat|pláštěnka
+jersey|m|jumper|svetr
+medias|fpl|tights|punčocháče
+pijama|m|pyjamas|pyžamo
+sandalia|f|sandal|sandál
+sudadera|f|sweatshirt|mikina
+vaqueros|mpl|jeans|džíny
+vestido|m|dress|šaty
+zapatilla|f|slipper; trainer|bačkora; tenisky
+barbilla|f|chin|brada
+cadera|f|hip|bok
+ceja|f|eyebrow|obočí
+codo|m|elbow|loket
+costilla|f|rib|žebro
+cráneo|m|skull|lebka
+cintura|f|waist|pas
+dedo del pie|m|toe|prst u nohy
+garganta|f|throat|hrdlo
+hígado|m|liver|játra
+hombro|m|shoulder|rameno
+labio|m|lip|ret
+lengua|f|tongue|jazyk
+mejilla|f|cheek|tvář
+muela|f|molar|stolička
+muñeca|f|wrist; doll|zápěstí; panenka
+músculo|m|muscle|sval
+nuca|f|nape|týl
+ombligo|m|navel|pupek
+párpado|m|eyelid|víčko
+pestaña|f|eyelash|řasa
+pulgar|m|thumb|palec
+pulmón|m|lung|plíce
+riñón|m|kidney|ledvina
+rostro|m|face|tvář
+seno|m|breast|prs
+talón|m|heel|pata
+tobillo|m|ankle|kotník
+uña|f|nail|nehet
+ardilla|f|squirrel|veverka
+ballena|f|whale|velryba
+buey|m|ox|vůl
+búho|m|owl|sova (výr)
+caballo|m|horse|kůň
+cabra|f|goat|koza
+camello|m|camel|velbloud
+canguro|m|kangaroo|klokan
+caracol|m|snail|hlemýžď
+cerdo|m|pig|prase
+ciervo|m|deer|jelen
+cisne|m|swan|labuť
+cocodrilo|m|crocodile|krokodýl
+conejo|m|rabbit|králík
+cordero|m|lamb|jehně
+cuervo|m|raven|havran
+delfín|m|dolphin|delfín
+elefante|m|elephant|slon
+erizo|m|hedgehog|ježek
+gallo|m|rooster|kohout
+gaviota|f|seagull|racek
+gorrión|m|sparrow|vrabec
+gusano|m|worm|červ
+halcón|m|falcon|sokol
+hormiga|f|ant|mravenec
+insecto|m|insect|hmyz
+jirafa|f|giraffe|žirafa
+lagartija|f|lizard|ještěrka
+leopardo|m|leopard|levhart
+lobo|m|wolf|vlk
+loro|m|parrot|papoušek
+mariposa|f|butterfly|motýl
+mosquito|m|mosquito|komár
+murciélago|m|bat|netopýr
+paloma|f|dove, pigeon|holubice, holub
+pato|m|duck|kachna
+pavo|m|turkey|krocan
+perro|m|dog|pes
+pingüino|m|penguin|tučňák
+pollito|m|chick|kuřátko
+pulga|f|flea|blecha
+rana|f|frog|žába
+sapo|m|toad|ropucha
+tiburón|m|shark|žralok
+tigre|m|tiger|tygr
+toro|m|bull|býk
+tortuga|f|tortoise|želva
+vaca|f|cow|kráva
+yegua|f|mare|klisna
+cebra|f|zebra|zebra
+abeto|m|fir|jedle
+arbusto|m|bush|keř
+césped|m|lawn|trávník
+hoja|f|leaf|list
+margarita|f|daisy|kopretina
+musgo|m|moss|mech
+olivo|m|olive tree|olivovník
+pino|m|pine|borovice
+raíz|f|root|kořen
+rosa|f|rose|růže
+roble|m|oak|dub
+semilla|f|seed|semeno
+tallo|m|stem|stonek
+tronco|m|trunk|kmen
+tulipán|m|tulip|tulipán
+girasol|m|sunflower|slunečnice
+cascada|f|waterfall|vodopád
+colina|f|hill|kopec
+costa|f|coast|pobřeží
+desierto|m|desert|poušť
+granizo|m|hail|kroupy
+huracán|m|hurricane|hurikán
+inundación|f|flood|povodeň
+niebla|f|fog|mlha
+ola|f|wave|vlna
+orilla|f|shore, bank|břeh
+pantano|m|swamp|bažina
+prado|m|meadow|louka
+relámpago|m|lightning|blesk
+selva|f|jungle|džungle
+terremoto|m|earthquake|zemětřesení
+trueno|m|thunder|hrom
+valle|m|valley|údolí
+volcán|m|volcano|sopka
+ayuntamiento|m|town hall|radnice
+carnicería|f|butcher's|řeznictví
+catedral|f|cathedral|katedrála
+cruce|m|crossroads|křižovatka
+estadio|m|stadium|stadion
+farmacia|f|pharmacy|lékárna
+gasolinera|f|petrol station|benzínka
+librería|f|bookshop|knihkupectví
+museo|m|museum|muzeum
+panadería|f|bakery|pekárna
+peluquería|f|hairdresser's|kadeřnictví
+piscina|f|swimming pool|bazén
+rascacielos|m|skyscraper|mrakodrap
+semáforo|m|traffic light|semafor
+supermercado|m|supermarket|supermarket
+teatro|m|theatre|divadlo
+acera|f|pavement|chodník
+aparcamiento|m|car park|parkoviště
+avenida|f|avenue|třída
+autopista|f|motorway|dálnice
+barca|f|small boat|loďka
+estación de tren|f|train station|nádraží
+freno|m|brake|brzda
+metro|m|underground|metro
+neumático|m|tyre|pneumatika
+parada|f|stop|zastávka
+pasajero|m|passenger|cestující
+taxi|m|taxi|taxík
+tranvía|m|tram|tramvaj
+volante|m|steering wheel|volant
+asignatura|f|school subject|předmět
+aula|f|classroom|třída (místnost)
+bolígrafo|m|pen|propiska
+borrador|m|eraser; draft|guma; koncept
+examen|m|exam|zkouška
+goma|f|rubber|guma
+mochila|f|backpack|batoh
+nota|f|mark; note|známka; poznámka
+pizarra|f|blackboard|tabule
+recreo|m|break|přestávka
+tarea|f|homework; task|úkol
+tiza|f|chalk|křída
+actor|m|actor|herec
+actriz|f|actress|herečka
+agricultor|m|farmer|zemědělec
+albañil|m|bricklayer|zedník
+arquitecto|m|architect|architekt
+azafata|f|air hostess|letuška
+carnicero|m|butcher|řezník
+carpintero|m|carpenter|tesař
+cartero|m|postman|pošťák
+cirujano|m|surgeon|chirurg
+conductor|m|driver|řidič
+dentista|mf|dentist|zubař
+electricista|mf|electrician|elektrikář
+empleado|m|employee|zaměstnanec
+escritor|m|writer|spisovatel
+fontanero|m|plumber|instalatér
+granjero|m|farmer|farmář
+ingeniero|m|engineer|inženýr
+juez|m|judge|soudce
+mecánico|m|mechanic|mechanik
+panadero|m|baker|pekař
+pescador|m|fisherman|rybář
+piloto|m|pilot|pilot
+pintor|m|painter|malíř
+periodista|mf|journalist|novinář
+policía|m|police officer|policista
+secretaria|f|secretary|sekretářka
+vendedor|m|salesman|prodavač
+veterinario|m|vet|veterinář
+alergia|f|allergy|alergie
+cansancio|m|tiredness|únava
+catarro|m|cold|nachlazení
+gripe|f|flu|chřipka
+herida|f|wound|rána
+jarabe|m|syrup|sirup
+pastilla|f|pill|pilulka
+receta|f|prescription; recipe|recept
+resfriado|m|cold|rýma
+tos|f|cough|kašel
+venda|f|bandage|obvaz
+ordenador|m|computer|počítač
+computadora|f|computer (Am.)|počítač
+móvil|m|mobile phone|mobil
+correo electrónico|m|email|e-mail
+teclado|m|keyboard|klávesnice
+pantalla|f|screen|obrazovka
+ratón|m|mouse|myš
+impresora|f|printer|tiskárna

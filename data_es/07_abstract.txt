@@ -1,0 +1,277 @@
+abundancia|f|abundance|hojnost
+acceso|m|access|přístup
+acción|f|action|čin, akce
+actitud|f|attitude|postoj
+actividad|f|activity|činnost
+acto|m|act|čin
+actuación|f|performance|výkon, vystoupení
+acusación|f|accusation|obvinění
+adaptación|f|adaptation|přizpůsobení
+administración|f|administration|správa
+admiración|f|admiration|obdiv
+adolescencia|f|adolescence|dospívání
+advertencia|f|warning|varování
+afición|f|hobby, fondness|záliba
+agresión|f|aggression|agrese
+alianza|f|alliance; wedding ring|spojenectví; snubní prsten
+alivio|m|relief|úleva
+ambición|f|ambition|ctižádost
+amenaza|f|threat|hrozba
+análisis|m|analysis|rozbor
+angustia|f|anguish|úzkost
+ansiedad|f|anxiety|úzkost
+apariencia|f|appearance|vzhled
+aparición|f|appearance; apparition|objevení se; zjevení
+aplicación|f|application|použití, aplikace
+apoyo|m|support|podpora
+aprendizaje|m|learning|učení
+argumento|m|argument; plot|argument; děj
+arrogancia|f|arrogance|arogance
+aspecto|m|aspect; look|aspekt; vzhled
+atracción|f|attraction|přitažlivost
+audacia|f|boldness|odvaha
+aumento|m|increase|zvýšení
+ausencia|f|absence|nepřítomnost
+autoridad|f|authority|autorita
+aventura|f|adventure|dobrodružství
+aversión|f|aversion|odpor
+bienestar|m|wellbeing|blaho
+bondad|f|goodness|dobrota
+calma|f|calm|klid
+capacidad|f|capacity, ability|schopnost
+característica|f|characteristic|rys
+caridad|f|charity|dobročinnost
+celos|mpl|jealousy|žárlivost
+certeza|f|certainty|jistota
+civilización|f|civilization|civilizace
+claridad|f|clarity|jasnost
+colaboración|f|collaboration|spolupráce
+combinación|f|combination|kombinace
+comodidad|f|comfort|pohodlí
+compasión|f|compassion|soucit
+competencia|f|competition; competence|konkurence; způsobilost
+comportamiento|m|behaviour|chování
+comprensión|f|understanding|porozumění
+compromiso|m|commitment; compromise|závazek; kompromis
+comunicación|f|communication|komunikace
+comunidad|f|community|společenství
+concentración|f|concentration|soustředění
+conclusión|f|conclusion|závěr
+condición|f|condition|podmínka, stav
+conducta|f|conduct|chování
+conexión|f|connection|spojení
+confesión|f|confession|zpověď
+conflicto|m|conflict|konflikt
+confusión|f|confusion|zmatek
+consecuencia|f|consequence|důsledek
+construcción|f|construction|stavba
+contacto|m|contact|kontakt
+contenido|m|content|obsah
+control|m|control|kontrola
+conversación|f|conversation|rozhovor
+convicción|f|conviction|přesvědčení
+cooperación|f|cooperation|spolupráce
+coraje|m|courage|odvaha
+corrupción|f|corruption|korupce
+creación|f|creation|stvoření
+creencia|f|belief|víra
+crecimiento|m|growth|růst
+crisis|f|crisis|krize
+crítica|f|criticism|kritika
+crueldad|f|cruelty|krutost
+curiosidad|f|curiosity|zvědavost
+debilidad|f|weakness|slabost
+decepción|f|disappointment|zklamání
+declaración|f|declaration|prohlášení
+defensa|f|defence|obrana
+democracia|f|democracy|demokracie
+descripción|f|description|popis
+descubrimiento|m|discovery|objev
+desarrollo|m|development|vývoj
+desesperación|f|despair|zoufalství
+desgracia|f|misfortune|neštěstí
+desorden|m|mess|nepořádek
+destrucción|f|destruction|zničení
+dificultad|f|difficulty|obtíž
+dignidad|f|dignity|důstojnost
+disciplina|f|discipline|kázeň
+discusión|f|argument, discussion|hádka, diskuse
+disgusto|m|upset, annoyance|nepříjemnost, mrzutost
+distancia|f|distance|vzdálenost
+diversión|f|fun|zábava
+educación|f|education; manners|vzdělání; vychování
+efecto|m|effect|účinek
+eficacia|f|effectiveness|účinnost
+egoísmo|m|selfishness|sobectví
+emoción|f|emotion|emoce
+encanto|m|charm|kouzlo, půvab
+encuentro|m|meeting|setkání
+enfado|m|anger|zlost
+entusiasmo|m|enthusiasm|nadšení
+envidia|f|envy|závist
+equilibrio|m|balance|rovnováha
+escándalo|m|scandal|skandál
+esfuerzo|m|effort|úsilí
+especie|f|species|druh
+espectáculo|m|show|představení
+estilo|m|style|styl
+eternidad|f|eternity|věčnost
+evidencia|f|evidence|důkaz
+excepción|f|exception|výjimka
+excusa|f|excuse|výmluva
+existencia|f|existence|existence
+expresión|f|expression|výraz
+facilidad|f|ease|snadnost
+fama|f|fame|sláva
+fantasía|f|fantasy|fantazie
+fe|f|faith|víra
+felicidad|f|happiness|štěstí
+fidelidad|f|loyalty|věrnost
+firmeza|f|firmness|pevnost
+fracaso|m|failure|neúspěch
+frialdad|f|coldness|chlad
+frustración|f|frustration|frustrace
+función|f|function|funkce
+furia|f|fury|zuřivost
+generosidad|f|generosity|štědrost
+gloria|f|glory|sláva
+gratitud|f|gratitude|vděčnost
+habilidad|f|skill|dovednost
+hábito|m|habit|zvyk
+honestidad|f|honesty|poctivost
+horror|m|horror|hrůza
+humanidad|f|humanity|lidstvo
+humildad|f|humility|pokora
+humor|m|humour; mood|humor; nálada
+identidad|f|identity|totožnost
+ignorancia|f|ignorance|nevědomost
+igualdad|f|equality|rovnost
+ilusión|f|illusion; excitement|iluze; nadšení
+imaginación|f|imagination|představivost
+importancia|f|importance|důležitost
+impaciencia|f|impatience|netrpělivost
+independencia|f|independence|nezávislost
+indiferencia|f|indifference|lhostejnost
+influencia|f|influence|vliv
+información|f|information|informace
+injusticia|f|injustice|nespravedlnost
+inocencia|f|innocence|nevinnost
+inquietud|f|unease|neklid
+inseguridad|f|insecurity|nejistota
+inspiración|f|inspiration|inspirace
+instinto|m|instinct|instinkt
+intención|f|intention|úmysl
+intento|m|attempt|pokus
+interpretación|f|interpretation|výklad
+intuición|f|intuition|intuice
+invención|f|invention|vynález
+investigación|f|research, investigation|výzkum, vyšetřování
+ironía|f|irony|ironie
+justicia|f|justice|spravedlnost
+juventud|f|youth|mládí
+lealtad|f|loyalty|loajalita
+libertad|f|freedom|svoboda
+locura|f|madness|šílenství
+lujo|m|luxury|luxus
+madurez|f|maturity|zralost
+maldad|f|wickedness|zlo
+maldición|f|curse|kletba
+manía|f|obsession, quirk|posedlost, zlozvyk
+memoria|f|memory|paměť
+miseria|f|poverty, misery|bída
+modestia|f|modesty|skromnost
+moral|f|morals|morálka
+motivación|f|motivation|motivace
+nacimiento|m|birth|narození
+negación|f|denial|popření
+nervios|mpl|nerves|nervy
+niñez|f|childhood|dětství
+infancia|f|childhood|dětství
+nostalgia|f|nostalgia|nostalgie
+obligación|f|obligation|povinnost
+observación|f|observation|pozorování
+obsesión|f|obsession|posedlost
+odio|m|hatred|nenávist
+ofensa|f|offence|urážka
+operación|f|operation|operace
+optimismo|m|optimism|optimismus
+orgullo|m|pride|hrdost, pýcha
+origen|m|origin|původ
+paciencia|f|patience|trpělivost
+pánico|m|panic|panika
+pasión|f|passion|vášeň
+pereza|f|laziness|lenost
+permiso|m|permission|svolení
+pesadilla|f|nightmare|noční můra
+pobreza|f|poverty|chudoba
+posibilidad|f|possibility|možnost
+precaución|f|precaution|opatrnost
+preferencia|f|preference|přednost
+prejuicio|m|prejudice|předsudek
+preocupación|f|worry|starost
+presencia|f|presence|přítomnost
+presión|f|pressure|tlak
+pretexto|m|pretext|záminka
+principio|m|beginning; principle|začátek; zásada
+privilegio|m|privilege|výsada
+proceso|m|process|proces
+producción|f|production|výroba
+progreso|m|progress|pokrok
+propuesta|f|proposal|návrh
+protección|f|protection|ochrana
+prudencia|f|caution|opatrnost
+pureza|f|purity|čistota
+reacción|f|reaction|reakce
+realidad|f|reality|skutečnost
+rebelión|f|rebellion|vzpoura
+recompensa|f|reward|odměna
+relación|f|relationship|vztah
+religión|f|religion|náboženství
+remordimiento|m|remorse|výčitky svědomí
+rencor|m|resentment|zášť
+resistencia|f|resistance|odpor
+respeto|m|respect|úcta
+responsabilidad|f|responsibility|odpovědnost
+revolución|f|revolution|revoluce
+riqueza|f|wealth|bohatství
+ritmo|m|rhythm|rytmus
+sabiduría|f|wisdom|moudrost
+sacrificio|m|sacrifice|oběť
+satisfacción|f|satisfaction|uspokojení
+seguridad|f|safety, security|bezpečnost
+sensación|f|sensation, feeling|pocit
+sensibilidad|f|sensitivity|citlivost
+separación|f|separation|odloučení
+serenidad|f|serenity|klid
+simplicidad|f|simplicity|jednoduchost
+sinceridad|f|sincerity|upřímnost
+soledad|f|loneliness|samota
+solución|f|solution|řešení
+sospecha|f|suspicion|podezření
+sufrimiento|m|suffering|utrpení
+sugerencia|f|suggestion|návrh
+superstición|f|superstition|pověra
+talento|m|talent|nadání
+temor|m|fear|obava
+tensión|f|tension|napětí
+tentación|f|temptation|pokušení
+ternura|f|tenderness|něha
+terror|m|terror|hrůza
+timidez|f|shyness|plachost
+tolerancia|f|tolerance|tolerance
+tradición|f|tradition|tradice
+traición|f|betrayal|zrada
+tranquilidad|f|peace, calm|klid
+transformación|f|transformation|přeměna
+triunfo|m|triumph|vítězství
+unidad|f|unity; unit|jednota; jednotka
+urgencia|f|urgency; emergency|naléhavost; pohotovost
+valentía|f|bravery|statečnost
+vanidad|f|vanity|ješitnost
+vejez|f|old age|stáří
+verdad|f|truth|pravda
+vergüenza|f|shame, embarrassment|stud, ostuda
+violencia|f|violence|násilí
+virtud|f|virtue|ctnost
+visión|f|vision|vidění
+vocación|f|vocation|povolání

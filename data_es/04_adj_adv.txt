@@ -1,0 +1,356 @@
+abandonado|adj|abandoned|opuštěný
+aburrido|adj|bored; boring|znuděný; nudný
+absoluto|adj|absolute|absolutní
+absurdo|adj|absurd|absurdní
+activo|adj|active|aktivní
+actual|adj|current|současný
+adecuado|adj|suitable|vhodný
+agotado|adj|exhausted; sold out|vyčerpaný; vyprodaný
+agradable|adj|pleasant|příjemný
+agradecido|adj|grateful|vděčný
+agrio|adj|sour|kyselý
+agudo|adj|sharp|ostrý
+ajeno|adj|someone else's|cizí
+alegre|adj|cheerful|veselý
+amable|adj|kind|laskavý
+amargo|adj|bitter|hořký
+amplio|adj|wide|široký
+ancho|adj|wide|široký
+anciano|adj|elderly; old man (m.)|starý; stařec
+angosto|adj|narrow|úzký
+ansioso|adj|anxious, eager|úzkostný, dychtivý
+antiguo|adj|old, ancient|starý, starobylý
+apasionado|adj|passionate|vášnivý
+asombroso|adj|amazing|úžasný
+asustado|adj|scared|vystrašený
+atento|adj|attentive|pozorný
+atrevido|adj|daring|odvážný
+avaro|adj|miserly|lakomý
+bajito|adj|short|malý (postavou)
+barato|adj|cheap|levný
+bello|adj|beautiful|krásný
+bendito|adj|blessed|požehnaný
+blando|adj|soft|měkký
+borracho|adj|drunk|opilý
+breve|adj|brief|krátký
+brillante|adj|brilliant, shiny|skvělý, lesklý
+brusco|adj|abrupt|prudký
+brutal|adj|brutal|brutální
+bueno|adj|good|dobrý
+calvo|adj|bald|plešatý
+cálido|adj|warm|teplý
+callado|adj|quiet|tichý
+caro|adj|expensive|drahý
+casado|adj|married|ženatý, vdaná
+célebre|adj|famous|slavný
+celoso|adj|jealous|žárlivý
+central|adj|central|ústřední
+ciego|adj|blind|slepý
+claro|adj|clear, light|jasný, světlý
+cobarde|adj|cowardly|zbabělý
+cómodo|adj|comfortable|pohodlný
+completo|adj|complete|úplný
+complicado|adj|complicated|složitý
+común|adj|common|běžný, společný
+concreto|adj|specific|konkrétní
+conocido|adj|known|známý
+contrario|adj|opposite|opačný
+correcto|adj|correct|správný
+corriente|adj|ordinary|obyčejný
+cortés|adj|polite|zdvořilý
+creciente|adj|growing|rostoucí
+cruel|adj|cruel|krutý
+crudo|adj|raw|syrový
+cuidadoso|adj|careful|pečlivý
+culpable|adj|guilty|vinný
+curioso|adj|curious|zvědavý
+débil|adj|weak|slabý
+decidido|adj|determined|odhodlaný
+delgado|adj|thin|hubený
+delicado|adj|delicate|jemný
+delicioso|adj|delicious|lahodný
+desconocido|adj|unknown|neznámý
+desesperado|adj|desperate|zoufalý
+desgraciado|adj|unfortunate, wretched|nešťastný, ubohý
+desierto|adj|deserted|pustý
+desnudo|adj|naked|nahý
+despierto|adj|awake|vzhůru
+directo|adj|direct|přímý
+divertido|adj|funny, fun|zábavný
+dorado|adj|golden|zlatý
+dulce|adj|sweet|sladký
+duro|adj|hard|tvrdý
+educado|adj|polite|zdvořilý
+eléctrico|adj|electric|elektrický
+elegante|adj|elegant|elegantní
+emocionado|adj|excited, moved|nadšený, dojatý
+emocionante|adj|exciting|vzrušující
+enamorado|adj|in love|zamilovaný
+encantador|adj|charming|okouzlující
+encantado|adj|delighted; enchanted|potěšený; začarovaný
+enfadado|adj|angry|rozzlobený
+enojado|adj|angry|naštvaný
+enorme|adj|huge|obrovský
+entero|adj|whole|celý
+equivocado|adj|wrong|mylný
+escaso|adj|scarce|vzácný, nedostatečný
+espantoso|adj|frightful|hrozný
+especial|adj|special|zvláštní
+espeso|adj|thick|hustý
+estrecho|adj|narrow|úzký
+estricto|adj|strict|přísný
+estúpido|adj|stupid|hloupý
+eterno|adj|eternal|věčný
+evidente|adj|obvious|zřejmý
+exacto|adj|exact|přesný
+excelente|adj|excellent|vynikající
+extraño|adj|strange|podivný
+extraordinario|adj|extraordinary|mimořádný
+famoso|adj|famous|slavný
+fantástico|adj|fantastic|fantastický
+fatal|adj|awful; fatal|hrozný; osudný
+favorito|adj|favourite|oblíbený
+fiel|adj|faithful|věrný
+fijo|adj|fixed|pevný
+fino|adj|fine, thin|jemný, tenký
+firme|adj|firm|pevný
+flaco|adj|skinny|hubený
+fresco|adj|fresh, cool|čerstvý, chladný
+fuerte|adj|strong|silný
+furioso|adj|furious|zuřivý
+generoso|adj|generous|štědrý
+genial|adj|brilliant, great|skvělý
+gordo|adj|fat|tlustý
+gracioso|adj|funny|vtipný
+grave|adj|serious|vážný
+grueso|adj|thick|tlustý
+hábil|adj|skilful|šikovný
+helado|adj|frozen; ice cream (m.)|zmrzlý; zmrzlina
+herido|adj|injured|zraněný
+histórico|adj|historic|historický
+honesto|adj|honest|poctivý
+honrado|adj|honest|čestný
+horrible|adj|horrible|hrozný
+húmedo|adj|damp|vlhký
+humilde|adj|humble|pokorný
+ideal|adj|ideal|ideální
+idiota|adj|idiotic|pitomý
+igual|adj|same|stejný
+ilegal|adj|illegal|nezákonný
+imprescindible|adj|essential|nezbytný
+increíble|adj|incredible|neuvěřitelný
+infinito|adj|infinite|nekonečný
+inmenso|adj|immense|nesmírný
+inmóvil|adj|motionless|nehybný
+inocente|adj|innocent|nevinný
+inquieto|adj|restless, worried|neklidný
+inteligente|adj|intelligent|inteligentní
+interesante|adj|interesting|zajímavý
+interior|adj|inner|vnitřní
+inútil|adj|useless|zbytečný
+invisible|adj|invisible|neviditelný
+izquierdo|adj|left|levý
+derecho|adj|right; straight|pravý; rovný
+justo|adj|fair; exact|spravedlivý; přesný
+lento|adj|slow|pomalý
+leve|adj|slight|lehký
+libre|adj|free|volný
+ligero|adj|light|lehký
+limpio|adj|clean|čistý
+listo|adj|ready; clever|připravený; chytrý
+loco|adj|crazy|šílený
+lujoso|adj|luxurious|přepychový
+luminoso|adj|bright|světlý
+magnífico|adj|magnificent|nádherný
+mágico|adj|magic|kouzelný
+maldito|adj|damned, cursed|prokletý
+malvado|adj|wicked|zlý
+maravilloso|adj|wonderful|nádherný
+medio|adj|average, half|průměrný, poloviční
+mojado|adj|wet|mokrý
+moderno|adj|modern|moderní
+molesto|adj|annoying; annoyed|otravný; rozladěný
+muerto|adj|dead|mrtvý
+mudo|adj|mute|němý
+natural|adj|natural|přirozený
+necesario|adj|necessary|nutný
+negativo|adj|negative|záporný
+nervioso|adj|nervous|nervózní
+noble|adj|noble|ušlechtilý
+normal|adj|normal|normální
+numeroso|adj|numerous|početný
+obvio|adj|obvious|zřejmý
+ocupado|adj|busy|zaneprázdněný
+oficial|adj|official|oficiální
+orgulloso|adj|proud|hrdý
+oscuro|adj|dark|tmavý, temný
+paciente|adj|patient|trpělivý
+pálido|adj|pale|bledý
+parecido|adj|similar|podobný
+particular|adj|private, particular|soukromý, zvláštní
+peligroso|adj|dangerous|nebezpečný
+perdido|adj|lost|ztracený
+perezoso|adj|lazy|líný
+perfecto|adj|perfect|dokonalý
+pesado|adj|heavy; tiresome|těžký; otravný
+plano|adj|flat|plochý
+poderoso|adj|powerful|mocný
+popular|adj|popular|oblíbený
+positivo|adj|positive|kladný
+precioso|adj|beautiful, precious|nádherný, vzácný
+preocupado|adj|worried|ustaraný
+preparado|adj|ready|připravený
+principal|adj|main|hlavní
+privado|adj|private|soukromý
+profundo|adj|deep|hluboký
+prohibido|adj|forbidden|zakázaný
+público|adj|public|veřejný
+puro|adj|pure|čistý
+querido|adj|dear|drahý, milý
+rápido|adj|fast|rychlý
+raro|adj|strange; rare|divný; vzácný
+recto|adj|straight|rovný
+redondo|adj|round|kulatý
+responsable|adj|responsible|zodpovědný
+ridículo|adj|ridiculous|směšný
+rubio|adj|blond|blonďatý
+sabio|adj|wise|moudrý
+sagrado|adj|sacred|posvátný
+salvaje|adj|wild|divoký
+sano|adj|healthy|zdravý
+satisfecho|adj|satisfied|spokojený
+seco|adj|dry|suchý
+secreto|adj|secret|tajný
+seguro|adj|safe; sure|bezpečný; jistý
+sencillo|adj|simple|jednoduchý
+sensible|adj|sensitive|citlivý
+serio|adj|serious|vážný
+severo|adj|severe|přísný
+silencioso|adj|silent|tichý
+simpático|adj|nice|sympatický
+simple|adj|simple|prostý
+sincero|adj|sincere|upřímný
+siniestro|adj|sinister|zlověstný
+sobrio|adj|sober|střízlivý
+solitario|adj|lonely|osamělý
+sombrío|adj|gloomy|ponurý
+sorprendido|adj|surprised|překvapený
+suave|adj|soft, smooth|měkký, hladký
+sucio|adj|dirty|špinavý
+suficiente|adj|enough|dostatečný
+superior|adj|upper, superior|horní, vyšší
+tierno|adj|tender|něžný
+tímido|adj|shy|plachý
+tonto|adj|silly, stupid|hloupý
+total|adj|total|úplný
+tranquilo|adj|calm|klidný
+terrible|adj|terrible|strašný
+típico|adj|typical|typický
+tremendo|adj|tremendous|ohromný
+urgente|adj|urgent|naléhavý
+útil|adj|useful|užitečný
+valiente|adj|brave|statečný
+variado|adj|varied|rozmanitý
+vario|adj|various|různý
+varios|adj|several|několik
+vasto|adj|vast|rozlehlý
+vecino|adj|neighbouring|sousední
+veloz|adj|swift|rychlý
+vivo|adj|alive; lively|živý; čilý
+vulgar|adj|vulgar|vulgární
+absolutamente|adv|absolutely|naprosto
+actualmente|adv|currently|v současnosti
+afortunadamente|adv|fortunately|naštěstí
+alegremente|adv|cheerfully|vesele
+amablemente|adv|kindly|laskavě
+antiguamente|adv|in the past|kdysi
+aparentemente|adv|apparently|zřejmě
+atentamente|adv|attentively|pozorně
+bruscamente|adv|abruptly|prudce
+claramente|adv|clearly|jasně
+completamente|adv|completely|úplně
+constantemente|adv|constantly|neustále
+cuidadosamente|adv|carefully|pečlivě
+desgraciadamente|adv|unfortunately|bohužel
+directamente|adv|directly|přímo
+efectivamente|adv|indeed|skutečně
+especialmente|adv|especially|zvláště
+evidentemente|adv|obviously|samozřejmě
+exactamente|adv|exactly|přesně
+fácilmente|adv|easily|snadno
+finalmente|adv|finally|nakonec
+francamente|adv|frankly|upřímně
+generalmente|adv|generally|obvykle
+gravemente|adv|seriously|vážně
+inmediatamente|adv|immediately|okamžitě
+justamente|adv|precisely|právě
+lentamente|adv|slowly|pomalu
+ligeramente|adv|slightly|lehce
+naturalmente|adv|naturally|přirozeně
+normalmente|adv|normally|normálně
+perfectamente|adv|perfectly|dokonale
+personalmente|adv|personally|osobně
+posiblemente|adv|possibly|možná
+precisamente|adv|precisely|právě
+probablemente|adv|probably|pravděpodobně
+profundamente|adv|deeply|hluboce
+rápidamente|adv|quickly|rychle
+realmente|adv|really|opravdu
+recientemente|adv|recently|nedávno
+seguramente|adv|surely|jistě
+sencillamente|adv|simply|prostě
+seriamente|adv|seriously|vážně
+silenciosamente|adv|silently|tiše
+simplemente|adv|simply|prostě
+sinceramente|adv|sincerely|upřímně
+solamente|adv|only|jen
+suavemente|adv|gently|jemně
+súbitamente|adv|suddenly|náhle
+suficientemente|adv|enough|dostatečně
+totalmente|adv|totally|úplně
+tranquilamente|adv|calmly|klidně
+tristemente|adv|sadly|smutně
+únicamente|adv|only|pouze
+verdaderamente|adv|truly|skutečně
+afuera|adv|outside|venku
+adentro|adv|inside|uvnitř
+adelante|adv|forward; come in!|dopředu; dále!
+atrás|adv|back, behind|zpět, vzadu
+anoche|adv|last night|včera večer
+anteayer|adv|the day before yesterday|předevčírem
+pasado mañana|adv|the day after tomorrow|pozítří
+enfrente|adv|opposite|naproti
+encima de|prep|on top of|na
+debajo de|prep|under|pod
+delante de|prep|in front of|před
+detrás de|prep|behind|za
+cerca de|prep|near|blízko
+lejos de|prep|far from|daleko od
+dentro de|prep|inside|uvnitř
+fuera de|prep|outside|mimo
+al lado de|prep|next to|vedle
+alrededor de|prep|around|kolem
+antes de|prep|before|před
+después de|prep|after|po
+a pesar de|prep|despite|navzdory
+en vez de|prep|instead of|místo
+a través de|prep|through|skrz
+acerca de|prep|about|o
+de nuevo|adv|again|znovu
+otra vez|adv|again|znovu
+a menudo|adv|often|často
+de vez en cuando|adv|from time to time|čas od času
+por fin|adv|at last|konečně
+por supuesto|adv|of course|samozřejmě
+desde luego|adv|of course|samozřejmě
+en seguida|adv|at once|hned
+poco a poco|adv|little by little|pomalu
+sobre todo|adv|above all|především
+por lo menos|adv|at least|alespoň
+al menos|adv|at least|aspoň
+en realidad|adv|actually|ve skutečnosti
+de hecho|adv|in fact|vlastně
+a lo mejor|adv|maybe|možná
+cada vez más|adv|more and more|stále více
+todavía no|adv|not yet|ještě ne
+ya no|adv|no longer|už ne
