@@ -1,0 +1,30 @@
+dell'|prep|of the (before vowel)|z (+ člen, před samohláskou)
+all'|prep|to the (before vowel)|k (+ člen, před samohláskou)
+dall'|prep|from the (before vowel)|od (+ člen, před samohláskou)
+nell'|prep|in the (before vowel)|v (+ člen, před samohláskou)
+sull'|prep|on the (before vowel)|na (+ člen, před samohláskou)
+c'|pron|there; us (before vowel)|tam; nás (před samohláskou)
+d'|prep|of (before vowel)|z (před samohláskou)
+m'|pron|me (before vowel)|mě, mi (před samohláskou)
+t'|pron|you (before vowel)|tě, ti (před samohláskou)
+s'|pron|himself, herself (before vowel)|se (před samohláskou)
+v'|pron|you; there (before vowel)|vás; tam (před samohláskou)
+n'|pron|of it (before vowel)|z toho (před samohláskou)
+quest'|det|this (before vowel)|tento (před samohláskou)
+quell'|det|that (before vowel)|ten (před samohláskou)
+anch'|adv|also (before vowel)|také (před samohláskou)
+com'|adv|how, as (before vowel)|jak (před samohláskou)
+dov'|adv|where (before vowel)|kde (před samohláskou)
+bell'|adj|beautiful (before vowel)|krásný (před samohláskou)
+sant'|adj|saint (before vowel)|svatý (před samohláskou)
+buon'|adj|good (f., before vowel)|dobrá (před samohláskou)
+nessun|adj|no (before noun)|žádný
+po'|adv|a bit (un po': a little)|trochu
+santo|adj|holy; saint (m.)|svatý; světec
+san|adj|saint (before name)|svatý
+gran|adj|great (before noun)|velký
+grande|adj|big|velký
+begli|adj|beautiful (m. pl.)|krásní
+bei|adj|beautiful (m. pl.)|krásní
+quel|det|that|ten
+è|v|is (essere)|je

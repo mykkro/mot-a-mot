@@ -50,6 +50,7 @@ h1 span{color:var(--red)}
   <div class="seg" role="group" aria-label="Dictionary language">
     <button id="lfr" aria-pressed="true">Français</button>
     <button id="les" aria-pressed="false">Español</button>
+    <button id="lit" aria-pressed="false">Italiano</button>
   </div>
 </header>
 <div class="bar">
@@ -309,6 +310,149 @@ ES.extra=(w,d,put,base)=>{
   }
 };
 
+/* ================= ITALIAN ================= */
+const IT={};
+IT.reflexive=h=>h.length>5?h.replace(/(ar|er|ir|r)si$/,(m,a)=>a==='r'?'rre':a+'e'):h;
+/* [present 6 | strong past stem (S+i, S+e, S+ero) or 'list:6' or 'reg' | future stem | subjunctive 'a/b' stems or 6 forms | participle | gerund | imperfect stem or '' | extras] */
+IT.IRR={
+ 'essere':['sono,sei,è,siamo,siete,sono','list:fui,fosti,fu,fummo,foste,furono','sar','sia,sia,sia,siamo,siate,siano','stato','essendo','','ero,eri,era,eravamo,eravate,erano,fossi,fosse,fossimo,foste,fossero,sii'],
+ 'avere':['ho,hai,ha,abbiamo,avete,hanno','ebb','avr','abbi','avuto','avendo','av','abbia,abbiano'],
+ 'fare':['faccio,fai,fa,facciamo,fate,fanno','fec','far','facci/facc','fatto','facendo','fac',"fa'"],
+ 'dire':['dico,dici,dice,diciamo,dite,dicono','diss','dir','dic/dic','detto','dicendo','dic',"di'"],
+ 'dare':['do,dai,dà,diamo,date,danno','list:diedi,desti,diede,demmo,deste,diedero','dar','di/di','dato','dando','','dette,dettero,dessi,desse,dessero'],
+ 'stare':['sto,stai,sta,stiamo,state,stanno','stett','star','sti/sti','stato','stando','','stessi,stesse,stessero'],
+ 'andare':['vado,vai,va,andiamo,andate,vanno','reg','andr','vad/and','andato','andando','',"va'"],
+ 'potere':['posso,puoi,può,possiamo,potete,possono','reg','potr','poss','potuto','potendo','',''],
+ 'volere':['voglio,vuoi,vuole,vogliamo,volete,vogliono','voll','vorr','vogli/vogl','voluto','volendo','',''],
+ 'dovere':['devo,devi,deve,dobbiamo,dovete,devono','reg','dovr','debb/dobb','dovuto','dovendo','','debbo,debbono'],
+ 'sapere':['so,sai,sa,sappiamo,sapete,sanno','sepp','sapr','sappi/sapp','saputo','sapendo','',''],
+ 'vedere':['vedo,vedi,vede,vediamo,vedete,vedono','vid','vedr','ved','visto','vedendo','','veduto'],
+ 'venire':['vengo,vieni,viene,veniamo,venite,vengono','venn','verr','veng/ven','venuto','venendo','',''],
+ 'tenere':['tengo,tieni,tiene,teniamo,tenete,tengono','tenn','terr','teng/ten','tenuto','tenendo','',''],
+ 'rimanere':['rimango,rimani,rimane,rimaniamo,rimanete,rimangono','rimas','rimarr','rimang/riman','rimasto','rimanendo','',''],
+ 'porre':['pongo,poni,pone,poniamo,ponete,pongono','pos','porr','pong/pon','posto','ponendo','pon',''],
+ 'durre':['duco,duci,duce,duciamo,ducete,ducono','duss','durr','duc','dotto','ducendo','duc',''],
+ 'trarre':['traggo,trai,trae,traiamo,traete,traggono','trass','trarr','tragg/tra','tratto','traendo','tra',''],
+ 'bere':['bevo,bevi,beve,beviamo,bevete,bevono','bevv','berr','bev','bevuto','bevendo','bev',''],
+ 'valere':['valgo,vali,vale,valiamo,valete,valgono','vals','varr','valg/val','valso','valendo','',''],
+ 'parere':['paio,pari,pare,paiamo,parete,paiono','parv','parr','pai/pai','parso','parendo','',''],
+ 'cadere':['cado,cadi,cade,cadiamo,cadete,cadono','cadd','cadr','cad','caduto','cadendo','',''],
+ 'sedere':['siedo,siedi,siede,sediamo,sedete,siedono','reg','seder','sied/sed','seduto','sedendo','',''],
+ 'uscire':['esco,esci,esce,usciamo,uscite,escono','reg','uscir','esc/usc','uscito','uscendo','',''],
+ 'salire':['salgo,sali,sale,saliamo,salite,salgono','reg','salir','salg/sal','salito','salendo','',''],
+ 'morire':['muoio,muori,muore,moriamo,morite,muoiono','reg','morr','muoi/mor','morto','morendo','','morirò,morirà'],
+ 'apparire':['appaio,appari,appare,appariamo,apparite,appaiono','apparv','apparir','appai/appar','apparso','apparendo','','apparsi'],
+ 'aprire':['apro,apri,apre,apriamo,aprite,aprono','reg','aprir','apr','aperto','aprendo','','apersi,aperse'],
+ 'coprire':['copro,copri,copre,copriamo,coprite,coprono','reg','coprir','copr','coperto','coprendo','',''],
+ 'offrire':['offro,offri,offre,offriamo,offrite,offrono','reg','offrir','offr','offerto','offrendo','','offersi,offerse'],
+ 'soffrire':['soffro,soffri,soffre,soffriamo,soffrite,soffrono','reg','soffrir','soffr','sofferto','soffrendo','','soffersi,sofferse'],
+ 'nascere':['nasco,nasci,nasce,nasciamo,nascete,nascono','nacqu','nascer','nasc','nato','nascendo','',''],
+ 'conoscere':['conosco,conosci,conosce,conosciamo,conoscete,conoscono','conobb','conoscer','conosc','conosciuto','conoscendo','',''],
+ 'crescere':['cresco,cresci,cresce,cresciamo,crescete,crescono','crebb','crescer','cresc','cresciuto','crescendo','',''],
+ 'vivere':['vivo,vivi,vive,viviamo,vivete,vivono','viss','vivr','viv','vissuto','vivendo','',''],
+ 'piacere':['piaccio,piaci,piace,piacciamo,piacete,piacciono','piacqu','piacer','piacci/piacc','piaciuto','piacendo','',''],
+ 'tacere':['taccio,taci,tace,tacciamo,tacete,tacciono','tacqu','tacer','tacci/tacc','taciuto','tacendo','',''],
+ 'giacere':['giaccio,giaci,giace,giacciamo,giacete,giacciono','giacqu','giacer','giacci/giacc','giaciuto','giacendo','',''],
+ 'cuocere':['cuocio,cuoci,cuoce,cuociamo,cuocete,cuociono','coss','cuocer','cuoci','cotto','cuocendo','',''],
+ 'scuotere':['scuoto,scuoti,scuote,scuotiamo,scuotete,scuotono','scoss','scuoter','scuot','scosso','scuotendo','',''],
+ 'muovere':['muovo,muovi,muove,muoviamo,muovete,muovono','moss','muover','muov','mosso','muovendo','',''],
+ 'mettere':['metto,metti,mette,mettiamo,mettete,mettono','mis','metter','mett','messo','mettendo','',''],
+ 'prendere':['prendo,prendi,prende,prendiamo,prendete,prendono','pres','prender','prend','preso','prendendo','',''],
+ 'rendere':['rendo,rendi,rende,rendiamo,rendete,rendono','res','render','rend','reso','rendendo','',''],
+ 'scendere':['scendo,scendi,scende,scendiamo,scendete,scendono','sces','scender','scend','sceso','scendendo','',''],
+ 'cendere':['cendo,cendi,cende,cendiamo,cendete,cendono','ces','cender','cend','ceso','cendendo','',''],
+ 'pendere':['pendo,pendi,pende,pendiamo,pendete,pendono','pes','pender','pend','peso','pendendo','',''],
+ 'tendere':['tendo,tendi,tende,tendiamo,tendete,tendono','tes','tender','tend','teso','tendendo','',''],
+ 'fendere':['fendo,fendi,fende,fendiamo,fendete,fendono','fes','fender','fend','feso','fendendo','',''],
+ 'chiedere':['chiedo,chiedi,chiede,chiediamo,chiedete,chiedono','chies','chieder','chied','chiesto','chiedendo','',''],
+ 'spondere':['spondo,spondi,sponde,spondiamo,spondete,spondono','spos','sponder','spond','sposto','spondendo','',''],
+ 'nascondere':['nascondo,nascondi,nasconde,nascondiamo,nascondete,nascondono','nascos','nasconder','nascond','nascosto','nascondendo','',''],
+ 'fondere':['fondo,fondi,fonde,fondiamo,fondete,fondono','fus','fonder','fond','fuso','fondendo','',''],
+ 'chiudere':['chiudo,chiudi,chiude,chiudiamo,chiudete,chiudono','chius','chiuder','chiud','chiuso','chiudendo','',''],
+ 'cludere':['cludo,cludi,clude,cludiamo,cludete,cludono','clus','cluder','clud','cluso','cludendo','',''],
+ 'ludere':['ludo,ludi,lude,ludiamo,ludete,ludono','lus','luder','lud','luso','ludendo','',''],
+ 'ridere':['rido,ridi,ride,ridiamo,ridete,ridono','ris','rider','rid','riso','ridendo','',''],
+ 'cidere':['cido,cidi,cide,cidiamo,cidete,cidono','cis','cider','cid','ciso','cidendo','',''],
+ 'videre':['vido,vidi,vide,vidiamo,videte,vidono','vis','vider','vid','viso','videndo','',''],
+ 'correre':['corro,corri,corre,corriamo,correte,corrono','cors','correr','corr','corso','correndo','',''],
+ 'perdere':['perdo,perdi,perde,perdiamo,perdete,perdono','pers','perder','perd','perso','perdendo','','perduto'],
+ 'mordere':['mordo,mordi,morde,mordiamo,mordete,mordono','mors','morder','mord','morso','mordendo','',''],
+ 'scrivere':['scrivo,scrivi,scrive,scriviamo,scrivete,scrivono','scriss','scriver','scriv','scritto','scrivendo','',''],
+ 'leggere':['leggo,leggi,legge,leggiamo,leggete,leggono','less','legger','legg','letto','leggendo','',''],
+ 'reggere':['reggo,reggi,regge,reggiamo,reggete,reggono','ress','regger','regg','retto','reggendo','',''],
+ 'struggere':['struggo,struggi,strugge,struggiamo,struggete,struggono','struss','strugger','strugg','strutto','struggendo','',''],
+ 'teggere':['teggo,teggi,tegge,teggiamo,teggete,teggono','tess','tegger','tegg','tetto','teggendo','',''],
+ 'friggere':['friggo,friggi,frigge,friggiamo,friggete,friggono','friss','frigger','frigg','fritto','friggendo','',''],
+ 'figgere':['figgo,figgi,figge,figgiamo,figgete,figgono','fiss','figger','figg','fitto','figgendo','',''],
+ 'rigere':['rigo,rigi,rige,rigiamo,rigete,rigono','ress','riger','rig','retto','rigendo','',''],
+ 'mergere':['mergo,mergi,merge,mergiamo,mergete,mergono','mers','merger','merg','merso','mergendo','',''],
+ 'spargere':['spargo,spargi,sparge,spargiamo,spargete,spargono','spars','sparger','sparg','sparso','spargendo','',''],
+ 'orgere':['orgo,orgi,orge,orgiamo,orgete,orgono','ors','orger','org','orto','orgendo','',''],
+ 'ngere':['ngo,ngi,nge,ngiamo,ngete,ngono','ns','nger','ng','nto','ngendo','',''],
+ 'stringere':['stringo,stringi,stringe,stringiamo,stringete,stringono','strins','stringer','string','stretto','stringendo','',''],
+ 'vincere':['vinco,vinci,vince,vinciamo,vincete,vincono','vins','vincer','vinc','vinto','vincendo','',''],
+ 'volgere':['volgo,volgi,volge,volgiamo,volgete,volgono','vols','volger','volg','volto','volgendo','',''],
+ 'gliere':['lgo,gli,glie,gliamo,gliete,lgono','ls','glier','lg/gli','lto','gliendo','',''],
+ 'rompere':['rompo,rompi,rompe,rompiamo,rompete,rompono','rupp','romper','romp','rotto','rompendo','',''],
+ 'primere':['primo,primi,prime,primiamo,primete,primono','press','primer','prim','presso','primendo','',''],
+ 'cedere':['cedo,cedi,cede,cediamo,cedete,cedono','cess','ceder','ced','cesso','cedendo','','ceduto'],
+ 'cutere':['cuto,cuti,cute,cutiamo,cutete,cutono','cuss','cuter','cut','cusso','cutendo','',''],
+ 'spegnere':['spengo,spegni,spegne,spegniamo,spegnete,spengono','spens','spegner','speng/spegn','spento','spegnendo','',''],
+ 'piangere':['piango,piangi,piange,piangiamo,piangete,piangono','pians','pianger','piang','pianto','piangendo','',''],
+ 'fingere':['fingo,fingi,finge,fingiamo,fingete,fingono','fins','finger','fing','finto','fingendo','',''],
+};
+IT.EXACT_ONLY=new Set(['dare','stare','dire','andare','bere','essere','avere','parere','fare','ngere']);
+const itAcc=s=>s;
+IT.forms=sp=>{
+  const [pr,ps,fu,sj,pp,ge,im,ex]=sp,f=[];
+  f.push(...pr.split(','));
+  if(ps.startsWith('list:'))f.push(...ps.slice(5).split(','));
+  else if(ps!=='reg')f.push(ps+'i',ps+'e',ps+'ero');
+  ['ò','ai','à','emo','ete','anno','ei','esti','ebbe','emmo','este','ebbero'].forEach(e=>f.push(fu+e));
+  if(sj.includes(','))f.push(...sj.split(','));
+  else{const [a,b=a]=sj.split('/');['a','ano'].forEach(e=>f.push(a+e));['iamo','iate'].forEach(e=>f.push(b+e))}
+  f.push(pp,pp.replace(/o$/,'a'),pp.replace(/o$/,'i'),pp.replace(/o$/,'e'),ge);
+  if(im)['evo','evi','eva','evamo','evate','evano','essi','esse','essimo','este','essero','esti','emmo'].forEach(e=>f.push(im+e));
+  if(ex)f.push(...ex.split(','));
+  return f;
+};
+IT.ENDS=[
+ ['are','o i a iamo ate ano avo avi ava avamo avate avano ai asti ò ammo aste arono erò erai erà eremo erete eranno erei eresti erebbe eremmo ereste erebbero ino iate assi asse assimo assero ando ato ata ati ate are'.split(' ')],
+ ['ere','o i e iamo ete ono evo evi eva evamo evate evano ei etti esti é ette emmo este erono ettero erò erai erà eremo erete eranno erei eresti erebbe eremmo ereste erebbero a ano iate essi esse essimo essero endo uto uta uti ute ere'.split(' ')],
+ ['ire','o i e iamo ite ono isco isci isce iscono ivo ivi iva ivamo ivate ivano ii isti ì immo iste irono irò irai irà iremo irete iranno irei iresti irebbe iremmo ireste irebbero a ano isca iscano iate issi isse issimo issero endo ito ita iti ite ire'.split(' ')]];
+IT.stems=s=>{const v=new Set([s]);v.add(s.replace(/ch$/,'c'));v.add(s.replace(/gh$/,'g'));if(/[cg]$/.test(s))v.add(s+'i');if(!s.endsWith('i'))v.add(s+'i');return v};
+IT.NOM=[[/chi$/,'co'],[/ghi$/,'go'],[/che$/,'ca'],[/ghe$/,'ga'],[/che$/,'co'],[/ghe$/,'go'],[/ci$/,'co'],[/gi$/,'go'],[/ce$/,'cia'],[/ge$/,'gia'],[/i$/,'io'],[/i$/,'o'],[/i$/,'e'],[/i$/,'a'],[/e$/,'a'],[/e$/,'o'],[/a$/,'o'],[/issim[oaie]$/,'o'],[/issim[oaie]$/,'e'],[/in[oaie]$/,'o'],[/in[oaie]$/,'a'],[/ett[oaie]$/,'o'],[/ett[oaie]$/,'a'],[/on[ei]$/,'one'],[/acci[oa]$/,'o']];
+IT.X={'uomini':'uomo','mani':'mano','uova':'uovo','ossa':'osso','braccia':'braccio','dita':'dito','labbra':'labbro','ginocchia':'ginocchio','lenzuola':'lenzuolo','paia':'paio','mura':'muro','buoi':'bue','dèi':'dio','begli':'bello','bei':'bello','belle':'bello','quegli':'quello','quei':'quello','dimmi':'dire','dimmelo':'dire','dillo':'dire','fammi':'fare','fallo':'fare','dammi':'dare','dammelo':'dare','dallo':'dare','vattene':'andare','stammi':'stare','miglior':'migliore','buona':'buono'};
+IT.CLITIC=/(glielo|gliela|glieli|gliele|gliene|melo|mela|meli|mele|mene|telo|tela|teli|tene|selo|sela|sene|celo|cene|velo|vene|mi|ti|si|ci|vi|lo|la|li|le|ne|gli)$/;
+IT.ELI=/^(l|un|dell|all|dall|nell|sull|coll|quest|quell|c|d|m|t|s|v|n|anch|com|dov|bell|sant|buon|tutt|nessun|grand)'(.+)$/;
+IT.tokens=(text,d)=>{
+  const t=norm(text).replace(/[«»“”"()\[\]{}.,;:!?…—–]/g,' ');
+  const raw=t.match(/[\p{L}0-9]+(?:['-][\p{L}0-9]*)*/gu)||[];const res=[];
+  for(let w of raw){
+    w=w.replace(/^-+|-+$/g,'');if(!w)continue;
+    if(d.has(w)||d.irr.has(w)){res.push(w);continue}
+    const m=w.match(IT.ELI);
+    if(m){res.push(m[1]+"'");w=m[2];if(!w)continue}
+    if(w.includes('-')&&!d.has(w)){for(const p of w.split('-'))if(p)res.push(p)}else res.push(w.replace(/'$/,"'"));
+  }
+  return res;
+};
+/* attached pronouns: guardandolo → guardare, vederlo → vedere, porlo → porre */
+IT.extra=(w,d,put,base)=>{
+  let s=w;
+  for(let k=0;k<2;k++){
+    const m=s.match(IT.CLITIC);if(!m||s.length-m[1].length<2)break;
+    s=s.slice(0,-m[1].length);
+    const cands=new Set([s]);
+    if(/(ar|er|ir)$/.test(s))cands.add(s+'e');
+    if(/r$/.test(s))cands.add(s+'re');
+    for(const c of cands){
+      if(d.isVerb(c)){put(c,'verb form');continue}
+      for(const [l] of base(c,true))if(d.isVerb(l))put(l,'verb form');
+    }
+  }
+};
+
 /* ================= generic lemmatizer, driven by the language module ================= */
 function buildIrr(L,d){
   const sufs=Object.keys(L.IRR).sort((a,b)=>b.length-a.length);
@@ -344,7 +488,9 @@ const LANGS={
   fr:{L:FR,file:'dict.json',name:'French',voice:'fr-FR',ex:["était","s'approcha","baguettes","qu'elle","Poudlard","yeux","murmura-t-il","balai"],
       hint:'Type any French word — conjugated verbs, plurals and feminine forms are traced back to the dictionary form. Paste a whole sentence to gloss every word. No match? Your query is also searched in the English and Czech translations.'},
   es:{L:ES,file:'dict-es.json',name:'Spanish',voice:'es-ES',ex:["estaba","dijeron","mirándola","tuvieron","felices","pueden","hizo","dímelo"],
-      hint:'Type any Spanish word — conjugated verbs (also with attached pronouns, like dímelo), plurals and feminine forms are traced back to the dictionary form. Paste a whole sentence to gloss every word. No match? Your query is also searched in the English and Czech translations.'}
+      hint:'Type any Spanish word — conjugated verbs (also with attached pronouns, like dímelo), plurals and feminine forms are traced back to the dictionary form. Paste a whole sentence to gloss every word. No match? Your query is also searched in the English and Czech translations.'},
+  it:{L:IT,file:'dict-it.json',name:'Italian',voice:'it-IT',ex:["fece","dissero","guardandolo","uomini","bellissima","dell'acqua","sorrise","Grifondoro"],
+      hint:'Type any Italian word — conjugated verbs (including the passato remoto and attached pronouns, like guardandolo), plurals, feminine and elided forms (l’amico) are traced back to the dictionary form. Paste a whole sentence to gloss every word. No match? Your query is also searched in the English and Czech translations.'}
 };
 let cur=null,dict=null;
 const cache={};
@@ -359,7 +505,7 @@ async function load(code){
 }
 async function setLang(code,keepQuery){
   if(!LANGS[code])code='fr';
-  $('#lfr').setAttribute('aria-pressed',code==='fr');$('#les').setAttribute('aria-pressed',code==='es');
+  for(const c of Object.keys(LANGS))$('#l'+c).setAttribute('aria-pressed',code===c);
   document.documentElement.lang=code;store.set('mam-lang',code);
   if(location.hash.slice(1)!==code){try{history.replaceState(null,'','#'+code)}catch(e){}}
   q.disabled=true;
@@ -425,8 +571,7 @@ let tm,rt;
 q.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(render,90);clearTimeout(rt);rt=setTimeout(remember,1500)});
 function remember(){const w=norm(q.value);if(!w||!cur||w.length>40||w.split(/\s+/).length>2)return;const k='mam-recent-'+cur;const r=store.get(k,[]).filter(x=>x!==w);r.unshift(w);store.set(k,r.slice(0,12))}
 $('#clear').onclick=()=>{q.value='';render();q.focus()};
-$('#lfr').onclick=()=>{if(cur!=='fr')setLang('fr')};
-$('#les').onclick=()=>{if(cur!=='es')setLang('es')};
+for(const c of Object.keys(LANGS))$('#l'+c).onclick=()=>{if(cur!==c)setLang(c)};
 window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(LANGS[h]&&h!==cur)setLang(h)});
 document.addEventListener('click',e=>{
   const c=e.target.closest('[data-w]');if(c){q.value=c.dataset.w;render();remember();window.scrollTo({top:0});return}

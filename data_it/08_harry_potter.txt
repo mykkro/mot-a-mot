@@ -1,0 +1,170 @@
+Hogwarts|hp|Hogwarts|Bradavice
+Babbano|hp|Muggle|mudla
+babbano|adj|Muggle (adj.)|mudlovský
+Grifondoro|hp|Gryffindor|Nebelvír
+Serpeverde|hp|Slytherin|Zmijozel
+Tassorosso|hp|Hufflepuff|Mrzimor
+Corvonero|hp|Ravenclaw|Havraspár
+Cappello Parlante|hp|Sorting Hat|Moudrý klobouk
+Quidditch|hp|Quidditch|famfrpál
+Boccino d'Oro|hp|Golden Snitch|Zlatonka
+Boccino|hp|Snitch|Zlatonka
+Pluffa|hp|Quaffle|Camrál
+Bolide|hp|Bludger|Potlouk
+Cercatore|hp|Seeker|chytač
+Battitore|hp|Beater|odrážeč
+Portiere|hp|Keeper|brankář
+Cacciatore|hp|Chaser; hunter|střelec; lovec
+Piton|hp|Snape|Snape
+Silente|hp|Dumbledore|Brumbál
+Voldemort|hp|Voldemort|Voldemort
+Tu-Sai-Chi|hp|You-Know-Who|Ty-víš-kdo
+Colui-Che-Non-Deve-Essere-Nominato|hp|He-Who-Must-Not-Be-Named|Ten, jehož jméno nesmíme vyslovit
+Riddle|hp|Riddle|Raddle
+Mangiamorte|hp|Death Eater|Smrtijed
+Dissennatore|hp|Dementor|mozkomor
+Hogsmeade|hp|Hogsmeade|Prasinky
+Diagon Alley|hp|Diagon Alley|Příčná ulice
+Notturn Alley|hp|Knockturn Alley|Obrtlá ulice
+Gringott|hp|Gringotts|Gringottovi
+galeone|hp|Galleon|galeon
+falce|hp|Sickle; scythe|srpec; kosa
+zellino|hp|Knut|svrček
+Ministero della Magia|hp|Ministry of Magic|Ministerstvo kouzel
+Azkaban|hp|Azkaban|Azkaban
+Sanguesporco|hp|Mudblood (slur)|mudlovská šmejdka
+Purosangue|hp|pure-blood|čistokrevný
+Mezzosangue|hp|half-blood|dvojí krve
+Magonò|hp|Squib|moták
+Giratempo|hp|Time-Turner|obraceč času
+Mappa del Malandrino|hp|Marauder's Map|Pobertův plánek
+malandrino|m|rascal|lump, poberta
+Mantello dell'Invisibilità|hp|Invisibility Cloak|neviditelný plášť
+Specchio delle Brame|hp|Mirror of Erised|Zrcadlo z Erisedu
+Pietra Filosofale|hp|Philosopher's Stone|Kámen mudrců
+Nimbus|hp|Nimbus|Nimbus
+Firebolt|hp|Firebolt|Kulový blesk
+Strillettera|hp|Howler|hulákající dopis
+Ricordella|hp|Remembrall|pamatovák
+Burrobirra|hp|Butterbeer|máslový ležák
+Gelatine Tuttigusti+1|hp|Every-Flavour Beans|Bertíkovy fazolky
+Cioccorana|hp|Chocolate Frog|čokoládová žabka
+Polvere Volante|hp|Floo Powder|letax
+Passaporta|hp|Portkey|přenášedlo
+smaterializzarsi|hp|to Disapparate|přemístit se (odněkud)
+materializzarsi|hp|to Apparate|přemístit se (někam)
+Thestral|hp|Thestral|testrál
+Ippogrifo|hp|Hippogriff|hipogryf
+Molliccio|hp|Boggart|bubák
+Patronus|hp|Patronus|Patron
+Horcrux|hp|Horcrux|viteál
+Mandragola|hp|Mandrake|mandragora
+Platano Picchiatore|hp|Whomping Willow|vrba mlátička
+Foresta Proibita|hp|Forbidden Forest|Zapovězený les
+Sala Grande|hp|Great Hall|Velká síň
+Camera dei Segreti|hp|Chamber of Secrets|Tajemná komnata
+sala comune|hp|common room|společenská místnost
+Erbologia|hp|Herbology|bylinkářství
+Trasfigurazione|hp|Transfiguration|přeměňování
+Pozioni|hp|Potions|lektvary
+Incantesimi|hp|Charms|kouzelné formule
+Difesa contro le Arti Oscure|hp|Defence Against the Dark Arts|obrana proti černé magii
+Arti Oscure|hp|Dark Arts|černá magie
+Divinazione|hp|Divination|jasnovidectví
+Cura delle Creature Magiche|hp|Care of Magical Creatures|péče o kouzelné tvory
+Storia della Magia|hp|History of Magic|dějiny čar a kouzel
+Gazza|hp|Filch|Filch
+Mrs Purr|hp|Mrs Norris|paní Norrisová
+Pix|hp|Peeves|Protiva
+Nick-Quasi-Senza-Testa|hp|Nearly Headless Nick|Skoro bezhlavý Nick
+Barone Sanguinario|hp|Bloody Baron|Krvavý baron
+Mirtilla Malcontenta|hp|Moaning Myrtle|Ufňukaná Uršula
+Malfoy|hp|Malfoy|Malfoy
+Draco|hp|Draco|Draco
+Weasley|hp|Weasley|Weasley
+Paciock|hp|Longbottom (Neville)|Longbottom
+Dursley|hp|Dursley|Dursley
+Edvige|hp|Hedwig|Hedvika
+Crosta|hp|Scabbers|Prašivka
+Grattastinchi|hp|Crookshanks|Křivonožka
+Fuffi|hp|Fluffy|Chloupek
+Codaliscia|hp|Wormtail|Červíček
+Felpato|hp|Padfoot|Tichošlápek
+Lunastorta|hp|Moony|Náměsíčník
+Ramoso|hp|Prongs|Dvanácterák
+Fanny|hp|Fawkes|Fawkes
+Allock|hp|Lockhart|Lockhart
+Sprite|hp|Sprout|Prýtová
+Vitious|hp|Flitwick|Kratiknot
+Cooman|hp|Trelawney|Trelawneyová
+Madama Bumb|hp|Madam Hooch|madame Hoochová
+Madama Chips|hp|Madam Pomfrey|madame Pomfreyová
+Caramell|hp|Fudge|Popletal
+Kreacher|hp|Kreacher|Krátura
+Fierobecco|hp|Buckbeak|Klofan
+Thor|hp|Fang|Tesák
+elfo domestico|hp|house-elf|domácí skřítek
+folletto|m|goblin; elf|skřet; skřítek
+centauro|m|centaur|kentaur
+troll|m|troll|troll
+basilisco|m|basilisk|bazilišek
+unicorno|m|unicorn|jednorožec
+lupo mannaro|m|werewolf|vlkodlak
+bacchetta magica|hp|magic wand|kouzelnická hůlka
+piuma di fenice|hp|phoenix feather|pero fénixe
+crine di unicorno|hp|unicorn hair|žíně z jednorožce
+Pozione Polisucco|hp|Polyjuice Potion|mnoholičný lektvar
+Veritaserum|hp|Veritaserum|veritasérum
+Gazzetta del Profeta|hp|Daily Prophet|Denní věštec
+Cavillo|hp|The Quibbler|Jinotaj
+Espresso per Hogwarts|hp|Hogwarts Express|Bradavický expres
+binario nove e tre quarti|hp|Platform 9 3/4|nástupiště 9 a 3/4
+Mielandia|hp|Honeydukes|Medový ráj
+Tre Manici di Scopa|hp|Three Broomsticks|U Tří košťat
+Testa di Porco|hp|Hog's Head|U Prasečí hlavy
+Stamberga Strillante|hp|Shrieking Shack|Chroptící chýše
+la Tana|hp|the Burrow|Doupě
+tana|f|den, burrow|doupě, nora
+Ordine della Fenice|hp|Order of the Phoenix|Fénixův řád
+Esercito di Silente|hp|Dumbledore's Army|Brumbálova armáda
+Calice di Fuoco|hp|Goblet of Fire|Ohnivý pohár
+Torneo Tremaghi|hp|Triwizard Tournament|Turnaj tří kouzelníků
+Auror|hp|Auror|bystrozor
+Serpentese|hp|Parseltongue|hadí jazyk
+Rettilofono|hp|Parselmouth|hadí jazyk (osoba)
+Marchio Nero|hp|Dark Mark|Znamení zla
+Signore Oscuro|hp|Dark Lord|Pán zla
+Ragazzo Sopravvissuto|hp|Boy Who Lived|chlapec, který přežil
+Doni della Morte|hp|Deathly Hallows|relikvie smrti
+Bacchetta di Sambuco|hp|Elder Wand|Bezová hůlka
+Pensatoio|hp|Pensieve|myslánka
+Paiolo Magico|hp|Leaky Cauldron|Děravý kotel
+paiolo|m|cauldron|kotlík
+calderone|m|cauldron|kotel
+mago|m|wizard|kouzelník
+strega|f|witch|čarodějnice
+stregoneria|f|witchcraft|čarodějnictví
+maledizione|f|curse|kletba
+fattura|f|jinx; invoice|uhranutí; faktura
+incantesimo|m|charm, spell|kouzlo
+controincantesimo|m|counter-spell|protikouzlo
+Maledizione Senza Perdono|hp|Unforgivable Curse|kletba, která se nepromíjí
+scopa volante|hp|flying broomstick|létající koště
+gufo|m|owl|sova
+civetta|f|owl|sova
+gufiera|hp|Owlery|sovinec
+punizione|f|punishment; detention|trest
+punti|mpl|points|body
+dormitorio|m|dormitory|ložnice
+parola d'ordine|f|password|heslo
+prefetto|m|prefect|prefekt
+Caposcuola|hp|Head Boy/Girl|primus
+G.U.F.O.|hp|O.W.L.|NKÚ
+M.A.G.O.|hp|N.E.W.T.|OVCE
+giuro solennemente di non avere buone intenzioni|hp|I solemnly swear that I am up to no good|Slavnostně přísahám, že jsem připraven ke každé špatnosti
+fatto il misfatto|hp|mischief managed|neplecha ukončena
+misfatto|m|misdeed|neplecha
+cicatrice a forma di saetta|hp|lightning-bolt scar|jizva ve tvaru blesku
+saetta|f|lightning bolt|blesk
+sgabuzzino sotto le scale|hp|cupboard under the stairs|přístěnek pod schody
+sgabuzzino|m|cupboard, closet|přístěnek

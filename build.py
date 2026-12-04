@@ -37,3 +37,4 @@ def build(src, out):
 
 build('data', 'dict.json')
 build('data_es', 'dict-es.json')
+build('data_it', 'dict-it.json')

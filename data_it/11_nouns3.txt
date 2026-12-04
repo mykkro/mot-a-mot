@@ -1,0 +1,377 @@
+abbonamento|m|subscription; season ticket|předplatné; permanentka
+accappatoio|m|bathrobe|župan
+acconciatura|f|hairstyle|účes
+accendino|m|lighter|zapalovač
+accoglienza|f|welcome|přijetí
+acquario|m|aquarium|akvárium
+adesivo|m|sticker|nálepka
+adolescente|mf|teenager|teenager
+affitto|m|rent|nájem
+agenda|f|diary|diář
+allenatore|m|coach|trenér
+allenamento|m|training|trénink
+allievo|m|student|žák
+ambasciatore|m|ambassador|velvyslanec
+amministrazione|f|administration|správa
+ammiraglio|m|admiral|admirál
+analisi|f|analysis; test|rozbor; vyšetření
+annuncio|m|announcement, ad|oznámení, inzerát
+apribottiglie|m|bottle opener|otvírák
+arbitro|m|referee|rozhodčí
+architetto|m|architect|architekt
+arredamento|m|furniture|zařízení
+articolo|m|article|článek
+ascesa|f|rise|vzestup
+asilo|m|nursery school; asylum|školka; azyl
+assegno|m|cheque|šek
+assicurazione|f|insurance|pojištění
+assistente|mf|assistant|asistent
+associazione|f|association|sdružení
+astronauta|mf|astronaut|astronaut
+atleta|mf|athlete|sportovec
+atletica|f|athletics|atletika
+attività|f|activity|aktivita
+autista|m|chauffeur|šofér
+autobiografia|f|autobiography|autobiografie
+autografo|m|autograph|autogram
+autostrada|f|highway|dálnice
+avviso|m|notice|oznámení
+bagagliaio|m|car boot|kufr auta
+ballerino|m|dancer|tanečník
+bancarella|f|stall|stánek
+bancomat|m|cash machine|bankomat
+barista|mf|barman|barman
+basket|m|basketball|basketbal
+battesimo|m|christening|křest
+benzinaio|m|petrol station attendant|pumpař
+biglietteria|f|box office|pokladna
+binocolo|m|binoculars|dalekohled
+birreria|f|pub|pivnice
+bloc-notes|m|notepad|poznámkový blok
+bollette|fpl|bills|účty
+bollo|m|stamp|kolek
+borsa di studio|f|scholarship|stipendium
+borsetta|f|handbag|kabelka
+bottegaio|m|shopkeeper|obchodník
+brochure|f|brochure|brožura
+buono|m|voucher|poukázka
+bustina|f|sachet|sáček
+calciatore|m|footballer|fotbalista
+calcolatrice|f|calculator|kalkulačka
+calendario|m|calendar|kalendář
+cambiamento|m|change|změna
+campeggio|m|campsite|kemp
+campionato|m|championship|mistrovství
+campione|m|champion; sample|šampion; vzorek
+candidato|m|candidate|kandidát
+canotto|m|dinghy|člun
+capitale|f|capital (city)|hlavní město
+capoufficio|m|office manager|vedoucí kanceláře
+caricabatterie|m|charger|nabíječka
+cartella|f|folder; school bag|složka; aktovka
+cartone|m|cardboard; cartoon|karton; kreslený film
+casco|m|helmet|helma
+cassiere|m|cashier|pokladník
+catalogo|m|catalogue|katalog
+categoria|f|category|kategorie
+cavatappi|m|corkscrew|vývrtka
+celebrità|f|celebrity|celebrita
+centimetro|m|centimetre|centimetr
+centro commerciale|m|shopping centre|nákupní centrum
+certificato|m|certificate|osvědčení
+chirurgo|m|surgeon|chirurg
+cinema|m|cinema|kino
+cintura di sicurezza|f|seat belt|bezpečnostní pás
+circo|m|circus|cirkus
+cittadino|m|citizen|občan
+classifica|f|ranking|žebříček
+clinica|f|clinic|klinika
+codice|m|code|kód
+cognato|m|brother-in-law|švagr
+cognata|f|sister-in-law|švagrová
+collega|mf|colleague|kolega
+colloquio|m|interview|pohovor
+commedia|f|comedy|komedie
+commerciante|mf|trader|obchodník
+commesso|m|shop assistant|prodavač
+commissario|m|police inspector|komisař
+compagnia|f|company|společnost
+compositore|m|composer|skladatel
+concerto|m|concert|koncert
+concorso|m|competition|soutěž
+condominio|m|block of flats|činžovní dům
+conferenza|f|conference; lecture|konference; přednáška
+consumatore|m|consumer|spotřebitel
+contadino|m|farmer|zemědělec
+contratto|m|contract|smlouva
+coperto|m|cover charge|kuvert
+coppia|f|couple|pár
+corso|m|course; main street|kurz; třída
+cortometraggio|m|short film|krátký film
+cosmetico|m|cosmetic|kosmetika
+costo|m|cost|cena
+cruciverba|m|crossword|křížovka
+cuffie|fpl|headphones|sluchátka
+dattilografa|f|typist|písařka
+delegato|m|delegate|delegát
+deposito|m|deposit; warehouse|záloha; sklad
+deputato|m|MP|poslanec
+destinatario|m|addressee|adresát
+detersivo|m|detergent|prací prostředek
+dichiarazione|f|statement|prohlášení
+dieta|f|diet|dieta
+dipendente|mf|employee|zaměstnanec
+diploma|m|diploma|diplom
+direzione|f|direction; management|směr; vedení
+disco|m|record|deska
+dischetto|m|floppy disk|disketa
+discoteca|f|nightclub|diskotéka
+distributore|m|petrol station; dispenser|benzínka; automat
+documento|m|document|doklad
+dogana|f|customs|celnice
+domicilio|m|address|bydliště
+dopobarba|m|aftershave|voda po holení
+dottoressa|f|doctor (f.)|lékařka
+edicola|f|newsstand|novinový stánek
+editore|m|publisher|nakladatel
+elenco|m|list|seznam
+elettricità|f|electricity|elektřina
+elettrodomestico|m|household appliance|domácí spotřebič
+emittente|f|broadcaster|vysílač
+enciclopedia|f|encyclopedia|encyklopedie
+entrata|f|entrance|vchod
+equipaggio|m|crew|posádka
+esercizio|m|exercise|cvičení
+esposizione|f|exhibition|výstava
+etichetta|f|label|štítek
+etto|m|100 grams|deset deka
+fabbricante|m|manufacturer|výrobce
+facoltà|f|faculty|fakulta
+farmaco|m|drug|lék
+fattura|f|invoice|faktura
+ferie|fpl|holidays|dovolená
+ferrovia|f|railway|železnice
+fidanzato|m|fiancé, boyfriend|snoubenec, přítel
+fidanzata|f|fiancée, girlfriend|snoubenka, přítelkyně
+filiale|f|branch|pobočka
+film|m|film|film
+finanza|f|finance|finance
+fine settimana|m|weekend|víkend
+fioraio|m|florist|květinář
+firma|f|signature|podpis
+fisica|f|physics|fyzika
+fotocopia|f|photocopy|fotokopie
+fotografia|f|photograph|fotografie
+fotografo|m|photographer|fotograf
+francobollo|m|stamp|známka
+frigorifero|m|refrigerator|lednička
+fumatore|m|smoker|kuřák
+fumetto|m|comic|komiks
+furgone|m|van|dodávka
+galleria d'arte|f|art gallery|galerie
+gara|f|race, competition|závod
+garanzia|f|guarantee|záruka
+gelateria|f|ice-cream parlour|zmrzlinárna
+geografia|f|geography|zeměpis
+gestore|m|manager|správce
+ginnastica|f|gymnastics; exercise|gymnastika; cvičení
+giocattolo|m|toy|hračka
+giocatore|m|player|hráč
+giornalaio|m|newsagent|trafikant
+grammatica|f|grammar|gramatika
+grattacielo|m|skyscraper|mrakodrap
+guida|f|guide|průvodce
+idraulico|m|plumber|instalatér
+impermeabile|m|mac|pláštěnka
+impianto|m|system, plant|zařízení
+incarico|m|task|úkol
+incasso|m|takings|tržba
+incendio|m|fire|požár
+inchiesta|f|inquiry|vyšetřování
+indagine|f|investigation|vyšetřování
+industria|f|industry|průmysl
+informatica|f|computer science|informatika
+ingresso|m|entrance|vstup
+iniezione|f|injection|injekce
+inquilino|m|tenant|nájemník
+insalata|f|salad|salát
+insegna|f|shop sign|vývěsní štít
+intervallo|m|interval|přestávka
+intervista|f|interview|rozhovor
+invito|m|invitation|pozvánka
+iscrizione|f|enrolment|zápis
+istituto|m|institute|ústav
+istruzioni|fpl|instructions|návod
+laboratorio|m|laboratory|laboratoř
+laurea|f|degree|vysokoškolský titul
+lavanderia|f|laundry|prádelna
+lavoratore|m|worker|pracovník
+lettore|m|reader|čtenář
+libretto|m|booklet|knížečka
+licenza|f|licence|licence
+locale|m|room; bar|místnost; podnik
+lotteria|f|lottery|loterie
+macelleria|f|butcher's shop|řeznictví
+magazzino|m|warehouse|sklad
+manifesto|m|poster|plakát
+manutenzione|f|maintenance|údržba
+marciapiede|m|sidewalk|chodník
+matematica|f|maths|matematika
+matrimonio|m|wedding, marriage|svatba, manželství
+membro|m|member|člen
+menu|m|menu|jídelní lístek
+messa|f|mass|mše
+metro|m|metre|metr
+microfono|m|microphone|mikrofon
+ministro|m|minister|ministr
+moda|f|fashion|móda
+modello|m|model|model
+modulo|m|form|formulář
+moneta|f|currency|měna
+motore|m|engine|motor
+multa|f|fine|pokuta
+museo|m|museum|muzeum
+musicista|mf|musician|hudebník
+nazione|f|nation|národ
+negoziante|mf|shopkeeper|obchodník
+noleggio|m|hire|půjčovna
+notaio|m|notary|notář
+nuotatore|m|swimmer|plavec
+nuoto|m|swimming|plavání
+offerta|f|offer|nabídka
+orario|m|timetable|rozvrh
+orchestra|f|orchestra|orchestr
+ospedale|m|hospital|nemocnice
+pacchetto|m|packet|balíček
+palestra|f|gym|tělocvična
+pallacanestro|f|basketball|basketbal
+pallavolo|f|volleyball|volejbal
+parcheggio|m|parking|parkování
+parlamento|m|parliament|parlament
+partita|f|match|zápas
+partito|m|party (political)|strana
+passaporto|m|passport|pas
+pasticciere|m|pastry cook|cukrář
+patente|f|driving licence|řidičský průkaz
+pattinaggio|m|skating|bruslení
+pensionato|m|pensioner|důchodce
+pensione|f|pension; guesthouse|důchod; penzion
+percorso|m|route|trasa
+periferia|f|suburbs|předměstí
+permesso di soggiorno|m|residence permit|povolení k pobytu
+pescatore|m|fisherman|rybář
+piastra|f|hotplate|plotýnka
+pittura|f|painting|malba
+platea|f|stalls; audience|přízemí; publikum
+poesia|f|poem; poetry|báseň; poezie
+poeta|m|poet|básník
+politica|f|politics|politika
+politico|m|politician|politik
+poltrona|f|armchair|křeslo
+pompa|f|pump|pumpa
+portiere|m|doorman; goalkeeper|vrátný; brankář
+portinaio|m|caretaker|domovník
+posta|f|mail|pošta
+pranzo|m|lunch|oběd
+prenotazione|f|booking|rezervace
+presa|f|plug socket|zásuvka
+prestito|m|loan|půjčka
+preventivo|m|estimate|odhad
+primo ministro|m|prime minister|premiér
+privacy|f|privacy|soukromí
+prodotto|m|product|výrobek
+produttore|m|producer|producent
+professione|f|profession|povolání
+programma|m|programme|program
+progetto|m|project|projekt
+pronto soccorso|m|A&E|pohotovost
+proprietario|m|owner|majitel
+provincia|f|province|provincie
+psicologo|m|psychologist|psycholog
+pubblicità|f|advertising|reklama
+pubblico|m|public; audience|veřejnost; publikum
+pullman|m|coach|autobus
+quartiere|m|district|čtvrť
+questionario|m|questionnaire|dotazník
+racchetta|f|racket|raketa
+radio|f|radio|rádio
+radiografia|f|X-ray|rentgen
+rappresentante|mf|representative|zástupce
+reclamo|m|complaint|reklamace
+redattore|m|editor|redaktor
+regione|f|region|kraj
+regista|mf|director (film)|režisér
+regolamento|m|rules|řád
+repubblica|f|republic|republika
+reparto|m|department|oddělení
+residenza|f|residence|bydliště
+ricevuta|f|receipt|účtenka
+riduzione|f|reduction|sleva
+rinfresco|m|refreshment|občerstvení
+riunione|f|meeting|schůze
+rivista|f|magazine|časopis
+romanzo|m|novel|román
+rossetto|m|lipstick|rtěnka
+salario|m|wage|mzda
+saldi|mpl|sales|výprodej
+salumeria|f|delicatessen|lahůdky
+sapone liquido|m|liquid soap|tekuté mýdlo
+scaffale|m|bookcase|knihovna
+scienziato|m|scientist|vědec
+scontrino|m|receipt|účtenka
+sconto|m|discount|sleva
+scultore|m|sculptor|sochař
+segnale|m|signal|signál
+segretario|m|secretary|tajemník
+sindaco|m|mayor|starosta
+sindacato|m|trade union|odbory
+società|f|society; company|společnost
+socio|m|member, partner|člen, společník
+soggiorno|m|stay|pobyt
+sondaggio|m|poll|průzkum
+spazzolino|m|toothbrush|kartáček
+spesa|f|shopping; expense|nákup; výdaj
+spettacolo|m|show|představení
+spettatore|m|spectator|divák
+sportello|m|counter; door|přepážka; dvířka
+squadra|f|team|tým
+stadio|m|stadium|stadion
+stampa|f|press; print|tisk
+statistica|f|statistics|statistika
+stipendio|m|salary|plat
+straordinario|m|overtime|přesčas
+studio|m|study; office|studium; pracovna
+supplemento|m|supplement|příplatek
+sviluppo|m|development|rozvoj
+tabellone|m|board|tabule
+tariffa|f|rate|sazba
+tassa|f|tax|daň
+tassista|mf|taxi driver|taxikář
+tecnico|m|technician|technik
+telecomando|m|remote control|ovladač
+telegiornale|m|TV news|televizní zprávy
+tennis|m|tennis|tenis
+tessera|f|card|průkaz
+tifoso|m|fan|fanoušek
+tirocinio|m|internship|praxe
+titolo|m|title; headline|titul; titulek
+traffico|m|traffic|doprava
+trasloco|m|move|stěhování
+trasmissione|f|broadcast|vysílání
+trasporto|m|transport|doprava
+tribunale|m|court|soud
+turista|mf|tourist|turista
+ufficio informazioni|m|information office|informace
+università|f|university|univerzita
+utente|mf|user|uživatel
+vaglia|m|money order|poštovní poukázka
+vaccino|m|vaccine|vakcína
+venditore|m|seller|prodavač
+vendita|f|sale|prodej
+vetrina|f|shop window|výloha
+videogioco|m|video game|videohra
+vigile|m|traffic warden|městský policista
+visto|m|visa|vízum
+volantino|m|leaflet|leták
+volontario|m|volunteer|dobrovolník
+zona|f|area|oblast

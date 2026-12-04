@@ -1,0 +1,162 @@
+a bordo|phr|on board|na palubě
+a causa di|phr|because of|kvůli
+a destra|phr|on the right|vpravo
+a sinistra|phr|on the left|vlevo
+a dire il vero|phr|to tell the truth|popravdě
+a lungo andare|phr|in the long run|časem
+a meno che|phr|unless|ledaže
+a occhi chiusi|phr|with eyes closed|se zavřenýma očima
+a piedi|phr|on foot|pěšky
+a presto|phr|see you soon|brzy na viděnou
+a proposito|phr|by the way|mimochodem
+a stento|phr|barely|stěží
+a tempo|phr|in time|včas
+a tutti i costi|phr|at all costs|za každou cenu
+a vicenda|phr|each other|navzájem
+ad un tratto|phr|suddenly|najednou
+accanto a|phr|next to|vedle
+al buio|phr|in the dark|potmě
+al contrario|phr|on the contrary|naopak
+al massimo|phr|at most|nanejvýš
+al più presto|phr|as soon as possible|co nejdříve
+al posto di|phr|instead of|místo
+al sicuro|phr|safe|v bezpečí
+all'aperto|phr|outdoors|venku
+alla fine|phr|in the end|nakonec
+allo stesso tempo|phr|at the same time|zároveň
+andare d'accordo|phr|to get on|vycházet spolu
+andare via|phr|to go away|odejít
+avere bisogno di|phr|to need|potřebovat
+avere caldo|phr|to be hot|být horko
+avere fame|phr|to be hungry|mít hlad
+avere freddo|phr|to be cold|být zima
+avere fretta|phr|to be in a hurry|spěchat
+avere paura|phr|to be afraid|bát se
+avere ragione|phr|to be right|mít pravdu
+avere sete|phr|to be thirsty|mít žízeň
+avere sonno|phr|to be sleepy|být ospalý
+avere torto|phr|to be wrong|nemít pravdu
+avere voglia di|phr|to feel like|mít chuť
+buon appetito|phr|enjoy your meal|dobrou chuť
+buona fortuna|phr|good luck|hodně štěstí
+c'è|phr|there is|je (tam)
+ci sono|phr|there are|jsou (tam)
+che peccato|phr|what a pity|škoda
+chissà|phr|who knows|kdo ví
+come mai|phr|how come|jak to
+come stai|phr|how are you|jak se máš
+con calma|phr|calmly, take your time|v klidu
+da solo|phr|on one's own|sám
+dal momento che|phr|since|jelikož
+dare fastidio|phr|to bother|obtěžovat
+dare retta|phr|to listen to|dát na
+dare un'occhiata|phr|to have a look|podívat se
+di corsa|phr|at a run|běžky
+di fronte|phr|opposite|naproti
+di male in peggio|phr|from bad to worse|od desíti k pěti
+di notte|phr|at night|v noci
+di nascosto|phr|secretly|potají
+di sicuro|phr|surely|jistě
+di tanto in tanto|phr|from time to time|čas od času
+di volta in volta|phr|each time|pokaždé
+dopotutto|phr|after all|koneckonců
+d'altra parte|phr|on the other hand|na druhou stranu
+d'ora in poi|phr|from now on|odteď
+è vero|phr|it's true|je to pravda
+essere d'accordo|phr|to agree|souhlasit
+fare attenzione|phr|to pay attention|dávat pozor
+fare caso|phr|to notice|všimnout si
+fare colazione|phr|to have breakfast|snídat
+fare finta|phr|to pretend|předstírat
+fare la spesa|phr|to do the shopping|nakupovat
+fare male|phr|to hurt|bolet, ublížit
+fare paura|phr|to scare|vyděsit
+fare presto|phr|to hurry|pospíšit si
+fare una passeggiata|phr|to go for a walk|jít na procházku
+fare un salto|phr|to drop by|skočit (někam)
+fino a|phr|until, as far as|až do
+fra poco|phr|soon|za chvíli
+grazie mille|phr|thanks a lot|moc děkuji
+in effetti|phr|in fact|vlastně
+in fila|phr|in line|v řadě
+in ginocchio|phr|kneeling|na kolenou
+in mezzo a|phr|in the middle of|uprostřed
+in modo che|phr|so that|tak aby
+in ogni caso|phr|in any case|v každém případě
+in piedi|phr|standing|vestoje
+in punta di piedi|phr|on tiptoe|po špičkách
+in realtà|phr|actually|ve skutečnosti
+in ritardo|phr|late|pozdě
+in silenzio|phr|in silence|mlčky
+in tempo|phr|in time|včas
+in tutti i modi|phr|in every way|všemi způsoby
+lo stesso|phr|all the same|stejně
+mettersi a|phr|to start|začít
+nel frattempo|phr|in the meantime|mezitím
+né... né|phr|neither... nor|ani... ani
+niente affatto|phr|not at all|vůbec ne
+non c'è di che|phr|you're welcome|není zač
+non importa|phr|never mind|to nevadí
+non vedo l'ora|phr|I can't wait|nemůžu se dočkat
+ogni tanto|phr|now and then|tu a tam
+per caso|phr|by chance|náhodou
+per carità|phr|for heaven's sake|proboha
+per colpa di|phr|because of|kvůli
+per di più|phr|moreover|navíc
+per forza|phr|necessarily; by force|nutně; násilím
+per lo meno|phr|at least|alespoň
+per niente|phr|not at all|vůbec
+per quanto|phr|however much|ač
+per terra|phr|on the ground|na zemi
+poco fa|phr|a little while ago|před chvílí
+prima che|phr|before|dříve než
+prima di|phr|before|před
+qualche cosa|phr|something|něco
+rendersi conto|phr|to realize|uvědomit si
+scuotere la testa|phr|to shake one's head|zavrtět hlavou
+alzare gli occhi|phr|to look up|vzhlédnout
+abbassare gli occhi|phr|to look down|sklopit oči
+scoppiare a ridere|phr|to burst out laughing|vybuchnout smíchy
+scoppiare in lacrime|phr|to burst into tears|propuknout v pláč
+trattenere il respiro|phr|to hold one's breath|zadržet dech
+stringersi nelle spalle|phr|to shrug|pokrčit rameny
+fare un cenno|phr|to nod, to signal|pokynout
+fare l'occhiolino|phr|to wink|mrknout
+sano e salvo|phr|safe and sound|živý a zdravý
+senza dubbio|phr|undoubtedly|nepochybně
+senza fiato|phr|breathless|bez dechu
+sottovoce|phr|in a low voice|polohlasně
+stare per|phr|to be about to|chystat se
+tanto meglio|phr|so much the better|tím lépe
+tanto peggio|phr|too bad|smůla
+tenere conto|phr|to take into account|vzít v úvahu
+tra l'altro|phr|among other things|mimo jiné
+tutt'a un tratto|phr|all of a sudden|najednou
+tutto ad un tratto|phr|suddenly|najednou
+una volta|phr|once|jednou
+uno per uno|phr|one by one|jeden po druhém
+valere la pena|phr|to be worth it|stát za to
+vale a dire|phr|that is to say|to znamená
+volerci|phr|to take (time/effort)|být potřeba
+c'era una volta|phr|once upon a time|bylo nebylo
+in bocca al lupo|phr|good luck|zlom vaz
+crepi|phr|thanks (reply to in bocca al lupo)|ať zdechne
+che ne so|phr|how should I know|co já vím
+non fa niente|phr|it doesn't matter|nic se nestalo
+pazienza|int|oh well|nedá se nic dělat
+peccato|int|what a pity|škoda
+accidenti|int|damn|sakra
+mamma mia|int|good heavens|panebože
+santo cielo|int|good heavens|proboha
+basta|int|enough|dost
+aiuto|int|help|pomoc
+attenzione|int|careful|pozor
+coraggio|int|cheer up|hlavu vzhůru
+auguri|int|best wishes|všechno nejlepší
+complimenti|int|well done|gratuluji
+cin cin|int|cheers|na zdraví
+salute|int|bless you; cheers|na zdraví
+volentieri|int|gladly|rád
+figurati|int|don't mention it|to nic
+macché|int|not at all|ale kdepak
+eccome|int|and how|a jak

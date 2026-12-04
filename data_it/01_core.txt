@@ -1,0 +1,634 @@
+il|det|the (m.)|ten (člen m.)
+lo|det|the (m., before s+cons., z); him, it|ten; ho
+la|det|the (f.); her, it|ta; ji
+l'|det|the (before vowel)|ten/ta (před samohláskou)
+i|det|the (m. pl.)|ti (člen mn.)
+gli|det|the (m. pl.); to him|ti; jemu
+le|det|the (f. pl.); them; to her|ty; je; jí
+un|det|a, an (m.)|nějaký, jeden
+uno|det|a, an; one|nějaký; jeden
+una|det|a, an (f.)|nějaká, jedna
+un'|det|a, an (f. before vowel)|nějaká
+di|prep|of, from|z, od; (2. pád)
+del|prep|of the|z (+ člen)
+dello|prep|of the|z (+ člen)
+della|prep|of the (f.)|z (+ člen)
+dei|prep|of the (pl.); some|z; nějací
+degli|prep|of the (pl.); some|z; nějací
+delle|prep|of the (f. pl.); some|z; nějaké
+a|prep|to, at, in|do, k, na, v
+al|prep|to the|do, k (+ člen)
+allo|prep|to the|k (+ člen)
+alla|prep|to the (f.)|k (+ člen)
+ai|prep|to the (pl.)|k (+ člen)
+agli|prep|to the (pl.)|k (+ člen)
+alle|prep|to the (f. pl.)|k (+ člen)
+da|prep|from, by; at (someone's)|z, od; u
+dal|prep|from the|od (+ člen)
+dallo|prep|from the|od (+ člen)
+dalla|prep|from the (f.)|od (+ člen)
+dai|prep|from the (pl.)|od (+ člen)
+dagli|prep|from the (pl.)|od (+ člen)
+dalle|prep|from the (f. pl.)|od (+ člen)
+in|prep|in, into|v, do
+nel|prep|in the|v (+ člen)
+nello|prep|in the|v (+ člen)
+nella|prep|in the (f.)|v (+ člen)
+nei|prep|in the (pl.)|v (+ člen)
+negli|prep|in the (pl.)|v (+ člen)
+nelle|prep|in the (f. pl.)|v (+ člen)
+con|prep|with|s, se
+su|prep|on, about|na, o
+sul|prep|on the|na (+ člen)
+sullo|prep|on the|na (+ člen)
+sulla|prep|on the (f.)|na (+ člen)
+sui|prep|on the (pl.)|na (+ člen)
+sugli|prep|on the (pl.)|na (+ člen)
+sulle|prep|on the (f. pl.)|na (+ člen)
+per|prep|for, through, in order to|pro, skrz, aby
+tra|prep|between, among; in (time)|mezi; za
+fra|prep|between, among; in (time)|mezi; za
+senza|prep|without|bez
+sotto|prep|under|pod
+sopra|prep|on, above|na, nad
+dentro|adv|inside|uvnitř
+fuori|adv|outside|venku
+dietro|prep|behind|za
+davanti|prep|in front of|před
+verso|prep|towards|k, směrem k
+contro|prep|against|proti
+durante|prep|during|během
+dopo|prep|after|po
+prima|adv|before, first|předtím, nejprve
+fino|prep|until (fino a)|až do
+oltre|prep|beyond|za, přes
+presso|prep|near, at|u, poblíž
+lungo|prep|along|podél
+secondo|prep|according to|podle
+tranne|prep|except|kromě
+e|conj|and|a
+ed|conj|and (before vowel)|a
+o|conj|or|nebo
+od|conj|or (before vowel)|nebo
+ma|conj|but|ale
+però|conj|but, however|ale, však
+anche|adv|also, too, even|také, i
+né|conj|neither, nor|ani
+che|conj|that; than; which, who|že; než; který
+se|conj|if; whether|jestli, kdyby
+perché|conj|because; why|protože; proč
+quando|conj|when|když, kdy
+come|adv|how; like, as|jak; jako
+mentre|conj|while|zatímco
+sebbene|conj|although|ačkoli
+benché|conj|although|ačkoli
+quindi|conj|so, therefore|tedy, proto
+dunque|conj|so, then|tak, tedy
+allora|adv|then, so|tak, tehdy
+infatti|adv|in fact, indeed|totiž, skutečně
+poiché|conj|since|protože
+affinché|conj|so that|aby
+finché|conj|until, as long as|dokud
+cioè|adv|that is|to jest
+oppure|conj|or else|anebo
+eppure|conj|and yet|a přece
+chi|pron|who|kdo
+cosa|pron|what; thing (f.)|co; věc
+che cosa|pron|what|co
+quale|pron|which|který
+quali|pron|which (pl.)|kteří
+quanto|adv|how much|kolik
+quanti|adv|how many|kolik
+dove|adv|where|kde
+perché|adv|why|proč
+io|pron|I|já
+tu|pron|you (informal)|ty
+lui|pron|he, him|on
+lei|pron|she, her; you (formal)|ona; vy (vykání)
+egli|pron|he (formal)|on
+ella|pron|she (formal)|ona
+noi|pron|we, us|my
+voi|pron|you (pl.)|vy
+loro|pron|they; their|oni; jejich
+essi|pron|they (m.)|oni
+esse|pron|they (f.)|ony
+mi|pron|me, to me, myself|mě, mi, se
+ti|pron|you, to you, yourself|tě, ti, se
+si|pron|himself, herself, oneself; one|se, si
+ci|pron|us, to us; there|nás, nám; tam
+vi|pron|you, to you (pl.); there|vás, vám; tam
+ne|pron|of it, of them, some|z toho, nějaké
+me|pron|me (before lo, la, ne)|mi, mně
+te|pron|you (before lo, la, ne)|ti, tobě
+ce|pron|us, there (before lo, ne)|nám, tam
+ve|pron|you (pl., before lo, ne)|vám
+glielo|pron|it to him/her|mu/jí to
+sé|pron|oneself|sebe
+mio|det|my, mine|můj
+mia|det|my (f.)|moje
+miei|det|my (m. pl.)|moji
+mie|det|my (f. pl.)|moje
+tuo|det|your|tvůj
+tua|det|your (f.)|tvoje
+tuoi|det|your (pl.)|tvoji
+tue|det|your (f. pl.)|tvoje
+suo|det|his, her, its; your (formal)|jeho, její; váš
+sua|det|his, her (f.)|jeho, její
+suoi|det|his, her (pl.)|jeho, její
+sue|det|his, her (f. pl.)|jeho, její
+nostro|det|our|náš
+nostra|det|our (f.)|naše
+nostri|det|our (pl.)|naši
+nostre|det|our (f. pl.)|naše
+vostro|det|your (pl.)|váš
+vostra|det|your (pl., f.)|vaše
+questo|det|this|tento
+questa|det|this (f.)|tato
+questi|det|these|tito
+queste|det|these (f.)|tyto
+quello|det|that|ten, tamten
+quella|det|that (f.)|ta
+quel|det|that (m.)|ten
+quei|det|those|ti
+quegli|det|those|ti
+quelle|det|those (f.)|ty
+ciò|pron|that, it|to
+non|adv|not, no|ne
+no|adv|no|ne
+sì|adv|yes|ano
+mai|adv|never, ever|nikdy, někdy
+niente|pron|nothing|nic
+nulla|pron|nothing|nic
+nessuno|pron|nobody; no|nikdo; žádný
+nessuna|adj|no (f.)|žádná
+qualcuno|pron|someone|někdo
+qualcosa|pron|something|něco
+qualche|adj|some, a few|nějaký, několik
+alcuni|adj|some, a few|někteří
+alcune|adj|some (f.)|některé
+tutto|adj|all, everything|všechen, celý; všechno
+tutti|pron|everyone, all|všichni
+tutte|pron|all (f.)|všechny
+ogni|adj|each, every|každý
+ognuno|pron|everyone, each|každý
+altro|adj|other|jiný, další
+altra|adj|other (f.)|jiná
+stesso|adj|same; -self|stejný; sám
+stessa|adj|same (f.)|stejná
+tanto|adv|so much|tolik
+molto|adv|very, much, a lot|velmi, hodně
+molti|adj|many|mnoho
+poco|adv|little, not much|málo
+pochi|adj|few|málo
+troppo|adv|too much|příliš
+abbastanza|adv|enough, quite|dost, docela
+più|adv|more|více
+meno|adv|less|méně
+bene|adv|well; good (m.)|dobře; dobro
+male|adv|badly; evil, pain (m.)|špatně; zlo, bolest
+meglio|adv|better|lépe
+peggio|adv|worse|hůře
+migliore|adj|better, best|lepší, nejlepší
+peggiore|adj|worse, worst|horší, nejhorší
+maggiore|adj|bigger, older; main|větší, starší; hlavní
+minore|adj|smaller, younger|menší, mladší
+già|adv|already|už
+ancora|adv|still, yet, again|ještě, znovu
+sempre|adv|always|vždy
+spesso|adv|often|často
+qualche volta|adv|sometimes|někdy
+talvolta|adv|sometimes|občas
+subito|adv|immediately|hned
+presto|adv|soon, early|brzy
+tardi|adv|late|pozdě
+oggi|adv|today|dnes
+ieri|adv|yesterday|včera
+domani|adv|tomorrow|zítra
+adesso|adv|now|teď
+ora|adv|now; hour (f.)|teď; hodina
+poi|adv|then, later|pak
+dopo|adv|afterwards|potom
+infine|adv|finally|nakonec
+finalmente|adv|finally, at last|konečně
+qui|adv|here|tady
+qua|adv|here|sem, tady
+lì|adv|there|tam
+là|adv|there|tamhle
+vicino|adv|near; neighbour (m.)|blízko; soused
+lontano|adv|far|daleko
+su|adv|up|nahoru, nahoře
+giù|adv|down|dolů, dole
+insieme|adv|together|spolu
+solo|adv|only; alone (adj.)|jen; sám
+soltanto|adv|only|pouze
+quasi|adv|almost|skoro
+forse|adv|maybe|možná
+davvero|adv|really|opravdu
+proprio|adv|just, exactly; own (adj.)|právě, přesně; vlastní
+così|adv|so, like this|tak, takto
+anzi|adv|on the contrary; indeed|naopak; ba
+appena|adv|just, barely; as soon as|právě, sotva; jakmile
+piano|adv|slowly, quietly; plan, floor (m.)|pomalu, potichu; plán, patro
+pure|adv|also; by all means|také; klidně
+neanche|adv|not even|ani
+nemmeno|adv|not even|ani
+neppure|adv|not even|ani
+eccetto|prep|except|kromě
+ecco|adv|here is, here you are|tady je, hle
+ciao|int|hi; bye|ahoj
+buongiorno|int|good morning, hello|dobrý den
+buonasera|int|good evening|dobrý večer
+buonanotte|int|good night|dobrou noc
+arrivederci|int|goodbye|na shledanou
+grazie|int|thank you|děkuji
+prego|int|you're welcome; please|prosím; není zač
+per favore|int|please|prosím
+per piacere|int|please|prosím
+scusa|int|sorry, excuse me (informal)|promiň
+scusi|int|excuse me (formal)|promiňte
+mi dispiace|int|I'm sorry|je mi líto
+salve|int|hello|dobrý den, zdravím
+va bene|int|OK|dobře
+d'accordo|int|agreed|souhlasím
+magari|int|if only; maybe|kéž by; možná
+boh|int|dunno|nevím
+dai|int|come on|no tak
+uffa|int|ugh|ach jo
+ahi|int|ouch|au
+evviva|int|hooray|hurá
+zero|num|zero|nula
+due|num|two|dva
+tre|num|three|tři
+quattro|num|four|čtyři
+cinque|num|five|pět
+sei|num|six|šest
+sette|num|seven|sedm
+otto|num|eight|osm
+nove|num|nine|devět
+dieci|num|ten|deset
+undici|num|eleven|jedenáct
+dodici|num|twelve|dvanáct
+tredici|num|thirteen|třináct
+quattordici|num|fourteen|čtrnáct
+quindici|num|fifteen|patnáct
+sedici|num|sixteen|šestnáct
+diciassette|num|seventeen|sedmnáct
+diciotto|num|eighteen|osmnáct
+diciannove|num|nineteen|devatenáct
+venti|num|twenty|dvacet
+trenta|num|thirty|třicet
+quaranta|num|forty|čtyřicet
+cinquanta|num|fifty|padesát
+sessanta|num|sixty|šedesát
+settanta|num|seventy|sedmdesát
+ottanta|num|eighty|osmdesát
+novanta|num|ninety|devadesát
+cento|num|hundred|sto
+mille|num|thousand|tisíc
+mila|num|thousand (in compounds)|tisíc
+milione|m|million|milion
+miliardo|m|billion|miliarda
+primo|adj|first|první
+secondo|adj|second; second (m.)|druhý; vteřina
+terzo|adj|third|třetí
+quarto|adj|fourth; quarter (m.)|čtvrtý; čtvrtina
+quinto|adj|fifth|pátý
+sesto|adj|sixth|šestý
+settimo|adj|seventh|sedmý
+ottavo|adj|eighth|osmý
+nono|adj|ninth|devátý
+decimo|adj|tenth|desátý
+ultimo|adj|last|poslední
+mezzo|adj|half; middle (m.)|půl; střed
+metà|f|half|polovina
+lunedì|m|Monday|pondělí
+martedì|m|Tuesday|úterý
+mercoledì|m|Wednesday|středa
+giovedì|m|Thursday|čtvrtek
+venerdì|m|Friday|pátek
+sabato|m|Saturday|sobota
+domenica|f|Sunday|neděle
+gennaio|m|January|leden
+febbraio|m|February|únor
+marzo|m|March|březen
+aprile|m|April|duben
+maggio|m|May|květen
+giugno|m|June|červen
+luglio|m|July|červenec
+agosto|m|August|srpen
+settembre|m|September|září
+ottobre|m|October|říjen
+novembre|m|November|listopad
+dicembre|m|December|prosinec
+primavera|f|spring|jaro
+estate|f|summer|léto
+autunno|m|autumn|podzim
+inverno|m|winter|zima
+essere|v|to be|být
+avere|v|to have|mít
+fare|v|to do, to make|dělat
+dire|v|to say, to tell|říct
+andare|v|to go|jít, jet
+potere|v|can, to be able; power (m.)|moci; moc
+volere|v|to want|chtít
+dovere|v|must, to have to; duty (m.)|muset; povinnost
+sapere|v|to know|vědět, umět
+vedere|v|to see|vidět
+venire|v|to come|přijít
+dare|v|to give|dát
+stare|v|to stay, to be|být, zůstat
+prendere|v|to take|vzít
+trovare|v|to find|najít
+parlare|v|to speak|mluvit
+mettere|v|to put|dát, položit
+pensare|v|to think|myslet
+sentire|v|to hear, to feel|slyšet, cítit
+credere|v|to believe|věřit
+lasciare|v|to leave, to let|nechat
+guardare|v|to look at, to watch|dívat se
+chiedere|v|to ask|ptát se, žádat
+rispondere|v|to answer|odpovědět
+portare|v|to bring, to carry, to wear|přinést, nést, nosit
+conoscere|v|to know (be acquainted)|znát
+capire|v|to understand|rozumět
+passare|v|to pass, to spend|projít, strávit
+restare|v|to stay|zůstat
+rimanere|v|to remain|zůstat
+tenere|v|to hold, to keep|držet
+uscire|v|to go out|vyjít
+entrare|v|to enter|vstoupit
+arrivare|v|to arrive|přijet
+tornare|v|to return|vrátit se
+partire|v|to leave|odjet
+morire|v|to die|zemřít
+vivere|v|to live|žít
+nascere|v|to be born|narodit se
+cominciare|v|to begin|začít
+iniziare|v|to start|zahájit
+finire|v|to finish|skončit
+continuare|v|to continue|pokračovat
+cercare|v|to look for|hledat
+aspettare|v|to wait|čekat
+chiamare|v|to call|volat
+chiamarsi|v|to be called|jmenovat se
+scrivere|v|to write|psát
+leggere|v|to read|číst
+mangiare|v|to eat|jíst
+bere|v|to drink|pít
+dormire|v|to sleep|spát
+correre|v|to run|běžet
+camminare|v|to walk|chodit
+aprire|v|to open|otevřít
+chiudere|v|to close|zavřít
+perdere|v|to lose|ztratit
+vincere|v|to win|vyhrát
+giocare|v|to play|hrát
+lavorare|v|to work|pracovat
+studiare|v|to study|studovat
+imparare|v|to learn|učit se
+insegnare|v|to teach|učit
+amare|v|to love|milovat
+piacere|v|to like, to please; pleasure (m.)|líbit se; potěšení
+ricordare|v|to remember|pamatovat si
+ricordarsi|v|to remember|vzpomenout si
+dimenticare|v|to forget|zapomenout
+cadere|v|to fall|padat
+salire|v|to go up|vystoupit
+scendere|v|to go down|sejít
+sedere|v|to sit|sedět
+sedersi|v|to sit down|sednout si
+alzare|v|to raise|zvednout
+alzarsi|v|to get up|vstát
+svegliarsi|v|to wake up|probudit se
+cambiare|v|to change|změnit
+comprare|v|to buy|koupit
+vendere|v|to sell|prodat
+pagare|v|to pay|platit
+costare|v|to cost|stát (cenu)
+mandare|v|to send|poslat
+ricevere|v|to receive|obdržet
+usare|v|to use|používat
+aiutare|v|to help|pomoci
+provare|v|to try|zkusit
+riuscire|v|to manage, to succeed|podařit se, dokázat
+sembrare|v|to seem|zdát se
+diventare|v|to become|stát se
+succedere|v|to happen|stát se
+accadere|v|to happen|přihodit se
+capitare|v|to happen|přihodit se
+decidere|v|to decide|rozhodnout
+scegliere|v|to choose|vybrat
+spiegare|v|to explain|vysvětlit
+raccontare|v|to tell|vyprávět
+mostrare|v|to show|ukázat
+seguire|v|to follow|následovat
+ascoltare|v|to listen|poslouchat
+toccare|v|to touch|dotknout se
+tirare|v|to pull, to throw|táhnout, házet
+spingere|v|to push|tlačit
+gettare|v|to throw|hodit
+buttare|v|to throw|hodit
+rompere|v|to break|rozbít
+uccidere|v|to kill|zabít
+salvare|v|to save|zachránit
+ridere|v|to laugh|smát se
+sorridere|v|to smile|usmát se
+piangere|v|to cry|plakat
+gridare|v|to shout|křičet
+urlare|v|to scream|řvát
+sperare|v|to hope|doufat
+temere|v|to fear|bát se
+volare|v|to fly|letět
+nuotare|v|to swim|plavat
+viaggiare|v|to travel|cestovat
+guidare|v|to drive|řídit
+abitare|v|to live (reside)|bydlet
+uomo|m|man|muž, člověk
+uomini|mpl|men|muži
+donna|f|woman|žena
+bambino|m|child, boy|dítě, chlapeček
+bambina|f|little girl|holčička
+ragazzo|m|boy; boyfriend|chlapec; přítel
+ragazza|f|girl; girlfriend|dívka; přítelkyně
+padre|m|father|otec
+madre|f|mother|matka
+genitori|mpl|parents|rodiče
+figlio|m|son|syn
+figlia|f|daughter|dcera
+fratello|m|brother|bratr
+sorella|f|sister|sestra
+nonno|m|grandfather|dědeček
+nonna|f|grandmother|babička
+zio|m|uncle|strýc
+zia|f|aunt|teta
+cugino|m|cousin|bratranec
+cugina|f|cousin (f.)|sestřenice
+marito|m|husband|manžel
+moglie|f|wife|manželka
+famiglia|f|family|rodina
+amico|m|friend|přítel, kamarád
+amica|f|friend (f.)|přítelkyně
+gente|f|people|lidé
+persona|f|person|osoba
+signore|m|gentleman, sir, Mr|pán, pane
+signora|f|lady, madam, Mrs|paní
+signorina|f|miss|slečna
+re|m|king|král
+regina|f|queen|královna
+giorno|m|day|den
+giornata|f|day (duration)|den
+notte|f|night|noc
+mattina|f|morning|ráno
+mattino|m|morning|ráno
+sera|f|evening|večer
+pomeriggio|m|afternoon|odpoledne
+ora|f|hour|hodina
+minuto|m|minute|minuta
+momento|m|moment|chvíle
+tempo|m|time; weather|čas; počasí
+volta|f|time (occurrence)|krát
+settimana|f|week|týden
+mese|m|month|měsíc
+anno|m|year|rok
+secolo|m|century|století
+cosa|f|thing|věc
+parte|f|part|část
+posto|m|place, seat|místo
+luogo|m|place|místo
+mondo|m|world|svět
+paese|m|country; village|země; vesnice
+città|f|city|město
+strada|f|road, street|silnice, ulice
+via|f|street, way|ulice, cesta
+casa|f|house, home|dům, domov
+porta|f|door|dveře
+finestra|f|window|okno
+stanza|f|room|pokoj
+camera|f|room, bedroom|pokoj, ložnice
+cucina|f|kitchen|kuchyně
+tavolo|m|table|stůl
+sedia|f|chair|židle
+letto|m|bed|postel
+libro|m|book|kniha
+lettera|f|letter|dopis; písmeno
+carta|f|paper; card; map|papír; karta; mapa
+parola|f|word|slovo
+nome|m|name|jméno
+lingua|f|language; tongue|jazyk
+voce|f|voice|hlas
+domanda|f|question|otázka
+risposta|f|answer|odpověď
+idea|f|idea|nápad
+verità|f|truth|pravda
+storia|f|story; history|příběh; dějiny
+vita|f|life|život
+morte|f|death|smrt
+amore|m|love|láska
+cuore|m|heart|srdce
+anima|f|soul|duše
+corpo|m|body|tělo
+testa|f|head|hlava
+faccia|f|face|obličej
+viso|m|face|tvář
+occhio|m|eye|oko
+occhi|mpl|eyes|oči
+bocca|f|mouth|ústa
+naso|m|nose|nos
+orecchio|m|ear|ucho
+capelli|mpl|hair|vlasy
+mano|f|hand|ruka
+mani|fpl|hands|ruce
+braccio|m|arm|paže
+braccia|fpl|arms|paže
+gamba|f|leg|noha
+piede|m|foot|chodidlo
+dito|m|finger|prst
+dita|fpl|fingers|prsty
+acqua|f|water|voda
+fuoco|m|fire|oheň
+aria|f|air|vzduch
+terra|f|earth, ground|země, půda
+cielo|m|sky|nebe
+sole|m|sun|slunce
+luna|f|moon|měsíc
+stella|f|star|hvězda
+mare|m|sea|moře
+fiume|m|river|řeka
+montagna|f|mountain|hora
+bosco|m|wood|les
+foresta|f|forest|les
+albero|m|tree|strom
+fiore|m|flower|květina
+luce|f|light|světlo
+ombra|f|shadow|stín
+soldi|mpl|money|peníze
+denaro|m|money|peníze
+lavoro|m|work|práce
+scuola|f|school|škola
+problema|m|problem|problém
+ragione|f|reason|důvod, rozum
+caso|m|case; chance|případ; náhoda
+modo|m|way|způsob
+gruppo|m|group|skupina
+guerra|f|war|válka
+pace|f|peace|mír
+grande|adj|big, great|velký
+piccolo|adj|small|malý
+nuovo|adj|new|nový
+vecchio|adj|old|starý
+giovane|adj|young|mladý
+lungo|adj|long|dlouhý
+corto|adj|short|krátký
+alto|adj|tall, high|vysoký
+basso|adj|short, low|nízký
+bello|adj|beautiful|krásný
+bel|adj|beautiful (before cons.)|krásný
+brutto|adj|ugly; bad|ošklivý; špatný
+buono|adj|good|dobrý
+buon|adj|good (before noun)|dobrý
+cattivo|adj|bad, wicked|zlý, špatný
+facile|adj|easy|snadný
+difficile|adj|difficult|těžký
+importante|adj|important|důležitý
+possibile|adj|possible|možný
+impossibile|adj|impossible|nemožný
+vero|adj|true|pravdivý
+falso|adj|false|falešný
+sicuro|adj|sure, safe|jistý, bezpečný
+felice|adj|happy|šťastný
+contento|adj|happy, pleased|spokojený
+triste|adj|sad|smutný
+stanco|adj|tired|unavený
+malato|adj|ill|nemocný
+ricco|adj|rich|bohatý
+povero|adj|poor|chudý
+pieno|adj|full|plný
+vuoto|adj|empty|prázdný
+aperto|adj|open|otevřený
+chiuso|adj|closed|zavřený
+caldo|adj|hot, warm|horký, teplý
+freddo|adj|cold|studený
+bianco|adj|white|bílý
+nero|adj|black|černý
+rosso|adj|red|červený
+blu|adj|blue|modrý
+azzurro|adj|light blue|blankytný
+verde|adj|green|zelený
+giallo|adj|yellow|žlutý
+grigio|adj|grey|šedý
+marrone|adj|brown|hnědý
+rosa|adj|pink; rose (f.)|růžový; růže
+viola|adj|purple|fialový
+arancione|adj|orange|oranžový
+scuro|adj|dark|tmavý
+chiaro|adj|clear, light|jasný, světlý
+unico|adj|only, unique|jediný
+prossimo|adj|next|příští
+diverso|adj|different|odlišný
+uguale|adj|equal, same|stejný
+libero|adj|free|volný
+italiano|adj|Italian|italský
+inglese|adj|English|anglický
+francese|adj|French|francouzský
+ceco|adj|Czech|český
+straniero|adj|foreign; foreigner (m.)|cizí; cizinec

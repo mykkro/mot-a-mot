@@ -1,0 +1,296 @@
+abbazia|f|abbey|opatství
+accampamento|m|camp|tábor
+acquazzone|m|downpour|liják
+acquedotto|m|aqueduct|akvadukt
+alabastro|m|alabaster|alabastr
+alambicco|m|still|destilační přístroj
+alchimia|f|alchemy|alchymie
+alchimista|m|alchemist|alchymista
+alcova|f|alcove|výklenek
+alloro|m|laurel|vavřín
+altare|m|altar|oltář
+altalena|f|swing|houpačka
+ambasciata|f|embassy|velvyslanectví
+amo|m|hook|háček
+ampolla|f|phial|lahvička
+anfora|f|amphora|amfora
+anticamera|f|anteroom|předpokoj
+antro|m|cave, den|sluj
+apprendista|mf|apprentice|učeň
+arazzo|m|tapestry|gobelín
+arco|m|bow; arch|luk; oblouk
+arena|f|arena|aréna
+argine|m|bank, embankment|hráz
+armaiolo|m|gunsmith|puškař
+arnese|m|tool|nástroj
+astro|m|star|hvězda
+atrio|m|hall|vstupní hala
+avanzo|m|leftover|zbytek
+balestra|f|crossbow|kuše
+baluardo|m|bulwark|bašta
+banchetto|m|banquet|hostina
+barile|m|barrel|sud
+barricata|f|barricade|barikáda
+bastione|m|bastion|bašta
+battello|m|boat|loď
+bauletto|m|small chest|truhlička
+bavaglio|m|gag|roubík
+belva|f|wild beast|šelma
+bivio|m|fork (road)|rozcestí
+borgo|m|village|vesnička
+boscaiolo|m|woodcutter|dřevorubec
+bottiglietta|f|small bottle|lahvička
+braciere|m|brazier|pánev na uhlí
+brezza|f|breeze|vánek
+briciola|f|crumb|drobek
+brigante|m|brigand|lupič
+brughiera|f|heath|vřesoviště
+bufera|f|storm|vichřice
+burrone|m|ravine|rokle
+caduta|f|fall|pád
+calamaio|m|inkwell|kalamář
+calice|m|goblet|pohár
+cammino|m|path, journey|cesta
+campanile|m|bell tower|zvonice
+candelabro|m|candelabra|svícen
+canestro|m|basket|koš
+cannone|m|cannon|dělo
+cantiere|m|building site|staveniště
+capanno|m|shed|kůlna
+cappella|f|chapel|kaple
+caraffa|f|carafe|karafa
+carbone|m|coal|uhlí
+carcere|m|prison|vězení
+cardine|m|hinge|pant
+carovana|f|caravan|karavana
+carro|m|cart|vůz
+cartello|m|sign|cedule
+casale|m|farmhouse|statek
+cascina|f|farmhouse|statek
+cassapanca|f|chest|truhla
+catacomba|f|catacomb|katakomba
+cavaliere|m|knight; rider|rytíř; jezdec
+cenere|f|ash|popel
+cesto|m|basket|koš
+chiatta|f|barge|nákladní člun
+chiodo|m|nail|hřebík
+chiostro|m|cloister|ambit
+cima|f|top|vrchol
+ciondolo|m|pendant|přívěsek
+cippo|m|marker stone|patník
+ciurma|f|crew|posádka
+cocchiere|m|coachman|kočí
+coccio|m|shard|střep
+cofanetto|m|casket|skříňka
+collare|m|collar|obojek
+colle|m|hill|kopec
+cometa|f|comet|kometa
+conchiglia|f|shell|mušle
+condottiero|m|leader|vojevůdce
+contea|f|county|hrabství
+convento|m|convent|klášter
+coperta|f|deck; blanket|paluba; deka
+cornice|f|frame|rám
+corona|f|crown|koruna
+corridore|m|runner|běžec
+corteo|m|procession|průvod
+cortina|f|curtain|závěs
+cripta|f|crypt|krypta
+cristallo|m|crystal|křišťál
+crocevia|m|crossroads|křižovatka
+crosta|f|crust; scab|kůrka; strup
+dado|m|die, dice|kostka
+daga|f|dagger|dýka
+dirupo|m|cliff|sráz
+dorso|m|back|hřbet
+drappo|m|cloth, drape|sukno, závěs
+duca|m|duke|vévoda
+duchessa|f|duchess|vévodkyně
+eco|f|echo|ozvěna
+elmetto|m|helmet|helma
+emblema|m|emblem|znak
+eremita|m|hermit|poustevník
+esca|f|bait|návnada
+esilio|m|exile|vyhnanství
+fagotto|m|bundle|uzlík
+fanale|m|lamp, headlight|lampa, světlomet
+fango|m|mire|bahno
+fattoria|f|farm|statek
+fenditura|f|crack|štěrbina
+fiaccola|f|torch|pochodeň
+fiala|f|phial|lahvička
+fienile|m|barn|stodola
+fionda|f|catapult|prak
+focolare|m|hearth|krb
+fodera|f|lining|podšívka
+fondale|m|seabed; backdrop|mořské dno; pozadí
+fortezza|f|fortress|pevnost
+fossato|m|moat|vodní příkop
+frammento|m|fragment|úlomek
+frontiera|f|border|hranice
+fucina|f|forge|kovárna
+fucile|m|rifle|puška
+fune|f|rope|lano
+gabbiano|m|gull|racek
+galeotto|m|convict|trestanec
+galleria|f|tunnel; gallery|tunel; galerie
+gemma|f|gem; bud|drahokam; pupen
+ghirlanda|f|garland|věnec
+giaciglio|m|bed (makeshift)|lože
+giardiniere|m|gardener|zahradník
+giogo|m|yoke|jho
+giullare|m|jester|šašek
+gola|f|gorge|soutěska
+gradinata|f|flight of steps|schodiště
+granaio|m|granary|sýpka
+grembiule|m|apron|zástěra
+gregge|m|flock|stádo
+grondaia|f|gutter|okap
+guerriero|m|warrior|bojovník
+incudine|f|anvil|kovadlina
+insegna|f|sign|vývěsní štít
+lama|f|blade|čepel
+landa|f|moor|pustina
+lapide|f|tombstone|náhrobní kámen
+lastra|f|slab|deska
+lenza|f|fishing line|vlasec
+lettiga|f|stretcher|nosítka
+locanda|f|inn|hostinec
+locandiere|m|innkeeper|hostinský
+loggia|f|loggia|lodžie
+lucchetto|m|padlock|visací zámek
+lucerna|f|oil lamp|olejová lampa
+lume|m|lamp, light|lampa, světlo
+mandria|f|herd|stádo
+maniero|m|manor|panské sídlo
+mantice|m|bellows|měch
+marinaio|m|sailor|námořník
+martello|m|hammer|kladivo
+masnadiero|m|bandit|lupič
+mastino|m|mastiff|doga
+mausoleo|m|mausoleum|mauzoleum
+mazza|f|club, mallet|palice
+mendicante|m|beggar|žebrák
+menestrello|m|minstrel|minstrel
+mercenario|m|mercenary|žoldák
+messaggero|m|messenger|posel
+miniera|f|mine|důl
+mobilia|f|furniture|nábytek
+monaco|m|monk|mnich
+monastero|m|monastery|klášter
+monile|m|necklace|šperk
+mucchio|m|heap|hromada
+mulattiera|f|mule track|soumarská stezka
+mura|fpl|walls (city)|hradby
+muraglia|f|great wall|hradba
+navata|f|nave|chrámová loď
+nicchia|f|niche|výklenek
+oasi|f|oasis|oáza
+obelisco|m|obelisk|obelisk
+oblò|m|porthole|okénko
+orfanotrofio|m|orphanage|sirotčinec
+orizzonte|m|horizon|obzor
+osteria|f|tavern|krčma
+ostello|m|hostel|ubytovna
+otre|m|wineskin|měch
+paggio|m|page|páže
+pagliaio|m|haystack|stoh
+palafitta|f|pile dwelling|kůlové obydlí
+palco|m|box; stage|lóže; pódium
+palizzata|f|palisade|palisáda
+pantano|m|bog|bažina
+paravento|m|screen|paraván
+patibolo|m|gallows|šibenice
+pavimento|m|floor|podlaha
+pellegrino|m|pilgrim|poutník
+pendio|m|slope|svah
+pergolato|m|pergola|pergola
+piedistallo|m|pedestal|podstavec
+pietrisco|m|gravel|štěrk
+pilastro|m|pillar|pilíř
+pinnacolo|m|pinnacle|vrcholek
+pioppo|m|poplar|topol
+piroscafo|m|steamer|parník
+pomello|m|knob|knoflík
+porticato|m|arcade|podloubí
+portico|m|porch|portikus
+pozzanghera|f|puddle|louže
+presagio|m|omen|znamení
+prigioniero|m|prisoner|vězeň
+prua|f|bow (ship)|příď
+pugnale|m|dagger|dýka
+pulpito|m|pulpit|kazatelna
+radura|f|clearing|mýtina
+rampa|f|ramp|rampa
+rastrello|m|rake|hrábě
+recinto|m|enclosure|ohrada
+reliquia|f|relic|relikvie
+remo|m|oar|veslo
+rete|f|net|síť
+ricamo|m|embroidery|výšivka
+rifugio|m|refuge|útulek
+rimessa|f|shed|kůlna
+ringhiera|f|railing|zábradlí
+rocca|f|fortress|tvrz
+rogo|m|stake (fire)|hranice
+rotaia|f|rail|kolejnice
+rovo|m|bramble|ostružiník
+rupe|f|cliff|skála
+sacrestia|f|sacristy|sakristie
+saggio|m|sage|mudrc
+sagrato|m|churchyard|prostranství před kostelem
+salmo|m|psalm|žalm
+sarcofago|m|sarcophagus|sarkofág
+scaffale|m|shelf|regál
+scalinata|f|staircase|schodiště
+scettro|m|sceptre|žezlo
+schiavo|m|slave|otrok
+sciabola|f|sabre|šavle
+scoglio|m|reef|útes
+scorcio|m|glimpse; view|pohled; výsek
+scrigno|m|casket|truhlička
+scure|f|axe|sekera
+selciato|m|paving|dlažba
+selva|f|forest|hvozd
+sentinella|f|sentry|hlídka
+sepolcro|m|sepulchre|hrobka
+sigillo|m|seal|pečeť
+sipario|m|curtain (theatre)|opona
+soffitta|f|loft|podkroví
+soglia|f|doorstep|práh
+sortilegio|m|spell|kouzlo
+sotterraneo|m|underground passage|podzemí
+spalliera|f|backrest|opěradlo
+spiraglio|m|chink|škvíra
+sponda|f|edge, bank|okraj, břeh
+spoglie|fpl|remains|ostatky
+stalliere|m|groom|čeledín
+stemma|m|coat of arms|erb
+stendardo|m|banner|korouhev
+sterpaglia|f|brushwood|roští
+stoviglie|fpl|dishes|nádobí
+strapiombo|m|overhang|převis
+stendardo|m|standard|prapor
+taverna|f|tavern|taverna
+telaio|m|loom; frame|tkalcovský stav; rám
+tempio|m|temple|chrám
+tenaglia|f|pincers|kleště
+tenebre|fpl|darkness|temnota
+tesoriere|m|treasurer|pokladník
+timone|m|rudder, helm|kormidlo
+torrente|m|torrent|bystřina
+torretta|f|turret|věžička
+trono|m|throne|trůn
+tunnel|m|tunnel|tunel
+uscio|m|door|dveře
+vagone|m|wagon|vagón
+vascello|m|vessel|plavidlo
+ventaglio|m|fan|vějíř
+verga|f|rod|prut
+vessillo|m|flag|prapor
+viandante|mf|wayfarer|poutník
+vicolo|m|alley|ulička
+vigneto|m|vineyard|vinice
+vigna|f|vineyard|vinice
+vortice|m|whirlpool|vír
+zoccolo|m|hoof; clog|kopyto; dřevák
